@@ -156,7 +156,7 @@
   // Sitios que tienen una dirección distinta en inglés
   const LINKS = {
     'https://jplus2.com/es/': 'https://jplus2.com/',
-    'https://clipboard.jplus2.com/es/': 'https://clipboard.jplus2.com/'
+    'https://jclipboard.jglapps.com/es/': 'https://jclipboard.jglapps.com/'
   };
   const ATTRS = ['alt', 'aria-label', 'placeholder', 'data-caption', 'data-alt', 'data-keys', 'content', 'href', 'src'];
   const KEY = 'jgl-lang';
