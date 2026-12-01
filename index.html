@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <script>
+    // Se ejecuta antes de pintar: tema guardado y, si la página irá en inglés, evita ver el español un instante
+    (function (d) {
+      d.className = 'js';
+      var theme = null, lang = null;
+      try { theme = localStorage.getItem('jgl-theme'); lang = localStorage.getItem('jgl-lang'); } catch (e) {}
+      if (theme) d.dataset.theme = theme;
+      if (!lang) {
+        var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+        for (var i = 0; i < list.length && !lang; i++) { var two = list[i].slice(0, 2).toLowerCase(); if (two === 'es' || two === 'en') lang = two; }
+      }
+      if (lang !== 'es') { d.className += ' i18n-wait'; setTimeout(function () { d.classList.remove('i18n-wait'); }, 1500); }
+    })(document.documentElement);
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JGL Apps — Apps para Mac, iPhone y iPad</title>
+  <meta name="description" content="El portal de las aplicaciones de JGL Apps: jplus2, J Clipboard y J Garage para Mac, iPhone y iPad.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/jgl-icon.svg">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="nav">
+  <nav class="nav-in" aria-label="Principal">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menú"><span></span><span></span></button>
+    <a class="brand" href="#inicio"><img src="assets/img/jgl-icon.svg" alt="" width="26" height="26">JGL Apps</a>
+    <ul id="menu">
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#jplus2">jplus2</a></li>
+      <li><a href="#clipboard">J Clipboard</a></li>
+      <li><a href="#garage">J Garage</a></li>
+      <li><a href="#faq">Preguntas</a></li>
+      <li><a href="#soporte">Soporte</a></li>
+    </ul>
+    <div class="prefs" hidden>
+      <div class="lang" role="group" aria-label="Idioma">
+        <button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-btn" type="button" aria-label="Cambiar a modo oscuro">
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M19.100 4.900l-1.800 1.800M6.700 17.300l-1.800 1.800"/></svg>
+      </button>
+    </div>
+  </nav>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+
+<main id="contenido">
+  <section class="intro" id="inicio" aria-labelledby="t-intro">
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <img class="mark" src="assets/img/jgl-icon.svg" alt="Ícono de JGL Apps" width="132" height="132">
+    <h1 id="t-intro">Ideas grandes.<br><span class="grad">Apps que caben en tu día.</span></h1>
+    <p class="sub">JGL Apps crea herramientas para Mac, iPhone y iPad.</p>
+    <ul class="dock" aria-label="Accesos rápidos">
+      <li><a href="#jplus2"><img src="assets/img/icon-jplus2-dark.png" alt="" width="72" height="72"><span>jplus2</span></a></li>
+      <li><a href="#clipboard"><img src="assets/img/icon-clipboard-ios.png" alt="" width="72" height="72"><span>J Clipboard</span></a></li>
+      <li><a href="#garage"><img src="assets/img/icon-garage.png" alt="" width="72" height="72"><span>J Garage</span></a></li>
+    </ul>
+  </section>
+
+  <!-- Quiénes somos -->
+  <section class="about" id="nosotros" aria-labelledby="t-about">
+    <div class="reveal">
+      <p class="eyebrow">Quiénes somos</p>
+      <h2 id="t-about">Apps nativas y prácticas para tu trabajo y tu día a día.</h2>
+      <p class="bio">En JGL Apps creamos herramientas de productividad y utilidades para Mac, iPhone y iPad. Cada una se centra en algo concreto: escribir código, tener a mano lo que copias o cuidar tus vehículos.</p>
+    </div>
+    <ul class="kinds reveal">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg><strong>Para crear</strong>Un editor de código para programar en el Mac o revisar tu trabajo desde el teléfono.</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="3"/><path d="M9 4V3h6v1M9 10h6M9 14h4"/></svg><strong>Para organizar</strong>Utilidades que guardan lo que necesitas volver a usar: textos, fragmentos, facturas y fechas.</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.500 3 8 7 10 4-2 7-5.500 7-10V6zM9 12l2 2 4-4"/></svg><strong>Con tu privacidad presente</strong>No necesitas una cuenta de JGL Apps. Tu contenido sale de tu dispositivo con funciones que tú usas, como compartir, sincronizar o consultar un asistente de IA.</li>
+    </ul>
+  </section>
+
+  <!-- jplus2 -->
+  <section class="tile hero" id="jplus2" aria-labelledby="t-jplus2">
+    <div class="copy reveal">
+      <img class="app-icon" src="assets/img/icon-jplus2-dark.png" alt="" width="84" height="84">
+      <h2 id="t-jplus2">jplus2</h2>
+      <p class="head">Un editor de código nativo.<br><span class="grad">Rápido, completo y privado.</span></p>
+      <p class="sub">Para Mac y iPhone. La versión Lite para Mac es gratis.</p>
+      <p class="cta">
+        <a class="btn" href="https://jplus2.com/es/">Más información</a>
+        <a class="btn ghost" href="https://apps.apple.com/app/jplus2/id6834867299">Ver en el Mac App Store</a>
+      </p>
+      <p class="fine">Aún no disponible en la Unión Europea.</p>
+    </div>
+    <div class="gallery reveal" data-gallery="jplus2">
+      <div class="seg-wrap" hidden>
+        <div class="seg" role="tablist" aria-label="Funciones de jplus2">
+        <button type="button" role="tab" id="tab-overview" aria-controls="shot-panel" aria-selected="true" tabindex="0" data-img="overview" data-caption="Explorador, pestañas y resaltado de sintaxis para 95 lenguajes." data-alt="El editor de jplus2 con un proyecto de Python.">Editor</button>
+        <button type="button" role="tab" id="tab-intellisense-complete" aria-controls="shot-panel" aria-selected="false" tabindex="-1" data-img="intellisense-complete" data-caption="Autocompletado mientras escribes. En la versión completa para Mac." data-alt="Lista de autocompletado en jplus2.">IntelliSense</button>
+        <button type="button" role="tab" id="tab-debug" aria-controls="shot-panel" aria-selected="false" tabindex="-1" data-img="debug" data-caption="Depurador de Python con puntos de interrupción y variables. En la versión completa para Mac." data-alt="El depurador de Python detenido en una línea.">Depurar</button>
+        <button type="button" role="tab" id="tab-sql" aria-controls="shot-panel" aria-selected="false" tabindex="-1" data-img="sql" data-caption="Consultas junto a tu código, con resultados en una tabla. En la versión completa para Mac; las conexiones varían según la edición." data-alt="Una consulta SQL con su tabla de resultados.">SQL</button>
+        <button type="button" role="tab" id="tab-assistant" aria-controls="shot-panel" aria-selected="false" tabindex="-1" data-img="assistant" data-caption="Un asistente que ve tu archivo, con tu propia clave o un modelo local. En la versión completa para Mac." data-alt="El panel del asistente junto al editor.">Asistente IA</button>
+        </div>
+        <button class="play" type="button" aria-label="Pausar el recorrido"></button>
+      </div>
+      <figure class="shot window" id="shot-panel">
+        <img id="shot-jplus2" src="assets/img/g-overview-light.jpg" width="1500" height="1001" alt="El editor de jplus2 con un proyecto de Python.">
+      </figure>
+      <p class="caption" id="cap-jplus2">Explorador, pestañas y resaltado de sintaxis para 95 lenguajes.</p>
+    </div>
+  </section>
+
+  <!-- J Clipboard -->
+  <section class="tile feature" id="clipboard" aria-labelledby="t-clip">
+    <div class="copy reveal">
+      <p class="tag">Próximamente</p>
+      <h2 id="t-clip">J Clipboard</h2>
+      <p class="head">Lo que copias, siempre a mano.</p>
+      <p class="sub">Historial del portapapeles, fragmentos fijados y texto extraído de imágenes en iPhone y iPad.</p>
+      <p class="cta"><a class="btn" href="https://clipboard.jplus2.com/es/">Más información</a></p>
+    </div>
+    <div class="demo reveal">
+      <div class="steps">
+        <button type="button" aria-pressed="true" data-step="0"><strong>Historial</strong><span>Texto, enlaces e imágenes en una sola lista.</span></button>
+        <button type="button" aria-pressed="false" data-step="1"><strong>Fragmentos</strong><span>Respuestas, direcciones y enlaces, organizados con etiquetas.</span></button>
+        <button type="button" aria-pressed="false" data-step="2"><strong>Recortar</strong><span>Elige una foto, recorta una zona y lee su texto en tu dispositivo.</span></button>
+      </div>
+      <div class="device">
+        <img class="on" src="assets/img/clipboard-ios.jpg" data-en="assets/img/clipboard-ios-en.jpg" width="699" height="1520" alt="Historial de J Clipboard en iPhone.">
+        <img src="assets/img/clipboard-ios-2.jpg" data-en="assets/img/clipboard-ios-2-en.jpg" width="699" height="1520" alt="Fragmentos fijados en J Clipboard." aria-hidden="true">
+        <img src="assets/img/clipboard-ios-3.jpg" data-en="assets/img/clipboard-ios-3-en.jpg" width="699" height="1520" alt="Herramienta de recorte de J Clipboard." aria-hidden="true">
+      </div>
+    </div>
+  </section>
+
+  <!-- J Garage -->
+  <section class="tile soft" id="garage" aria-labelledby="t-garage">
+    <div class="copy reveal">
+      <img class="app-icon big" src="assets/img/icon-garage.png" alt="" width="128" height="128" loading="lazy">
+      <p class="tag">Próximamente</p>
+      <h2 id="t-garage">J Garage</h2>
+      <p class="head">El cuidado de tus vehículos, en orden.</p>
+      <p class="sub">Tus facturas, garantías y próximos mantenimientos, siempre a mano. Para iPhone.</p>
+    </div>
+    <ul class="points reveal">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg><strong>Facturas</strong>Guárdalas con una foto y revisa los datos sugeridos.</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><strong>Calendario</strong>Lleva tus próximos mantenimientos a tu calendario.</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.500"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><strong>Sin cuentas</strong>Sin servidores propios. Con respaldo en iCloud Drive.</li>
+    </ul>
+  </section>
+
+  <!-- Mosaico -->
+  <div class="grid reveal-group">
+    <section class="card navy" id="clipmac" aria-labelledby="t-clipmac">
+      <div class="copy">
+        <p class="tag">Próximamente</p>
+        <h2 id="t-clipmac">J Clipboard para Mac</h2>
+        <p class="sub">Portapapeles, capturas y OCR desde la barra de menús.</p>
+        <p class="links"><a href="https://clipboard.jplus2.com/es/">Más información ›</a></p>
+      </div>
+      <img class="art mac" src="assets/img/clipboard-mac.jpg" data-en="assets/img/clipboard-mac-en.jpg" width="626" height="900" loading="lazy" alt="Historial de J Clipboard en Mac.">
+    </section>
+
+    <section class="card" aria-labelledby="t-jphone">
+      <div class="copy">
+        <h2 id="t-jphone">jplus2 para iPhone</h2>
+        <p class="sub">Tu editor de código, en el bolsillo.</p>
+        <p class="links">
+          <a href="https://jplus2.com/es/">Más información ›</a>
+          <a href="https://apps.apple.com/us/app/jplus2-for-iphone/id6837368729">App Store ›</a>
+        </p>
+      </div>
+      <img class="art tall" src="assets/img/jplus2-iphone.jpg" width="460" height="1000" loading="lazy" alt="jplus2 en iPhone mostrando código Python.">
+    </section>
+
+    <section class="card pad" aria-labelledby="t-jpad">
+      <div class="copy">
+        <p class="tag">En revisión de Apple</p>
+        <h2 id="t-jpad">jplus2 para iPad</h2>
+        <p class="sub">Hecho para el tacto, el teclado y la app Archivos.</p>
+        <p class="links"><a href="https://jplus2.com/es/">Más información ›</a></p>
+      </div>
+      <img class="art wide" src="assets/img/jplus2-ipad-light.jpg" data-light="assets/img/jplus2-ipad-light.jpg" data-dark="assets/img/jplus2-ipad.jpg" width="1600" height="1200" loading="lazy" alt="jplus2 en iPad con un proyecto de código abierto.">
+    </section>
+
+    <section class="card lite" aria-labelledby="t-lite">
+      <div class="copy">
+        <p class="tag">Gratis</p>
+        <h2 id="t-lite">jplus2 Lite</h2>
+        <p class="sub">Lo esencial para leer y escribir código en 95 lenguajes.</p>
+        <p class="links"><a href="https://jplus2.com/es/">Descargar para Mac ›</a></p>
+      </div>
+      <p class="giant" aria-hidden="true">95<small>lenguajes</small></p>
+    </section>
+  </div>
+
+  <!-- Catálogo -->
+  <section class="catalog" id="apps" aria-labelledby="t-apps">
+    <h2 id="t-apps">Encuentra tu app.</h2>
+    <p class="sub">Busca por nombre o por lo que necesitas hacer.</p>
+    <div class="finder" hidden>
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <span class="sr">Buscar apps</span>
+        <input type="search" placeholder="Prueba «código», «portapapeles» o «auto»" autocomplete="off">
+      </label>
+      <div class="filter-row">
+        <div class="filters" role="group" aria-label="Filtrar por dispositivo">
+          <button type="button" data-filter="all" aria-pressed="true">Todas</button>
+          <button type="button" data-filter="mac" aria-pressed="false">Mac</button>
+          <button type="button" data-filter="iphone" aria-pressed="false">iPhone</button>
+          <button type="button" data-filter="ipad" aria-pressed="false">iPad</button>
+        </div>
+        <label class="switch"><input type="checkbox" id="only-now"><span></span>Solo disponibles</label>
+      </div>
+    </div>
+    <ul class="list">
+      <li data-keys="editor código programar desarrollo sql python ia">
+        <img src="assets/img/icon-jplus2-dark.png" alt="" width="96" height="96" loading="lazy">
+        <h3>jplus2</h3><p>Editor de código</p>
+        <ul class="versions">
+          <li data-os="mac" data-now="1"><div><strong>Mac</strong><small>$19.99</small></div><a class="btn small" href="https://apps.apple.com/app/jplus2/id6834867299" aria-label="Ver jplus2 en el Mac App Store">Ver</a></li>
+          <li data-os="mac" data-now="1"><div><strong>Lite para Mac</strong><small>Gratis</small></div><a class="btn small" href="https://jplus2.com/es/" aria-label="Obtener jplus2 Lite">Obtener</a></li>
+          <li data-os="iphone" data-now="1"><div><strong>iPhone</strong><small>$9.99</small></div><a class="btn small" href="https://apps.apple.com/us/app/jplus2-for-iphone/id6837368729" aria-label="Ver jplus2 para iPhone en el App Store">Ver</a></li>
+          <li data-os="ipad" data-now="0"><div><strong>iPad</strong><small>Pantalla grande</small></div><em>En revisión</em></li>
+        </ul>
+      </li>
+      <li data-keys="portapapeles copiar pegar fragmentos notas capturas pantalla ocr texto">
+        <img src="assets/img/icon-clipboard-ios.png" alt="" width="96" height="96" loading="lazy">
+        <h3>J Clipboard</h3><p>Portapapeles y fragmentos</p>
+        <ul class="versions">
+          <li data-os="iphone ipad" data-now="0"><div><strong>iPhone y iPad</strong><small>Historial y fragmentos</small></div><em>Próximamente</em></li>
+          <li data-os="mac" data-now="0"><div><strong>Mac</strong><small>Historial y capturas</small></div><em>Próximamente</em></li>
+        </ul>
+      </li>
+      <li data-keys="auto carro coche vehículo moto facturas garantías mantenimiento taller">
+        <img src="assets/img/icon-garage.png" alt="" width="96" height="96" loading="lazy">
+        <h3>J Garage</h3><p>Mantenimiento de vehículos</p>
+        <ul class="versions">
+          <li data-os="iphone" data-now="0"><div><strong>iPhone</strong><small>Vehículos del hogar</small></div><em>Próximamente</em></li>
+        </ul>
+      </li>
+    </ul>
+    <div class="empty" hidden>
+      <p>No encontramos una app con esos criterios.</p>
+      <button class="btn ghost" type="button">Borrar filtros</button>
+    </div>
+    <p class="count sr" aria-live="polite"></p>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="t-faq">
+    <h2 id="t-faq">Preguntas frecuentes.</h2>
+    <div class="qa">
+      <details name="faq"><summary>¿Qué apps puedo descargar hoy?</summary><p>jplus2 para Mac y jplus2 para iPhone en el App Store, y jplus2 Lite para Mac desde <a href="https://jplus2.com/es/">jplus2.com</a>.</p></details>
+      <details name="faq"><summary>¿Hay alguna app gratis?</summary><p>Sí. jplus2 Lite para Mac es gratis.</p></details>
+      <details name="faq"><summary>¿Cuánto cuesta jplus2?</summary><p>La versión completa para Mac cuesta $19.99 y la de iPhone $9.99, en dólares de EE. UU. El App Store muestra el precio final en tu moneda.</p></details>
+      <details name="faq"><summary>¿Cuándo salen las demás?</summary><p>jplus2 para iPad está en revisión de Apple. J Clipboard y J Garage están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí.</p></details>
+      <details name="faq"><summary>¿Está disponible en la Unión Europea?</summary><p>jplus2 para Mac y iPhone en el App Store todavía no está disponible en la Unión Europea: espera la verificación de Apple.</p></details>
+    </div>
+  </section>
+
+  <!-- Soporte -->
+  <section class="support" id="soporte" aria-labelledby="t-sop">
+    <h2 id="t-sop">¿Necesitas ayuda?</h2>
+    <p>Escríbenos o visita el sitio de cada app.</p>
+    <p class="cta">
+      <a class="btn" href="mailto:leiton@live.com">Contactar soporte</a>
+      <a class="btn ghost" href="https://jplus2.com/es/">Sitio de jplus2</a>
+      <a class="btn ghost" href="https://clipboard.jplus2.com/es/">Sitio de J Clipboard</a>
+    </p>
+  </section>
+</main>
+
+<footer>
+  <div class="foot">
+    <p class="notes">Precios en dólares de EE. UU. El App Store muestra el precio final en tu moneda. La disponibilidad corresponde al 1 de diciembre de 2026 y puede variar según el país. Las apps marcadas como «Próximamente» o «En revisión» todavía no se pueden descargar.</p>
+    <div class="cols">
+      <div><h4>Disponibles</h4><a href="https://apps.apple.com/app/jplus2/id6834867299">jplus2 para Mac</a><a href="https://apps.apple.com/us/app/jplus2-for-iphone/id6837368729">jplus2 para iPhone</a><a href="https://jplus2.com/es/">jplus2 Lite</a></div>
+      <div><h4>En camino</h4><a href="https://jplus2.com/es/">jplus2 para iPad</a><a href="https://clipboard.jplus2.com/es/">J Clipboard</a><a href="#garage">J Garage</a></div>
+      <div><h4>Soporte</h4><a href="mailto:leiton@live.com">Contacto</a></div>
+    </div>
+    <p class="legal"><img src="assets/img/jgl-icon.svg" alt="" width="20" height="20">© 2026 JGL Apps. Apple, Mac, iPhone, iPad, iCloud y App Store son marcas de Apple Inc. JGL Apps no está afiliada a Apple Inc.</p>
+  </div>
+</footer>
+
+<a class="to-top" href="#inicio" aria-label="Volver arriba"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

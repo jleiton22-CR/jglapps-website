@@ -1,0 +1,221 @@
+/* Idiomas: el español está escrito en index.html; aquí va su traducción al inglés.
+   La clave es el texto en español tal como aparece. Si cambias un texto, cambia también su clave. */
+(() => {
+  const EN = {
+    // Cabecera y portada
+    'JGL Apps — Apps para Mac, iPhone y iPad': 'JGL Apps — Apps for Mac, iPhone and iPad',
+    'El portal de las aplicaciones de JGL Apps: jplus2, J Clipboard y J Garage para Mac, iPhone y iPad.': 'The home of JGL Apps: jplus2, J Clipboard and J Garage for Mac, iPhone and iPad.',
+    'Saltar al contenido': 'Skip to content',
+    'Principal': 'Main',
+    'Idioma': 'Language',
+    'Cambiar a modo oscuro': 'Switch to dark mode',
+    'Cambiar a modo claro': 'Switch to light mode',
+    'Menú': 'Menu',
+    'Nosotros': 'About',
+    'Preguntas': 'FAQ',
+    'Soporte': 'Support',
+    'Ícono de JGL Apps': 'JGL Apps icon',
+    'Ideas grandes.': 'Big ideas.',
+    'Apps que caben en tu día.': 'Apps that fit your day.',
+    'JGL Apps crea herramientas para Mac, iPhone y iPad.': 'JGL Apps makes tools for Mac, iPhone and iPad.',
+    'Accesos rápidos': 'Quick links',
+
+    // Quiénes somos
+    'Quiénes somos': 'About us',
+    'Apps nativas y prácticas para tu trabajo y tu día a día.': 'Practical, native apps for your work and everyday life.',
+    'En JGL Apps creamos herramientas de productividad y utilidades para Mac, iPhone y iPad. Cada una se centra en algo concreto: escribir código, tener a mano lo que copias o cuidar tus vehículos.': 'At JGL Apps we make productivity tools and utilities for Mac, iPhone and iPad. Each one focuses on something specific: writing code, keeping what you copy within reach, or looking after your vehicles.',
+    'Para crear': 'To create',
+    'Un editor de código para programar en el Mac o revisar tu trabajo desde el teléfono.': 'A code editor to program on your Mac or review your work from your phone.',
+    'Para organizar': 'To organize',
+    'Utilidades que guardan lo que necesitas volver a usar: textos, fragmentos, facturas y fechas.': 'Utilities that keep what you need to use again: text, snippets, invoices and dates.',
+    'Con tu privacidad presente': 'With your privacy in mind',
+    'No necesitas una cuenta de JGL Apps. Tu contenido sale de tu dispositivo con funciones que tú usas, como compartir, sincronizar o consultar un asistente de IA.': 'You don’t need a JGL Apps account. Your content leaves your device through features you use, such as sharing, syncing or asking an AI assistant.',
+
+    // jplus2
+    'Un editor de código nativo.': 'A native code editor.',
+    'Rápido, completo y privado.': 'Fast, complete and private.',
+    'Para Mac y iPhone. La versión Lite para Mac es gratis.': 'For Mac and iPhone. The Lite version for Mac is free.',
+    'Más información': 'Learn more',
+    'Ver en el Mac App Store': 'View on the Mac App Store',
+    'Aún no disponible en la Unión Europea.': 'Not yet available in the European Union.',
+    'Funciones de jplus2': 'jplus2 features',
+    'Editor': 'Editor',
+    'Depurar': 'Debug',
+    'Asistente IA': 'AI assistant',
+    'Explorador, pestañas y resaltado de sintaxis para 95 lenguajes.': 'File explorer, tabs and syntax highlighting for 95 languages.',
+    'El editor de jplus2 con un proyecto de Python.': 'The jplus2 editor with a Python project.',
+    'Autocompletado mientras escribes. En la versión completa para Mac.': 'Autocomplete as you type. In the full Mac version.',
+    'Lista de autocompletado en jplus2.': 'Autocomplete list in jplus2.',
+    'Depurador de Python con puntos de interrupción y variables. En la versión completa para Mac.': 'Python debugger with breakpoints and variables. In the full Mac version.',
+    'El depurador de Python detenido en una línea.': 'The Python debugger paused on a line.',
+    'Consultas junto a tu código, con resultados en una tabla. En la versión completa para Mac; las conexiones varían según la edición.': 'Queries next to your code, with results in a table. In the full Mac version; available connections vary by edition.',
+    'Una consulta SQL con su tabla de resultados.': 'A SQL query with its results table.',
+    'Un asistente que ve tu archivo, con tu propia clave o un modelo local. En la versión completa para Mac.': 'An assistant that sees your file, with your own key or a local model. In the full Mac version.',
+    'El panel del asistente junto al editor.': 'The assistant panel next to the editor.',
+    'Pausar el recorrido': 'Pause the tour',
+    'Reproducir el recorrido': 'Play the tour',
+
+    // J Clipboard
+    'Próximamente': 'Coming soon',
+    'Lo que copias, siempre a mano.': 'What you copy, within reach.',
+    'Historial del portapapeles, fragmentos fijados y texto extraído de imágenes en iPhone y iPad.': 'Clipboard history, pinned snippets and text pulled from images on iPhone and iPad.',
+    'Historial': 'History',
+    'Texto, enlaces e imágenes en una sola lista.': 'Text, links and images in one list.',
+    'Fragmentos': 'Snippets',
+    'Respuestas, direcciones y enlaces, organizados con etiquetas.': 'Replies, addresses and links, organized with tags.',
+    'Recortar': 'Snip',
+    'Elige una foto, recorta una zona y lee su texto en tu dispositivo.': 'Pick a photo, snip an area and read its text on your device.',
+    'Historial de J Clipboard en iPhone.': 'J Clipboard history on iPhone.',
+    'Fragmentos fijados en J Clipboard.': 'Pinned snippets in J Clipboard.',
+    'Herramienta de recorte de J Clipboard.': 'The J Clipboard snipping tool.',
+
+    // J Garage
+    'El cuidado de tus vehículos, en orden.': 'Vehicle care, in order.',
+    'Tus facturas, garantías y próximos mantenimientos, siempre a mano. Para iPhone.': 'Your invoices, warranties and upcoming maintenance, always at hand. For iPhone.',
+    'Facturas': 'Invoices',
+    'Guárdalas con una foto y revisa los datos sugeridos.': 'Save them with a photo and review the suggested details.',
+    'Calendario': 'Calendar',
+    'Lleva tus próximos mantenimientos a tu calendario.': 'Add upcoming maintenance to your calendar.',
+    'Sin cuentas': 'No accounts',
+    'Sin servidores propios. Con respaldo en iCloud Drive.': 'No servers of our own. With backup to iCloud Drive.',
+
+    // Mosaico
+    'J Clipboard para Mac': 'J Clipboard for Mac',
+    'Portapapeles, capturas y OCR desde la barra de menús.': 'Clipboard, screenshots and OCR from the menu bar.',
+    'Más información ›': 'Learn more ›',
+    'Historial de J Clipboard en Mac.': 'J Clipboard history on Mac.',
+    'jplus2 para iPhone': 'jplus2 for iPhone',
+    'Tu editor de código, en el bolsillo.': 'Your code editor, in your pocket.',
+    'jplus2 en iPhone mostrando código Python.': 'jplus2 on iPhone showing Python code.',
+    'En revisión de Apple': 'In review at Apple',
+    'jplus2 para iPad': 'jplus2 for iPad',
+    'Hecho para el tacto, el teclado y la app Archivos.': 'Made for touch, the keyboard and the Files app.',
+    'jplus2 en iPad con un proyecto de código abierto.': 'jplus2 on iPad with a code project open.',
+    'Gratis': 'Free',
+    'Lo esencial para leer y escribir código en 95 lenguajes.': 'The essentials for reading and writing code in 95 languages.',
+    'Descargar para Mac ›': 'Download for Mac ›',
+    'lenguajes': 'languages',
+
+    // Buscador
+    'Encuentra tu app.': 'Find your app.',
+    'Busca por nombre o por lo que necesitas hacer.': 'Search by name or by what you need to do.',
+    'Buscar apps': 'Search apps',
+    'Prueba «código», «portapapeles» o «auto»': 'Try “code”, “clipboard” or “car”',
+    'Filtrar por dispositivo': 'Filter by device',
+    'Todas': 'All',
+    'Solo disponibles': 'Available only',
+    'Editor de código': 'Code editor',
+    'editor código programar desarrollo sql python ia': 'editor code programming development sql python ai',
+    'Ver': 'View',
+    'Ver jplus2 en el Mac App Store': 'View jplus2 on the Mac App Store',
+    'Lite para Mac': 'Lite for Mac',
+    'Obtener': 'Get',
+    'Obtener jplus2 Lite': 'Get jplus2 Lite',
+    'Ver jplus2 para iPhone en el App Store': 'View jplus2 for iPhone on the App Store',
+    'Pantalla grande': 'Big screen',
+    'En revisión': 'In review',
+    'Portapapeles y fragmentos': 'Clipboard and snippets',
+    'portapapeles copiar pegar fragmentos notas capturas pantalla ocr texto': 'clipboard copy paste snippets notes screenshots screen capture ocr text',
+    'iPhone y iPad': 'iPhone and iPad',
+    'Historial y fragmentos': 'History and snippets',
+    'Historial y capturas': 'History and screenshots',
+    'Mantenimiento de vehículos': 'Vehicle maintenance',
+    'auto carro coche vehículo moto facturas garantías mantenimiento taller': 'auto car vehicle motorcycle invoices warranties maintenance garage workshop',
+    'Vehículos del hogar': 'Household vehicles',
+    'No encontramos una app con esos criterios.': 'No app matches those filters.',
+    'Borrar filtros': 'Clear filters',
+
+    // Preguntas frecuentes
+    'Preguntas frecuentes.': 'Frequently asked questions.',
+    '¿Qué apps puedo descargar hoy?': 'Which apps can I download today?',
+    'jplus2 para Mac y jplus2 para iPhone en el App Store, y jplus2 Lite para Mac desde': 'jplus2 for Mac and jplus2 for iPhone on the App Store, and jplus2 Lite for Mac from',
+    '¿Hay alguna app gratis?': 'Is any app free?',
+    'Sí. jplus2 Lite para Mac es gratis.': 'Yes. jplus2 Lite for Mac is free.',
+    '¿Cuánto cuesta jplus2?': 'How much is jplus2?',
+    'La versión completa para Mac cuesta $19.99 y la de iPhone $9.99, en dólares de EE. UU. El App Store muestra el precio final en tu moneda.': 'The full Mac version is $19.99 and the iPhone version is $9.99, in US dollars. The App Store shows the final price in your currency.',
+    '¿Cuándo salen las demás?': 'When are the others coming?',
+    'jplus2 para iPad está en revisión de Apple. J Clipboard y J Garage están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí.': 'jplus2 for iPad is in review at Apple. J Clipboard and J Garage are marked “Coming soon” and have no date published here yet.',
+    '¿Está disponible en la Unión Europea?': 'Is it available in the European Union?',
+    'jplus2 para Mac y iPhone en el App Store todavía no está disponible en la Unión Europea: espera la verificación de Apple.': 'jplus2 for Mac and iPhone is not yet available on the App Store in the European Union: it is awaiting Apple’s verification.',
+
+    // Soporte y pie
+    '¿Necesitas ayuda?': 'Need help?',
+    'Escríbenos o visita el sitio de cada app.': 'Write to us or visit each app’s website.',
+    'Contactar soporte': 'Contact support',
+    'Sitio de jplus2': 'jplus2 website',
+    'Sitio de J Clipboard': 'J Clipboard website',
+    'Precios en dólares de EE. UU. El App Store muestra el precio final en tu moneda. La disponibilidad corresponde al 1 de diciembre de 2026 y puede variar según el país. Las apps marcadas como «Próximamente» o «En revisión» todavía no se pueden descargar.': 'Prices in US dollars. The App Store shows the final price in your currency. Availability is as of December 1, 2026 and may vary by country. Apps marked “Coming soon” or “In review” can’t be downloaded yet.',
+    'Disponibles': 'Available',
+    'jplus2 para Mac': 'jplus2 for Mac',
+    'En camino': 'On the way',
+    'Contacto': 'Contact',
+    '© 2026 JGL Apps. Apple, Mac, iPhone, iPad, iCloud y App Store son marcas de Apple Inc. JGL Apps no está afiliada a Apple Inc.': '© 2026 JGL Apps. Apple, Mac, iPhone, iPad, iCloud and App Store are trademarks of Apple Inc. JGL Apps is not affiliated with Apple Inc.',
+    'Volver arriba': 'Back to top'
+  };
+
+  // Sitios que tienen una dirección distinta en inglés
+  const LINKS = {
+    'https://jplus2.com/es/': 'https://jplus2.com/',
+    'https://clipboard.jplus2.com/es/': 'https://clipboard.jplus2.com/'
+  };
+  const ATTRS = ['alt', 'aria-label', 'placeholder', 'data-caption', 'data-alt', 'data-keys', 'content', 'href', 'src'];
+  const KEY = 'jgl-lang';
+  const has = key => Object.prototype.hasOwnProperty.call(EN, key);
+  const clean = text => text.replace(/\s+/g, ' ').trim();
+
+  /* Se guardan los originales en español una sola vez, antes de que main.js cambie nada */
+  const texts = [], attrs = [];
+  const walker = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT);
+  for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+    if (node.parentElement.closest('script, style')) continue;
+    const key = clean(node.data);
+    if (has(key)) texts.push([node, node.data, key]);
+  }
+  document.querySelectorAll('*').forEach(el => {
+    if (el.closest('.lang') && el.hasAttribute('data-lang')) return;
+    ATTRS.forEach(name => {
+      const value = el.getAttribute(name);
+      if (value === null) return;
+      let english;
+      if (name === 'href') english = LINKS[value];
+      else if (name === 'src') english = el.dataset.en;
+      else english = has(value) ? EN[value] : undefined;
+      if (english !== undefined) attrs.push([el, name, value, english]);
+    });
+  });
+
+  /* Detección: primer idioma del sistema (el que informa el navegador) que sea español o inglés; si no, inglés */
+  const system = () => {
+    const list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+    return list.map(l => l.slice(0, 2).toLowerCase()).find(l => l === 'es' || l === 'en') || 'en';
+  };
+  const stored = () => { try { const v = localStorage.getItem(KEY); return v === 'es' || v === 'en' ? v : null; } catch (e) { return null; } };
+  const listeners = [];
+  let lang = 'es', chosen = stored();
+
+  function apply(next) {
+    lang = next;
+    const english = lang === 'en';
+    document.documentElement.lang = lang;
+    texts.forEach(([node, original, key]) => {
+      node.data = english ? original.replace(original.trim(), () => EN[key]) : original;
+    });
+    attrs.forEach(([el, name, original, translated]) => el.setAttribute(name, english ? translated : original));
+    listeners.forEach(fn => fn(lang));
+    document.documentElement.classList.remove('i18n-wait');
+  }
+
+  window.i18n = {
+    get lang() { return lang; },
+    t: spanish => lang === 'en' && has(spanish) ? EN[spanish] : spanish,
+    // Elegir el idioma del sistema borra la preferencia guardada: la página vuelve a seguir al sistema
+    choose(next) {
+      chosen = next === system() ? null : next;
+      try { chosen ? localStorage.setItem(KEY, chosen) : localStorage.removeItem(KEY); } catch (e) {}
+      apply(next);
+    },
+    onChange: fn => listeners.push(fn)
+  };
+  addEventListener('languagechange', () => { if (!chosen) apply(system()); });
+  apply(chosen || system());
+})();
