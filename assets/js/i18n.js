@@ -144,6 +144,7 @@
     'Contactar soporte': 'Contact support',
     'Sitio de jplus2': 'jplus2 website',
     'Sitio de J Clipboard': 'J Clipboard website',
+    'Sitio de J Garage': 'J Garage website',
     'Precios en dólares de EE. UU. El App Store muestra el precio final en tu moneda. La disponibilidad corresponde al 1 de diciembre de 2026 y puede variar según el país. Las apps marcadas como «Próximamente» o «En revisión» todavía no se pueden descargar.': 'Prices in US dollars. The App Store shows the final price in your currency. Availability is as of December 1, 2026 and may vary by country. Apps marked “Coming soon” or “In review” can’t be downloaded yet.',
     'Disponibles': 'Available',
     'jplus2 para Mac': 'jplus2 for Mac',
@@ -156,7 +157,8 @@
   // Sitios que tienen una dirección distinta en inglés
   const LINKS = {
     'https://jplus2.com/es/': 'https://jplus2.com/',
-    'https://jclipboard.jglapps.com/es/': 'https://jclipboard.jglapps.com/'
+    'https://jclipboard.jglapps.com/es/': 'https://jclipboard.jglapps.com/',
+    'https://jgarage.jglapps.com/': 'https://jgarage.jglapps.com/en/'
   };
   const ATTRS = ['alt', 'aria-label', 'placeholder', 'data-caption', 'data-alt', 'data-keys', 'content', 'href', 'src'];
   const KEY = 'jgl-lang';
