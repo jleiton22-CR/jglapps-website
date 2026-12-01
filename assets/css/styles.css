@@ -176,6 +176,8 @@ h2{font-size:clamp(38px,6vw,56px);line-height:1.08;letter-spacing:-.02em;font-we
 .list img{width:96px;border-radius:22.5%}
 .list h3{font-size:22px;margin-top:16px;line-height:1.25}
 .list p{font-size:14px;margin-top:4px;color:var(--muted)}
+.site{display:inline-block;margin-top:8px;padding:4px 12px;border-radius:980px;font-size:14px;font-weight:600;background:rgba(0,113,227,.1);transition:background .2s,color .2s}
+.site:hover{background:var(--blue);color:#fff}
 .versions{list-style:none;width:100%;margin-top:18px;text-align:left}
 .versions li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 2px;border-top:1px solid var(--line)}
 .versions strong{display:block;font-size:15px}
