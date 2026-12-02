@@ -57,6 +57,10 @@
 
     // J Clipboard
     'Próximamente': 'Coming soon',
+    'Ya disponible': 'Available now',
+    'Ver en el App Store': 'View on the App Store',
+    'Ver J Garage en el App Store': 'View J Garage on the App Store',
+    'J Garage para iPhone': 'J Garage for iPhone',
     'Lo que copias, siempre a mano.': 'What you copy, within reach.',
     'Historial del portapapeles, fragmentos fijados y texto extraído de imágenes en iPhone y iPad.': 'Clipboard history, pinned snippets and text pulled from images on iPhone and iPad.',
     'Historial': 'History',
@@ -128,15 +132,17 @@
     // Preguntas frecuentes
     'Preguntas frecuentes.': 'Frequently asked questions.',
     '¿Qué apps puedo descargar hoy?': 'Which apps can I download today?',
-    'jplus2 para Mac y jplus2 para iPhone en el App Store, y jplus2 Lite para Mac desde': 'jplus2 for Mac and jplus2 for iPhone on the App Store, and jplus2 Lite for Mac from',
+    'jplus2 para Mac, jplus2 para iPhone y J Garage para iPhone en el App Store, y jplus2 Lite para Mac desde': 'jplus2 for Mac, jplus2 for iPhone and J Garage for iPhone on the App Store, and jplus2 Lite for Mac from',
     '¿Hay alguna app gratis?': 'Is any app free?',
     'Sí. jplus2 Lite para Mac es gratis.': 'Yes. jplus2 Lite for Mac is free.',
     '¿Cuánto cuesta jplus2?': 'How much is jplus2?',
     'La versión completa para Mac cuesta $19.99 y la de iPhone $9.99, en dólares de EE. UU. El App Store muestra el precio final en tu moneda.': 'The full Mac version is $19.99 and the iPhone version is $9.99, in US dollars. The App Store shows the final price in your currency.',
     '¿Cuándo salen las demás?': 'When are the others coming?',
-    'jplus2 para iPad está en revisión de Apple. J Clipboard y J Garage están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí.': 'jplus2 for iPad is in review at Apple. J Clipboard and J Garage are marked “Coming soon” and have no date published here yet.',
+    '¿Cuánto cuesta J Garage?': 'How much is J Garage?',
+    'Se descarga gratis e incluye 14 días de prueba con todas las funciones. Después hay una compra única, sin suscripción: $2.99 por un vehículo o $5.99 por vehículos ilimitados, en dólares de EE. UU. El App Store muestra el precio final en tu moneda.': 'It is free to download and includes a 14-day trial with every feature. After that there is a one-time purchase, no subscription: $2.99 for one vehicle or $5.99 for unlimited vehicles, in US dollars. The App Store shows the final price in your currency.',
+    'jplus2 para iPad está en revisión de Apple. J Clipboard está marcada como «Próximamente» y todavía no tiene fecha publicada aquí.': 'jplus2 for iPad is in review at Apple. J Clipboard is marked “Coming soon” and has no date published here yet.',
     '¿Está disponible en la Unión Europea?': 'Is it available in the European Union?',
-    'jplus2 para Mac y iPhone en el App Store todavía no está disponible en la Unión Europea: espera la verificación de Apple.': 'jplus2 for Mac and iPhone is not yet available on the App Store in the European Union: it is awaiting Apple’s verification.',
+    'jplus2 para Mac y iPhone, y J Garage, todavía no están disponibles en el App Store de la Unión Europea (comprobado el 2 de diciembre de 2026).': 'jplus2 for Mac and iPhone, and J Garage, are not yet available on the App Store in the European Union (checked on December 2, 2026).',
 
     // Soporte y pie
     '¿Necesitas ayuda?': 'Need help?',
@@ -145,7 +151,7 @@
     'Sitio de jplus2': 'jplus2 website',
     'Sitio de J Clipboard': 'J Clipboard website',
     'Sitio de J Garage': 'J Garage website',
-    'Precios en dólares de EE. UU. El App Store muestra el precio final en tu moneda. La disponibilidad corresponde al 1 de diciembre de 2026 y puede variar según el país. Las apps marcadas como «Próximamente» o «En revisión» todavía no se pueden descargar.': 'Prices in US dollars. The App Store shows the final price in your currency. Availability is as of December 1, 2026 and may vary by country. Apps marked “Coming soon” or “In review” can’t be downloaded yet.',
+    'Precios en dólares de EE. UU. El App Store muestra el precio final en tu moneda. La disponibilidad corresponde al 2 de diciembre de 2026 y puede variar según el país. Las apps marcadas como «Próximamente» o «En revisión» todavía no se pueden descargar.': 'Prices in US dollars. The App Store shows the final price in your currency. Availability is as of December 2, 2026 and may vary by country. Apps marked “Coming soon” or “In review” can’t be downloaded yet.',
     'Disponibles': 'Available',
     'jplus2 para Mac': 'jplus2 for Mac',
     'En camino': 'On the way',
