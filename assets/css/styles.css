@@ -84,6 +84,18 @@ h2{font-size:clamp(38px,6vw,56px);line-height:1.08;letter-spacing:-.02em;font-we
 .kinds svg{width:30px;height:30px;color:var(--link);margin-bottom:16px}
 .kinds strong{display:block;color:var(--ink);font-size:19px;line-height:1.25;margin-bottom:8px}
 
+/* Acerca del fundador */
+.founder{max-width:1020px;margin:auto;padding:0 20px 96px}
+.founder-card{display:flex;align-items:center;gap:40px;background:var(--soft);border-radius:28px;padding:40px}
+.avatar{flex:none;width:136px;height:136px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:46px;font-weight:700;letter-spacing:.02em;background:linear-gradient(135deg,#0a1740,#2557d6 55%,#8a46ee);box-shadow:0 14px 34px rgba(46,60,170,.3)}
+.who{text-align:left}
+.who h2{font-size:clamp(32px,4.6vw,46px)}
+.role{margin-top:6px;font-weight:600;color:var(--link)}
+.who .bio{margin:14px 0 0;max-width:640px;font-size:clamp(16px,1.9vw,19px)}
+.who .cta{justify-content:flex-start;margin-top:20px}
+.kinds.two{grid-template-columns:repeat(2,1fr);margin-top:12px}
+.founder .fine{max-width:640px;margin:22px auto 0;text-align:center}
+
 /* Secciones grandes */
 .tile{text-align:center;padding:80px 20px 0;overflow:hidden;margin-bottom:12px}
 .copy{max-width:760px;margin:auto}
@@ -238,7 +250,11 @@ footer{background:var(--soft);border-top:1px solid var(--line);font-size:12px;co
   .js .nav ul.open{display:flex}
 }
 @media (max-width:900px){
-  .grid,.points,.kinds{grid-template-columns:1fr}
+  .grid,.points,.kinds,.kinds.two{grid-template-columns:1fr}
+  .founder{padding-bottom:64px}
+  .founder-card{flex-direction:column;text-align:center;gap:24px;padding:32px 24px}
+  .who{text-align:center}
+  .who .cta{justify-content:center}
   .about{padding:64px 20px}
   .card{height:540px}
   .art.mac{width:220px}

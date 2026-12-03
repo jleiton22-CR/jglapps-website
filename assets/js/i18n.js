@@ -31,6 +31,23 @@
     'Con tu privacidad presente': 'With your privacy in mind',
     'No necesitas una cuenta de JGL Apps. Tu contenido sale de tu dispositivo con funciones que tú usas, como compartir, sincronizar o consultar un asistente de IA.': 'You don’t need a JGL Apps account. Your content leaves your device through features you use, such as sharing, syncing or asking an AI assistant.',
 
+    // Acerca del fundador
+    'Fundador': 'Founder',
+    'Acerca del fundador': 'About the founder',
+    'Fundador de JGL Apps · Costa Rica': 'Founder of JGL Apps · Costa Rica',
+    'Más de 20 años trabajando con datos, analítica e ingeniería de software, con equipos y proyectos en HP, VMware, Walmart, Pfizer e Intel. Hoy lidera ingeniería de datos a escala empresarial y diseña y publica las apps de JGL Apps: herramientas nativas para Mac, iPhone y iPad.': 'Over 20 years working with data, analytics and software engineering, with teams and projects at HP, VMware, Walmart, Pfizer and Intel. Today he leads data engineering at enterprise scale and designs and publishes the JGL Apps apps: native tools for Mac, iPhone and iPad.',
+    'Ver perfil en LinkedIn ↗': 'View LinkedIn profile ↗',
+    'Ver el perfil de Jason G. Leiton en LinkedIn': 'View Jason G. Leiton’s profile on LinkedIn',
+    'Trayectoria': 'Career',
+    'Datos, analítica y tecnología en HP, VMware, Walmart, Pfizer e Intel.': 'Data, analytics and technology at HP, VMware, Walmart, Pfizer and Intel.',
+    'Formación': 'Education',
+    'Maestría en Inteligencia Artificial en curso, en la Universidad Latina de Costa Rica. Programas ejecutivos en las universidades de Chicago y Cambridge.': 'Master’s in Artificial Intelligence in progress at Universidad Latina de Costa Rica. Executive programs at the universities of Chicago and Cambridge.',
+    'Reconocimientos': 'Awards',
+    'Best Application of Technology, IIA Annual Conference (2020–2021). Intel IT Division Recognition Award (2022 y 2023).': 'Best Application of Technology, IIA Annual Conference (2020–2021). Intel IT Division Recognition Award (2022 and 2023).',
+    'Idiomas': 'Languages',
+    'Español nativo e inglés profesional, como este sitio.': 'Native Spanish and professional English, like this site.',
+    'JGL Apps es un proyecto independiente de Jason. Las opiniones y los productos son personales y no representan a ninguno de sus empleadores, actuales o anteriores.': 'JGL Apps is an independent project of Jason’s. The opinions and products are personal and do not represent any of his current or former employers.',
+
     // jplus2
     'Un editor de código nativo.': 'A native code editor.',
     'Rápido, completo y privado.': 'Fast, complete and private.',
