@@ -84,6 +84,11 @@ h2{font-size:clamp(38px,6vw,56px);line-height:1.08;letter-spacing:-.02em;font-we
 .kinds svg{width:30px;height:30px;color:var(--link);margin-bottom:16px}
 .kinds strong{display:block;color:var(--ink);font-size:19px;line-height:1.25;margin-bottom:8px}
 
+/* G&J Chess */
+.stage{max-width:980px;margin:40px auto 0}
+.window.chess img{aspect-ratio:1600/989}
+#chess .points{margin-top:44px;padding-bottom:44px}
+
 /* Acerca del fundador */
 .founder{max-width:1020px;margin:auto;padding:0 20px 96px}
 .founder-card{display:flex;align-items:center;gap:40px;background:var(--soft);border-radius:28px;padding:40px}
@@ -276,9 +281,9 @@ footer{background:var(--soft);border-top:1px solid var(--line);font-size:12px;co
   .intro{padding-top:48px}
   .mark{width:108px}
   .dock{gap:0;padding:18px 4px 12px;margin-top:36px;display:flex;justify-content:space-around;border-radius:32px}
-  .dock a{width:auto;gap:8px;font-size:13px;text-align:center}
+  .dock a{width:auto;gap:8px;font-size:12px;text-align:center}
   .dock li{flex:1;min-width:0}
-  .dock img{width:clamp(72px,23vw,92px)}
+  .dock img{width:clamp(54px,18vw,76px)}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

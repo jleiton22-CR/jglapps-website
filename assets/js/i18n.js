@@ -4,7 +4,7 @@
   const EN = {
     // Cabecera y portada
     'JGL Apps — Apps para Mac, iPhone y iPad': 'JGL Apps — Apps for Mac, iPhone and iPad',
-    'El portal de las aplicaciones de JGL Apps: jplus2, J Clipboard y J Garage para Mac, iPhone y iPad.': 'The home of JGL Apps: jplus2, J Clipboard and J Garage for Mac, iPhone and iPad.',
+    'El portal de las aplicaciones de JGL Apps: jplus2, J Clipboard, J Garage y G&J Chess para Mac, iPhone y iPad.': 'The home of JGL Apps: jplus2, J Clipboard, J Garage and G&J Chess for Mac, iPhone and iPad.',
     'Saltar al contenido': 'Skip to content',
     'Principal': 'Main',
     'Idioma': 'Language',
@@ -23,7 +23,7 @@
     // Quiénes somos
     'Quiénes somos': 'About us',
     'Apps nativas y prácticas para tu trabajo y tu día a día.': 'Practical, native apps for your work and everyday life.',
-    'En JGL Apps creamos herramientas de productividad y utilidades para Mac, iPhone y iPad. Cada una se centra en algo concreto: escribir código, tener a mano lo que copias o cuidar tus vehículos.': 'At JGL Apps we make productivity tools and utilities for Mac, iPhone and iPad. Each one focuses on something specific: writing code, keeping what you copy within reach, or looking after your vehicles.',
+    'En JGL Apps creamos herramientas de productividad, utilidades y juegos para Mac, iPhone y iPad. Cada una se centra en algo concreto: escribir código, tener a mano lo que copias, cuidar tus vehículos o jugar una partida de ajedrez.': 'At JGL Apps we make productivity tools, utilities and games for Mac, iPhone and iPad. Each one focuses on something specific: writing code, keeping what you copy within reach, looking after your vehicles or playing a game of chess.',
     'Para crear': 'To create',
     'Un editor de código para programar en el Mac o revisar tu trabajo desde el teléfono.': 'A code editor to program on your Mac or review your work from your phone.',
     'Para organizar': 'To organize',
@@ -102,6 +102,23 @@
     'Sin cuentas': 'No accounts',
     'Sin servidores propios. Con respaldo en iCloud Drive.': 'No servers of our own. With backup to iCloud Drive.',
 
+    // G&J Chess
+    'Ajedrez y damas en 3D, para jugar entre dos.': 'Chess and checkers in 3D, for two.',
+    'Un juego nativo para Mac e iPad: dos jugadores en la misma pantalla, o contra la computadora.': 'A native game for Mac and iPad: two players on the same screen, or against the computer.',
+    'Mac con macOS 15 o posterior · iPad con iOS 17 o posterior · Sin cuentas, anuncios ni rastreo.': 'Mac with macOS 15 or later · iPad with iOS 17 or later · No accounts, ads or tracking.',
+    'El tablero 3D con las reglas completas del ajedrez, la lista de jugadas y el reloj.': 'The 3D board with the full rules of chess, the move list and the clock.',
+    'G&J Chess en Mac: tablero de ajedrez en 3D con la lista de jugadas.': 'G&J Chess on Mac: a 3D chess board with the move list.',
+    'Nativo': 'Native',
+    'Escrito en Swift y SwiftUI, sin bibliotecas de terceros.': 'Written in Swift and SwiftUI, with no third-party libraries.',
+    'Privado': 'Private',
+    'Sin cuentas, anuncios ni rastreo. Tus ajustes se quedan en tu dispositivo.': 'No accounts, ads or tracking. Your settings stay on your device.',
+    'Dos formas de jugar': 'Two ways to play',
+    'Dos jugadores en la misma pantalla, o contra la computadora en tres niveles.': 'Two players on the same screen, or against the computer at three levels.',
+    'Ajedrez y damas en 3D': 'Chess and checkers in 3D',
+    'ajedrez damas juego juegos tablero 3d dos jugadores computadora': 'chess checkers game games board 3d two players computer',
+    'macOS 15 o posterior': 'macOS 15 or later',
+    'iOS 17 o posterior': 'iOS 17 or later',
+
     // Mosaico
     'J Clipboard para Mac': 'J Clipboard for Mac',
     'Portapapeles, capturas y OCR desde la barra de menús.': 'Clipboard, screenshots and OCR from the menu bar.',
@@ -162,7 +179,7 @@
     'Se descarga gratis. Pro es una compra opcional dentro de la app, y el App Store muestra su precio en tu moneda.': 'It is a free download. Pro is an optional purchase inside the app, and the App Store shows its price in your currency.',
     '¿Cuánto cuesta J Garage?': 'How much is J Garage?',
     'Se descarga gratis e incluye 14 días de prueba con todas las funciones. Después hay una compra única, sin suscripción: $2.99 por un vehículo o $5.99 por vehículos ilimitados, en dólares de EE. UU. El App Store muestra el precio final en tu moneda.': 'It is free to download and includes a 14-day trial with every feature. After that there is a one-time purchase, no subscription: $2.99 for one vehicle or $5.99 for unlimited vehicles, in US dollars. The App Store shows the final price in your currency.',
-    'jplus2 para iPad está en revisión de Apple. J Clipboard para Mac está marcada como «Próximamente» y todavía no tiene fecha publicada aquí.': 'jplus2 for iPad is in review at Apple. J Clipboard for Mac is marked “Coming soon” and has no date published here yet.',
+    'jplus2 para iPad está en revisión de Apple. J Clipboard para Mac y G&J Chess están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí.': 'jplus2 for iPad is in review at Apple. J Clipboard for Mac and G&J Chess are marked “Coming soon” and have no date published here yet.',
     '¿Está disponible en la Unión Europea?': 'Is it available in the European Union?',
     'jplus2 para Mac y iPhone, J Clipboard y J Garage todavía no están disponibles en el App Store de la Unión Europea (comprobado el 2 de diciembre de 2026).': 'jplus2 for Mac and iPhone, J Clipboard and J Garage are not yet available on the App Store in the European Union (checked on December 2, 2026).',
 
@@ -173,6 +190,7 @@
     'Sitio de jplus2': 'jplus2 website',
     'Sitio de J Clipboard': 'J Clipboard website',
     'Sitio de J Garage': 'J Garage website',
+    'Sitio de G&J Chess': 'G&J Chess website',
     'Precios en dólares de EE. UU. El App Store muestra el precio final en tu moneda. La disponibilidad corresponde al 2 de diciembre de 2026 y puede variar según el país. Las apps marcadas como «Próximamente» o «En revisión» todavía no se pueden descargar.': 'Prices in US dollars. The App Store shows the final price in your currency. Availability is as of December 2, 2026 and may vary by country. Apps marked “Coming soon” or “In review” can’t be downloaded yet.',
     'Disponibles': 'Available',
     'jplus2 para Mac': 'jplus2 for Mac',
@@ -186,7 +204,8 @@
   const LINKS = {
     'https://jplus2.com/es/': 'https://jplus2.com/',
     'https://jclipboard.jglapps.com/es/': 'https://jclipboard.jglapps.com/',
-    'https://jgarage.jglapps.com/': 'https://jgarage.jglapps.com/en/'
+    'https://jgarage.jglapps.com/': 'https://jgarage.jglapps.com/en/',
+    'https://gjchess.jglapps.com/es/': 'https://gjchess.jglapps.com/'
   };
   const ATTRS = ['alt', 'aria-label', 'placeholder', 'data-caption', 'data-alt', 'data-keys', 'content', 'href', 'src'];
   const KEY = 'jgl-lang';
