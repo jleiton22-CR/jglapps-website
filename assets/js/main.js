@@ -84,17 +84,6 @@
     screens.forEach((img, n) => { img.classList.toggle('on', n === i); img.toggleAttribute('aria-hidden', n !== i); });
   }));
 
-  /* Dock con ampliación, como en macOS (solo con ratón) */
-  const dock = $('.dock'), icons = $$('img', dock);
-  if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    dock.addEventListener('pointermove', e => {
-      if (calm.matches) return;
-      const xs = icons.map(i => { const r = i.parentElement.getBoundingClientRect(); return r.left + r.width / 2; });
-      icons.forEach((img, n) => img.style.setProperty('--z', 1 + .2 * Math.max(0, 1 - Math.abs(e.clientX - xs[n]) / 220)));
-    });
-    dock.addEventListener('pointerleave', () => icons.forEach(i => i.style.removeProperty('--z')));
-  }
-
   /* Buscador y filtros */
   const finder = $('.finder'), input = $('input[type=search]', finder), onlyNow = $('#only-now'),
         filterBtns = $$('[data-filter]', finder), items = $$('.list > li'), empty = $('.empty'), count = $('.count');
