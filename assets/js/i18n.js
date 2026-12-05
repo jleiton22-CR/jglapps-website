@@ -230,7 +230,7 @@
     // Página /business
     'Para empresas': 'For business',
     'JGL Apps para empresas — PDF privado y herramientas de datos para Mac, iPhone y iPad': 'JGL Apps for business — private PDF and data tools for Mac, iPhone and iPad',
-    'Herramientas nativas que trabajan en el dispositivo: J PDF (redacción segura sin servidores) y jplus2. Para bufetes, contadores, clínicas y aseguradoras de Costa Rica.': 'Native tools that work on the device: J PDF (secure redaction with no servers) and jplus2. For law firms, accountants, clinics and insurers in Costa Rica.',
+    'Herramientas nativas que trabajan en el dispositivo: J PDF (redacción segura sin servidores) y jplus2. Para bufetes, contadores, clínicas y aseguradoras de todo el mundo.': 'Native tools that work on the device: J PDF (secure redaction with no servers) and jplus2. For law firms, accountants, clinics and insurers around the world.',
     'Bufetes': 'Law firms',
     'Redacta datos sensibles de expedientes y contratos antes de compartirlos, sin subir el archivo a ningún servidor.': 'Redact sensitive data in case files and contracts before sharing them, without uploading the file to any server.',
     'Contadores': 'Accountants',
@@ -240,7 +240,7 @@
     'Aseguradoras': 'Insurers',
     'Procesa pólizas y reclamos con OCR, formularios y redacción, sin cuentas y sin rastreo.': 'Process policies and claims with OCR, forms and redaction, with no accounts and no tracking.',
     'PDF privado y herramientas de datos para tu equipo.': 'Private PDF and data tools for your team.',
-    'Apps nativas para Mac, iPhone y iPad que trabajan en el dispositivo, sin cuentas, sin anuncios y sin rastreo. Pensadas para bufetes, contadores, clínicas y aseguradoras de Costa Rica.': 'Native apps for Mac, iPhone and iPad that work on the device, with no accounts, no ads and no tracking. Built for law firms, accountants, clinics and insurers in Costa Rica.',
+    'Apps nativas para Mac, iPhone y iPad que trabajan en el dispositivo, sin cuentas, sin anuncios y sin rastreo. Pensadas para bufetes, contadores, clínicas y aseguradoras de todo el mundo.': 'Native apps for Mac, iPhone and iPad that work on the device, with no accounts, no ads and no tracking. Built for law firms, accountants, clinics and insurers around the world.',
     'Escríbenos': 'Contact us',
     'J PDF': 'J PDF',
     'Une, divide, firma, aplica OCR y redacta PDFs en tu dispositivo, sin servidores. Redacción segura con detección de datos sensibles y limpieza de metadatos. Próximamente: aún no está en el App Store.': 'Merge, split, sign, OCR and redact PDFs on your device, with no servers. Secure redaction with detection of sensitive data and metadata cleanup. Coming soon: not on the App Store yet.',
