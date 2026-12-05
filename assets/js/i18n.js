@@ -118,14 +118,16 @@
     'Nada sale de tu dispositivo': 'Nothing leaves your device',
     'Las herramientas web suben tus archivos a sus servidores. J PDF trabaja en local y funciona sin conexión.': 'Web tools upload your files to their servers. J PDF works locally and also works offline.',
     'Pagas una vez': 'Pay once',
-    'Una compra única de $2.99 para Mac, iPhone y iPad, sin suscripción. Leer PDFs es siempre gratis.': 'A one-time $2.99 purchase for Mac, iPhone and iPad, with no subscription. Reading PDFs is always free.',
+    'macOS 14 o posterior · $9.99 previsto': 'macOS 14 or later · $9.99 expected',
+    'iOS 17 o posterior · compra universal': 'iOS 17 or later · universal purchase',
+    'Una compra única de $9.99 para Mac, iPhone y iPad, sin suscripción. Leer PDFs es siempre gratis.': 'A one-time $9.99 purchase for Mac, iPhone and iPad, with no subscription. Reading PDFs is always free.',
     'Todo en un solo lugar': 'Everything in one place',
     'Redacción segura, OCR, firma, formularios y más, sin saltar de una web a otra.': 'Secure redaction, OCR, signing, forms and more, without hopping from one website to another.',
     'Herramientas PDF privadas': 'Private PDF tools',
     'pdf documentos unir dividir firmar redactar ocr comprimir anotar formularios escanear': 'pdf documents merge split sign redact ocr compress annotate forms scan',
     'macOS 14 o posterior': 'macOS 14 or later',
     '¿Cuánto costará J PDF?': 'How much will J PDF cost?',
-    'Se descargará gratis, con 10 días de prueba con todas las herramientas. Después habrá una compra única de $2.99, sin suscripción, y leer PDFs seguirá siendo gratis. Es el precio previsto y puede cambiar hasta su publicación.': 'It will be a free download with a 10-day trial of every tool. After that there will be a one-time $2.99 purchase, no subscription, and reading PDFs will stay free. This is the planned price and may change before release.',
+    'Se descargará gratis, con 10 días de prueba con todas las herramientas. Después habrá una compra única de $9.99, sin suscripción, y leer PDFs seguirá siendo gratis. Es el precio previsto y puede cambiar hasta su publicación.': 'It will be a free download with a 10-day trial of every tool. After that there will be a one-time $9.99 purchase, no subscription, and reading PDFs will stay free. This is the planned price and may change before release.',
     'Sitio de J PDF': 'J PDF website',
 
     // G&J Chess
