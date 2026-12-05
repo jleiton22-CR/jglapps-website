@@ -88,7 +88,7 @@ h2{font-size:clamp(38px,6vw,56px);line-height:1.08;letter-spacing:-.02em;font-we
 /* G&J Chess */
 .stage{max-width:980px;margin:40px auto 0}
 .window.chess img{aspect-ratio:1600/989}
-#chess .points{margin-top:44px;padding-bottom:44px}
+#chess .points,#pdf .points{margin-top:44px;padding-bottom:44px}
 
 /* Acerca del fundador */
 .founder{max-width:1020px;margin:auto;padding:0 20px 96px}

@@ -4,7 +4,7 @@
   const EN = {
     // Cabecera y portada
     'JGL Apps — Apps para Mac, iPhone y iPad': 'JGL Apps — Apps for Mac, iPhone and iPad',
-    'El portal de las aplicaciones de JGL Apps: jplus2, J Clipboard, J Garage y G&J Chess para Mac, iPhone y iPad.': 'The home of JGL Apps: jplus2, J Clipboard, J Garage and G&J Chess for Mac, iPhone and iPad.',
+    'El portal de las aplicaciones de JGL Apps: jplus2, J Clipboard, J Garage, J PDF y G&J Chess para Mac, iPhone y iPad.': 'The home of JGL Apps: jplus2, J Clipboard, J Garage, J PDF and G&J Chess for Mac, iPhone and iPad.',
     'Saltar al contenido': 'Skip to content',
     'Principal': 'Main',
     'Idioma': 'Language',
@@ -23,7 +23,7 @@
     // Quiénes somos
     'Quiénes somos': 'About us',
     'Apps nativas y prácticas para tu trabajo y tu día a día.': 'Practical, native apps for your work and everyday life.',
-    'En JGL Apps creamos herramientas de productividad, utilidades y juegos para Mac, iPhone y iPad. Cada una se centra en algo concreto: escribir código, tener a mano lo que copias, cuidar tus vehículos o jugar una partida de ajedrez.': 'At JGL Apps we make productivity tools, utilities and games for Mac, iPhone and iPad. Each one focuses on something specific: writing code, keeping what you copy within reach, looking after your vehicles or playing a game of chess.',
+    'En JGL Apps creamos herramientas de productividad, utilidades y juegos para Mac, iPhone y iPad. Cada una se centra en algo concreto: escribir código, tener a mano lo que copias, cuidar tus vehículos, trabajar con tus PDFs o jugar una partida de ajedrez.': 'At JGL Apps we make productivity tools, utilities and games for Mac, iPhone and iPad. Each one focuses on something specific: writing code, keeping what you copy within reach, looking after your vehicles, working with your PDFs or playing a game of chess.',
     'Para crear': 'To create',
     'Un editor de código para programar en el Mac o revisar tu trabajo desde el teléfono.': 'A code editor to program on your Mac or review your work from your phone.',
     'Para organizar': 'To organize',
@@ -102,6 +102,32 @@
     'Sin cuentas': 'No accounts',
     'Sin servidores propios. Con respaldo en iCloud Drive.': 'No servers of our own. With backup to iCloud Drive.',
 
+    // J PDF
+    'Todas las herramientas PDF. Nada se sube.': 'Every PDF tool. Nothing uploaded.',
+    'Lee, anota, une, divide, firma, redacta y comprime PDFs en tu Mac, iPhone y iPad, todo en tu dispositivo y sin suscripción.': 'Read, mark up, merge, split, sign, redact and compress PDFs on your Mac, iPhone and iPad, all on your device and with no subscription.',
+    'Mac con macOS 14 o posterior · iPhone y iPad con iOS 17 o posterior · 10 días de prueba, luego compra única · Sin cuentas, anuncios ni rastreo.': 'Mac with macOS 14 or later · iPhone and iPad with iOS 17 or later · 10-day trial, then a one-time purchase · No accounts, ads or tracking.',
+    'Visor': 'Viewer',
+    'Miniaturas, búsqueda y modos claro, sepia y noche.': 'Thumbnails, search, and light, sepia and night modes.',
+    'Herramientas': 'Tools',
+    'Une, divide, rota, extrae, convierte y comprime desde un solo menú.': 'Merge, split, rotate, extract, convert and compress from a single menu.',
+    'Anotar': 'Annotate',
+    'Resalta, subraya, tacha y añade notas adhesivas.': 'Highlight, underline, strike out and add sticky notes.',
+    'El visor de J PDF en iPhone.': 'The J PDF viewer on iPhone.',
+    'El menú de herramientas de J PDF.': 'The J PDF tools menu.',
+    'Anotaciones y notas adhesivas en J PDF.': 'Annotations and sticky notes in J PDF.',
+    'Nada sale de tu dispositivo': 'Nothing leaves your device',
+    'Las herramientas web suben tus archivos a sus servidores. J PDF trabaja en local y funciona sin conexión.': 'Web tools upload your files to their servers. J PDF works locally and also works offline.',
+    'Pagas una vez': 'Pay once',
+    'Una compra única de $2.99 para Mac, iPhone y iPad, sin suscripción. Leer PDFs es siempre gratis.': 'A one-time $2.99 purchase for Mac, iPhone and iPad, with no subscription. Reading PDFs is always free.',
+    'Todo en un solo lugar': 'Everything in one place',
+    'Redacción segura, OCR, firma, formularios y más, sin saltar de una web a otra.': 'Secure redaction, OCR, signing, forms and more, without hopping from one website to another.',
+    'Herramientas PDF privadas': 'Private PDF tools',
+    'pdf documentos unir dividir firmar redactar ocr comprimir anotar formularios escanear': 'pdf documents merge split sign redact ocr compress annotate forms scan',
+    'macOS 14 o posterior': 'macOS 14 or later',
+    '¿Cuánto costará J PDF?': 'How much will J PDF cost?',
+    'Se descargará gratis, con 10 días de prueba con todas las herramientas. Después habrá una compra única de $2.99, sin suscripción, y leer PDFs seguirá siendo gratis. Es el precio previsto y puede cambiar hasta su publicación.': 'It will be a free download with a 10-day trial of every tool. After that there will be a one-time $2.99 purchase, no subscription, and reading PDFs will stay free. This is the planned price and may change before release.',
+    'Sitio de J PDF': 'J PDF website',
+
     // G&J Chess
     'Ajedrez y damas en 3D, para jugar entre dos.': 'Chess and checkers in 3D, for two.',
     'Un juego nativo para Mac e iPad: dos jugadores en la misma pantalla, o contra la computadora.': 'A native game for Mac and iPad: two players on the same screen, or against the computer.',
@@ -179,7 +205,7 @@
     'Se descarga gratis. Pro es una compra opcional dentro de la app, y el App Store muestra su precio en tu moneda.': 'It is a free download. Pro is an optional purchase inside the app, and the App Store shows its price in your currency.',
     '¿Cuánto cuesta J Garage?': 'How much is J Garage?',
     'Se descarga gratis e incluye 14 días de prueba con todas las funciones. Después hay una compra única, sin suscripción: $2.99 por un vehículo o $5.99 por vehículos ilimitados, en dólares de EE. UU. El App Store muestra el precio final en tu moneda.': 'It is free to download and includes a 14-day trial with every feature. After that there is a one-time purchase, no subscription: $2.99 for one vehicle or $5.99 for unlimited vehicles, in US dollars. The App Store shows the final price in your currency.',
-    'jplus2 para iPad está en revisión de Apple. J Clipboard para Mac y G&J Chess están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí.': 'jplus2 for iPad is in review at Apple. J Clipboard for Mac and G&J Chess are marked “Coming soon” and have no date published here yet.',
+    'jplus2 para iPad está en revisión de Apple. J Clipboard para Mac, J PDF y G&J Chess están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí.': 'jplus2 for iPad is in review at Apple. J Clipboard for Mac, J PDF and G&J Chess are marked “Coming soon” and have no date published here yet.',
     '¿Está disponible en la Unión Europea?': 'Is it available in the European Union?',
     'jplus2 para Mac y iPhone, J Clipboard y J Garage todavía no están disponibles en el App Store de la Unión Europea (comprobado el 2 de diciembre de 2026).': 'jplus2 for Mac and iPhone, J Clipboard and J Garage are not yet available on the App Store in the European Union (checked on December 2, 2026).',
 
@@ -205,7 +231,8 @@
     'https://jplus2.com/es/': 'https://jplus2.com/',
     'https://jclipboard.jglapps.com/es/': 'https://jclipboard.jglapps.com/',
     'https://jgarage.jglapps.com/': 'https://jgarage.jglapps.com/en/',
-    'https://gjchess.jglapps.com/es/': 'https://gjchess.jglapps.com/'
+    'https://gjchess.jglapps.com/es/': 'https://gjchess.jglapps.com/',
+    'https://jpdf.jglapps.com/es/': 'https://jpdf.jglapps.com/'
   };
   const ATTRS = ['alt', 'aria-label', 'placeholder', 'data-caption', 'data-alt', 'data-keys', 'content', 'href', 'src'];
   const KEY = 'jgl-lang';
