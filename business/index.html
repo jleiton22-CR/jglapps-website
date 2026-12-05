@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <script>
+    (function (d) {
+      d.className = 'js';
+      var theme = null, lang = null;
+      try { theme = localStorage.getItem('jgl-theme'); lang = localStorage.getItem('jgl-lang'); } catch (e) {}
+      if (theme) d.dataset.theme = theme;
+      if (!lang) {
+        var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+        for (var i = 0; i < list.length && !lang; i++) { var two = list[i].slice(0, 2).toLowerCase(); if (two === 'es' || two === 'en') lang = two; }
+      }
+      if (lang !== 'es') { d.className += ' i18n-wait'; setTimeout(function () { d.classList.remove('i18n-wait'); }, 1500); }
+    })(document.documentElement);
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JGL Apps para empresas — PDF privado y herramientas de datos para Mac, iPhone y iPad</title>
+  <meta name="description" content="Herramientas nativas que trabajan en el dispositivo: J PDF (redacción segura sin servidores) y jplus2. Para bufetes, contadores, clínicas y aseguradoras de Costa Rica.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/jgl-icon.svg">
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <style>
+    .biz{max-width:980px;margin:auto;padding:96px 20px 40px;text-align:center}
+    .biz h1{font-size:clamp(34px,6vw,56px);letter-spacing:-.02em;margin:0 0 16px}
+    .biz .lead{font-size:clamp(18px,2.4vw,22px);max-width:720px;margin:0 auto 28px}
+    .biz h2{font-size:clamp(26px,4vw,38px);margin:64px 0 24px}
+    .biz .grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;text-align:left}
+    .biz .grid li,.biz .panel{background:var(--soft);border-radius:18px;padding:24px}
+    .biz .grid h3{margin:0 0 8px;font-size:21px}
+    .biz .panel{text-align:left;margin-bottom:16px}
+    .biz .panel h3{margin:0 0 8px;font-size:24px}
+    .biz .note{font-size:14px;opacity:.75;max-width:720px;margin:40px auto 0}
+    .biz .cta{margin-top:16px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  </style>
+</head>
+<body>
+<header class="nav">
+  <nav class="nav-in" aria-label="Principal">
+    <a class="brand" href="../"><img src="../assets/img/jgl-icon.svg" alt="" width="26" height="26">JGL Apps</a>
+    <div class="prefs" hidden>
+      <div class="lang" role="group" aria-label="Idioma">
+        <button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </nav>
+</header>
+<main class="biz" id="contenido">
+  <h1>PDF privado y herramientas de datos para tu equipo.</h1>
+  <p class="lead">Apps nativas para Mac, iPhone y iPad que trabajan en el dispositivo, sin cuentas, sin anuncios y sin rastreo. Pensadas para bufetes, contadores, clínicas y aseguradoras de Costa Rica.</p>
+  <p class="cta"><a class="btn" href="mailto:leiton@live.com?subject=JGL%20Apps%20para%20empresas">Escríbenos</a></p>
+
+  <h2>Para quién</h2>
+  <ul class="grid">
+<li><h3>Bufetes</h3><p>Redacta datos sensibles de expedientes y contratos antes de compartirlos, sin subir el archivo a ningún servidor.</p></li>
+<li><h3>Contadores</h3><p>Une, divide y firma facturas y declaraciones; consulta archivos CSV y Excel con SQL en jplus2.</p></li>
+<li><h3>Clínicas</h3><p>Trabaja informes y formularios en el equipo de la clínica: los archivos no salen del dispositivo.</p></li>
+<li><h3>Aseguradoras</h3><p>Procesa pólizas y reclamos con OCR, formularios y redacción, sin cuentas y sin rastreo.</p></li>
+  </ul>
+
+  <h2>Nuestras apps</h2>
+  <div class="panel"><h3>J PDF</h3><p>Une, divide, firma, aplica OCR y redacta PDFs en tu dispositivo, sin servidores. Redacción segura con detección de datos sensibles y limpieza de metadatos. Próximamente: aún no está en el App Store.</p></div>
+  <div class="panel"><h3>jplus2</h3><p>Editor de código nativo para Mac que también consulta archivos CSV y Excel con SQL. Disponible en el Mac App Store.</p><p><a class="btn small" href="https://apps.apple.com/app/jplus2/id6834867299">Ver en el Mac App Store</a></p></div>
+  <div class="panel"><h3>Por qué importa que sea local</h3><p>Muchas herramientas web suben tus archivos a sus servidores. Estas apps trabajan en tu dispositivo, así que los documentos de tus clientes y pacientes no pasan por servidores de JGL Apps.</p></div>
+  <div class="panel"><h3>Licencias por volumen</h3><p>Si tu organización compra para varios equipos, las licencias por volumen se gestionan con Apple Business Manager. Escríbenos y te orientamos en el proceso.</p></div>
+
+  <h2>Hablemos</h2>
+  <p class="cta"><a class="btn" href="mailto:leiton@live.com?subject=JGL%20Apps%20para%20empresas">Escríbenos</a><a class="btn ghost" href="../">Volver a JGL Apps</a></p>
+  <p class="note">Esta página es informativa y no constituye asesoría legal ni de cumplimiento normativo. Cada organización debe evaluar sus obligaciones con su propio asesor.</p>
+</main>
+<footer><div class="foot"><p class="legal"><img src="../assets/img/jgl-icon.svg" alt="" width="20" height="20">© 2026 JGL Apps. Apple, Mac, iPhone, iPad y App Store son marcas de Apple Inc. JGL Apps no está afiliada a Apple Inc.</p></div></footer>
+<script src="../assets/js/i18n.js"></script>
+<script>
+  document.querySelectorAll('.prefs').forEach(function (p) { p.hidden = false; });
+  var btns = document.querySelectorAll('.lang [data-lang]');
+  function paint() { btns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === window.i18n.lang)); }); }
+  btns.forEach(function (b) { b.addEventListener('click', function () { window.i18n.choose(b.dataset.lang); }); });
+  window.i18n.onChange(paint); paint();
+</script>
+</body>
+</html>

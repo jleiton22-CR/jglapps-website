@@ -225,7 +225,37 @@
     'En camino': 'On the way',
     'Contacto': 'Contact',
     '© 2026 JGL Apps. Apple, Mac, iPhone, iPad, iCloud y App Store son marcas de Apple Inc. JGL Apps no está afiliada a Apple Inc.': '© 2026 JGL Apps. Apple, Mac, iPhone, iPad, iCloud and App Store are trademarks of Apple Inc. JGL Apps is not affiliated with Apple Inc.',
-    'Volver arriba': 'Back to top'
+    'Volver arriba': 'Back to top',
+
+    // Página /business
+    'Para empresas': 'For business',
+    'JGL Apps para empresas — PDF privado y herramientas de datos para Mac, iPhone y iPad': 'JGL Apps for business — private PDF and data tools for Mac, iPhone and iPad',
+    'Herramientas nativas que trabajan en el dispositivo: J PDF (redacción segura sin servidores) y jplus2. Para bufetes, contadores, clínicas y aseguradoras de Costa Rica.': 'Native tools that work on the device: J PDF (secure redaction with no servers) and jplus2. For law firms, accountants, clinics and insurers in Costa Rica.',
+    'Bufetes': 'Law firms',
+    'Redacta datos sensibles de expedientes y contratos antes de compartirlos, sin subir el archivo a ningún servidor.': 'Redact sensitive data in case files and contracts before sharing them, without uploading the file to any server.',
+    'Contadores': 'Accountants',
+    'Une, divide y firma facturas y declaraciones; consulta archivos CSV y Excel con SQL en jplus2.': 'Merge, split and sign invoices and filings; query CSV and Excel files with SQL in jplus2.',
+    'Clínicas': 'Clinics',
+    'Trabaja informes y formularios en el equipo de la clínica: los archivos no salen del dispositivo.': 'Work with reports and forms on the clinic\'s own device: files never leave it.',
+    'Aseguradoras': 'Insurers',
+    'Procesa pólizas y reclamos con OCR, formularios y redacción, sin cuentas y sin rastreo.': 'Process policies and claims with OCR, forms and redaction, with no accounts and no tracking.',
+    'PDF privado y herramientas de datos para tu equipo.': 'Private PDF and data tools for your team.',
+    'Apps nativas para Mac, iPhone y iPad que trabajan en el dispositivo, sin cuentas, sin anuncios y sin rastreo. Pensadas para bufetes, contadores, clínicas y aseguradoras de Costa Rica.': 'Native apps for Mac, iPhone and iPad that work on the device, with no accounts, no ads and no tracking. Built for law firms, accountants, clinics and insurers in Costa Rica.',
+    'Escríbenos': 'Contact us',
+    'J PDF': 'J PDF',
+    'Une, divide, firma, aplica OCR y redacta PDFs en tu dispositivo, sin servidores. Redacción segura con detección de datos sensibles y limpieza de metadatos. Próximamente: aún no está en el App Store.': 'Merge, split, sign, OCR and redact PDFs on your device, with no servers. Secure redaction with detection of sensitive data and metadata cleanup. Coming soon: not on the App Store yet.',
+    'jplus2': 'jplus2',
+    'Editor de código nativo para Mac que también consulta archivos CSV y Excel con SQL. Disponible en el Mac App Store.': 'Native Mac code editor that can also query CSV and Excel files with SQL. Available on the Mac App Store.',
+    'Licencias por volumen': 'Volume licensing',
+    'Si tu organización compra para varios equipos, las licencias por volumen se gestionan con Apple Business Manager. Escríbenos y te orientamos en el proceso.': 'If your organization buys for several devices, volume licenses are handled through Apple Business Manager. Write to us and we will guide you through the process.',
+    'Por qué importa que sea local': 'Why on-device matters',
+    'Muchas herramientas web suben tus archivos a sus servidores. Estas apps trabajan en tu dispositivo, así que los documentos de tus clientes y pacientes no pasan por servidores de JGL Apps.': 'Many web tools upload your files to their servers. These apps work on your device, so your clients\' and patients\' documents do not pass through JGL Apps servers.',
+    'Esta página es informativa y no constituye asesoría legal ni de cumplimiento normativo. Cada organización debe evaluar sus obligaciones con su propio asesor.': 'This page is informational and is not legal or regulatory compliance advice. Each organization should assess its obligations with its own advisor.',
+    'Para quién': 'Who it is for',
+    'Nuestras apps': 'Our apps',
+    'Hablemos': 'Let\'s talk',
+    'Volver a JGL Apps': 'Back to JGL Apps',
+    '© 2026 JGL Apps. Apple, Mac, iPhone, iPad y App Store son marcas de Apple Inc. JGL Apps no está afiliada a Apple Inc.': '© 2026 JGL Apps. Apple, Mac, iPhone, iPad and App Store are trademarks of Apple Inc. JGL Apps is not affiliated with Apple Inc.',
   };
 
   // Sitios que tienen una dirección distinta en inglés
