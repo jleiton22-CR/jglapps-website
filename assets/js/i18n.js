@@ -207,7 +207,11 @@
     'Se descarga gratis. Pro es una compra opcional dentro de la app, y el App Store muestra su precio en tu moneda.': 'It is a free download. Pro is an optional purchase inside the app, and the App Store shows its price in your currency.',
     '¿Cuánto cuesta J Garage?': 'How much is J Garage?',
     'Se descarga gratis e incluye 14 días de prueba con todas las funciones. Después hay una compra única, sin suscripción: $2.99 por un vehículo o $5.99 por vehículos ilimitados, en dólares de EE. UU. El App Store muestra el precio final en tu moneda.': 'It is free to download and includes a 14-day trial with every feature. After that there is a one-time purchase, no subscription: $2.99 for one vehicle or $5.99 for unlimited vehicles, in US dollars. The App Store shows the final price in your currency.',
-    'jplus2 para iPad está en revisión de Apple. J Clipboard para Mac, J PDF y G&J Chess están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí.': 'jplus2 for iPad is in review at Apple. J Clipboard for Mac, J PDF and G&J Chess are marked “Coming soon” and have no date published here yet.',
+    'jplus2 para iPad está en revisión de Apple. J Clipboard para Mac, J PDF para Mac y G&J Chess están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí.': 'jplus2 for iPad is in review at Apple. J Clipboard for Mac, J PDF for Mac and G&J Chess are marked “Coming soon” and have no date published here yet.',
+    'Ya disponible en iPhone y iPad': 'Now available on iPhone and iPad',
+    'Ver en el App Store': 'View on the App Store',
+    'Ver J PDF en el App Store': 'View J PDF on the App Store',
+    'J PDF para iPhone y iPad': 'J PDF for iPhone and iPad',
     '¿Está disponible en la Unión Europea?': 'Is it available in the European Union?',
     'jplus2 para Mac y iPhone, J Clipboard y J Garage todavía no están disponibles en el App Store de la Unión Europea (comprobado el 2 de diciembre de 2026).': 'jplus2 for Mac and iPhone, J Clipboard and J Garage are not yet available on the App Store in the European Union (checked on December 2, 2026).',
 
