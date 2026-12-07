@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Servicios web / Web services — JGL Apps</title>
+  <meta name="description" content="Además de apps, JGL Apps arma sitios y sistemas de gestión para negocios locales: formulario, seguimiento para el cliente y panel del asesor.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/jgl-icon.svg">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <style>
+    .biz{max-width:980px;margin:auto;padding:96px 20px 40px;text-align:center}
+    .biz h1{font-size:clamp(34px,6vw,56px);letter-spacing:-.02em;margin:0 0 16px}
+    .biz .lead{font-size:clamp(18px,2.4vw,22px);max-width:720px;margin:0 auto 28px}
+    .biz h2{font-size:clamp(26px,4vw,38px);margin:64px 0 24px}
+    .biz .grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;text-align:left}
+    .biz .grid li,.biz .panel{background:var(--soft);border-radius:18px;padding:24px}
+    .biz .grid h3{margin:0 0 8px;font-size:21px}
+    .biz .panel{text-align:left;margin-bottom:16px}
+    .biz .panel h3{margin:0 0 8px;font-size:24px}
+    .biz .note{font-size:14px;opacity:.75;max-width:720px;margin:40px auto 0}
+    html[lang=es] .en{display:none!important}html[lang=en] .es{display:none!important}
+    .lg{display:flex;margin-left:auto}.lg button{border:0;background:none;padding:5px 8px;font-size:12px;font-weight:600;color:var(--muted)}.lg button[aria-pressed=true]{color:var(--ink)}
+    .biz .cta{margin-top:16px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  </style>
+</head>
+<body>
+<header class="nav">
+  <nav class="nav-in" aria-label="Principal">
+    <a class="brand" href="../"><img src="../assets/img/jgl-icon.svg" alt="" width="26" height="26">JGL Apps</a>
+    <div class="lg" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+  </nav>
+</header>
+<main class="biz" id="contenido">
+  <h1><span class="es">Servicios web para negocios locales.</span><span class="en">Web services for local businesses.</span></h1>
+  <p class="lead"><span class="es">Un sitio claro, un formulario que ordena la información y un seguimiento para que tu cliente sepa en qué etapa va su trámite, sin llamarte para preguntar.</span><span class="en">A clear website, a form that organizes the information, and tracking so your client knows which stage their case is in without calling you.</span></p>
+  <p class="cta"><a class="btn" href="visas-demo/"><span class="es">Ver la presentación y la demo</span><span class="en">See the presentation and demo</span></a><a class="btn ghost" href="mailto:leiton@live.com?subject=Servicios%20web%20para%20mi%20negocio"><span class="es">Escríbenos</span><span class="en">Email us</span></a></p>
+
+  <h2><span class="es">Qué incluye</span><span class="en">What is included</span></h2>
+  <ul class="grid">
+    <li><h3><span class="es">Sitio público</span><span class="en">Public website</span></h3><p><span class="es">Servicios, requisitos, proceso y contacto, en tu estilo.</span><span class="en">Services, requirements, process and contact, in your style.</span></p></li>
+    <li><h3><span class="es">Formulario por pasos</span><span class="en">Step-by-step form</span></h3><p><span class="es">Recoge los datos completos y ordenados antes del primer contacto.</span><span class="en">Collects complete, organized data before the first contact.</span></p></li>
+    <li><h3><span class="es">Seguimiento para el cliente</span><span class="en">Client tracking</span></h3><p><span class="es">Etapas, citas, pagos y documentos en un solo lugar, sin llamadas.</span><span class="en">Stages, appointments, payments and documents in one place, no calls needed.</span></p></li>
+    <li><h3><span class="es">Panel del asesor</span><span class="en">Advisor dashboard</span></h3><p><span class="es">Qué está atrasado, qué falta y qué sigue, con avisos al cliente.</span><span class="en">What is late, what is missing and what is next, with client notifications.</span></p></li>
+  </ul>
+
+  <h2><span class="es">Demo: gestor de trámites</span><span class="en">Demo: case manager</span></h2>
+  <div class="panel"><h3><span class="es">Trámites con etapas (visas, permisos, solicitudes)</span><span class="en">Step-by-step cases (visas, permits, applications)</span></h3><p><span class="es">Recorre el sitio, llena el formulario, consulta el seguimiento, entra al portal y mueve los expedientes desde el panel del asesor. Todo con datos ficticios: nada se envía ni se guarda.</span><span class="en">Browse the site, fill in the form, check tracking, enter the portal and move cases from the advisor dashboard. All sample data: nothing is sent or stored.</span></p><p><a class="btn small" href="visas-demo/"><span class="es">Abrir la presentación</span><span class="en">Open the presentation</span></a></p></div>
+
+  <p class="note"><span class="es">Esta página es informativa y no constituye asesoría legal. Un negocio que maneja datos personales de terceros debe confirmar sus obligaciones de protección de datos y de publicidad con su propio asesor.</span><span class="en">This page is informational and is not legal advice. A business that handles other people’s personal data should confirm its data-protection and advertising obligations with its own advisor.</span></p>
+</main>
+<script>(function(){var l=null;try{l=localStorage.getItem("jgl-lang");}catch(e){}if(l!=="es"&&l!=="en"){l=null;var a=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||"es"];for(var i=0;i<a.length&&!l;i++){var t=String(a[i]).slice(0,2).toLowerCase();if(t==="es"||t==="en")l=t;}}l=l||"es";function set(x,save){document.documentElement.lang=x;var b=document.querySelectorAll(".lg [data-lang]");for(var j=0;j<b.length;j++)b[j].setAttribute("aria-pressed",String(b[j].dataset.lang===x));if(save){try{localStorage.setItem("jgl-lang",x);}catch(e){}}}set(l,false);var bs=document.querySelectorAll(".lg [data-lang]");for(var k=0;k<bs.length;k++)bs[k].addEventListener("click",function(){set(this.dataset.lang,true);});})();</script>
+<footer><div class="foot"><p class="legal"><img src="../assets/img/jgl-icon.svg" alt="" width="20" height="20">© 2026 JGL Apps. Apple, Mac, iPhone, iPad y App Store son marcas de Apple Inc. JGL Apps no está afiliada a Apple Inc.</p></div></footer>
+</body>
+</html>
