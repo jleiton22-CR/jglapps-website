@@ -16,7 +16,7 @@
     'Soporte': 'Support',
     'Ícono de JGL Apps': 'JGL Apps icon',
     'Ideas grandes.': 'Big ideas.',
-    'Apps que caben en tu día.': 'Apps that fit your day.',
+    'Soluciones que caben en tu día.': 'Solutions that fit your day.',
     'JGL Apps crea herramientas para Mac, iPhone y iPad.': 'JGL Apps makes tools for Mac, iPhone and iPad.',
     'Accesos rápidos': 'Quick links',
 
