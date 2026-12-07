@@ -3,7 +3,7 @@
 (() => {
   const EN = {
     // Cabecera y portada
-    'JGL Apps — Apps para Mac, iPhone y iPad': 'JGL Apps — Apps for Mac, iPhone and iPad',
+    'JGL Apps — Ideas grandes. Soluciones que caben en tu día.': 'JGL Apps — Big ideas. Solutions that fit your day.',
     'El portal de las aplicaciones de JGL Apps: jplus2, J Clipboard, J Garage, J PDF y G&J Chess para Mac, iPhone y iPad.': 'The home of JGL Apps: jplus2, J Clipboard, J Garage, J PDF and G&J Chess for Mac, iPhone and iPad.',
     'Saltar al contenido': 'Skip to content',
     'Principal': 'Main',
