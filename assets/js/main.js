@@ -12,6 +12,22 @@
   menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
   addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
+  /* Submenús (Apps, Otros servicios) */
+  const subs = $$('.has-sub').map(li => ({ li, btn: $('.sub-btn', li) }));
+  const setSub = (x, open) => { x.btn.setAttribute('aria-expanded', open); x.li.classList.toggle('open', open); };
+  const closeSubs = except => subs.forEach(x => { if (x !== except) setSub(x, false); });
+  subs.forEach(x => {
+    x.btn.addEventListener('click', () => { const open = x.btn.getAttribute('aria-expanded') !== 'true'; closeSubs(x); setSub(x, open); });
+    x.li.addEventListener('click', e => { if (e.target.closest('.dd a')) setSub(x, false); });
+    x.li.addEventListener('focusout', e => { if (!x.li.contains(e.relatedTarget)) setSub(x, false); });
+  });
+  document.addEventListener('click', e => subs.forEach(x => { if (!x.li.contains(e.target)) setSub(x, false); }));
+  addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    const o = subs.find(x => x.btn.getAttribute('aria-expanded') === 'true');
+    if (o) { o.btn.focus(); closeSubs(); }
+  });
+
   /* Modo claro / oscuro: sigue al sistema hasta que la persona elige */
   const themeBtn = $('.theme-btn'), systemDark = matchMedia('(prefers-color-scheme: dark)');
   const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : systemDark.matches;
@@ -119,7 +135,7 @@
   $('button', empty).addEventListener('click', () => { input.value = ''; onlyNow.checked = false; setDevice('all'); input.focus(); });
 
   /* Al desplazarse: progreso, sección activa, volver arriba y crecimiento de la ventana */
-  const bar = $('.progress'), top_ = $('.to-top'), links = $$('#menu a'),
+  const bar = $('.progress'), top_ = $('.to-top'), links = $$('#menu a[href^="#"]'),
         sections = links.map(a => $(a.hash)), win = $('.window');
   let queued = false;
   const onScroll = () => {

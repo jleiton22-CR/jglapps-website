@@ -34,13 +34,24 @@
     <ul id="menu">
       <li><a href="#nosotros">Nosotros</a></li>
       <li><a href="#fundador">Fundador</a></li>
-      <li><a href="#jplus2">jplus2</a></li>
-      <li><a href="#clipboard">J Clipboard</a></li>
-      <li><a href="#garage">J Garage</a></li>
-      <li><a href="#pdf">J PDF</a></li>
-      <li><a href="#chess">G&amp;J Chess</a></li>
+      <li class="has-sub">
+        <button class="sub-btn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="sub-apps">Apple Apps</button>
+        <ul id="sub-apps" class="dd">
+          <li><a href="#jplus2">jplus2</a></li>
+          <li><a href="#clipboard">J Clipboard</a></li>
+          <li><a href="#garage">J Garage</a></li>
+          <li><a href="#pdf">J PDF</a></li>
+          <li><a href="#chess">G&amp;J Chess</a></li>
+        </ul>
+      </li>
       <li><a href="#faq">Preguntas</a></li>
       <li><a href="#soporte">Soporte</a></li>
+      <li class="has-sub">
+        <button class="sub-btn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="sub-other">Otros servicios</button>
+        <ul id="sub-other" class="dd">
+          <li><a href="servicios/visas-demo/">Sistema de gestión de trámites</a></li>
+        </ul>
+      </li>
     </ul>
     <div class="prefs" hidden>
       <div class="lang" role="group" aria-label="Idioma">
