@@ -145,7 +145,9 @@
     top_.classList.toggle('show', scrollY > innerHeight);
     const atEnd = scrollY >= max - 2;
     let active = -1;
-    sections.forEach((s, i) => { if (s.getBoundingClientRect().top <= innerHeight * .4) active = i; });
+    // El orden del menú no es el de la página: gana la sección más cercana por encima de la línea
+    let best = -Infinity;
+    sections.forEach((s, i) => { const t = s.getBoundingClientRect().top; if (t <= innerHeight * .4 && t > best) { best = t; active = i; } });
     if (atEnd) active = sections.length - 1;
     // El mosaico y el buscador no están en el menú: ahí no se marca ninguna sección
     if ($$('.grid, #apps').some(el => { const r = el.getBoundingClientRect(); return r.top <= innerHeight * .4 && r.bottom > innerHeight * .4; })) active = -1;
