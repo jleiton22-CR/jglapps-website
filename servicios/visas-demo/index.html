@@ -965,7 +965,7 @@ document.addEventListener('change',function(e){var t=e.target;if(t.dataset&&t.da
 document.addEventListener('submit',function(e){
   if(e.target.id==='cf'){e.preventDefault();var n=$('#cfn').value.trim(),em=$('#cfe').value.trim(),m=$('#cfm').value.trim();
     var body=m+'\n\n— '+n+' ('+em+')';
-    location.href='mailto:leiton@live.com?subject='+encodeURIComponent(L('Contacto desde la demo de JGL Apps','Contact from the JGL Apps demo'))+'&body='+encodeURIComponent(body);
+    location.href='mailto:leiton@live.com?subject='+encodeURIComponent('Contact from the JGL Apps CMS demo')+'&body='+encodeURIComponent(body);
     toast(L('Se abrió tu programa de correo.','Your email app should open.'));return;}
   if(e.target.id==='trf'){e.preventDefault();var id=norm($('#trid').value).replace(/[^a-z0-9]/g,''),ph=digits($('#trph').value);
     var c=S.cases.find(function(x){return norm(x.id).replace(/[^a-z0-9]/g,'')===id&&digits(x.phone).slice(-4)===ph&&ph.length===4;});
