@@ -17,7 +17,7 @@
     'Ícono de JGL Apps': 'JGL Apps icon',
     'Ideas grandes.': 'Big ideas.',
     'Soluciones que caben en tu día.': 'Solutions that fit your day.',
-    'JGL Apps crea herramientas para Mac, iPhone y iPad.': 'JGL Apps makes tools for Mac, iPhone and iPad.',
+    'JGL Apps crea herramientas para Mac, iPhone y iPad y mucho más.': 'JGL Apps makes tools for Mac, iPhone and iPad and much more.',
     'Accesos rápidos': 'Quick links',
 
     // Quiénes somos
