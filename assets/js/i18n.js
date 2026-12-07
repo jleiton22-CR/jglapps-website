@@ -237,8 +237,6 @@
     // Página /business
     'Para empresas': 'For business',
     'Servicios web': 'Web services',
-    'Otros servicios': 'Other Services',
-    'Sistema de gestión de trámites': 'Case-management system',
     'JGL Apps para empresas — PDF privado y herramientas de datos para Mac, iPhone y iPad': 'JGL Apps for business — private PDF and data tools for Mac, iPhone and iPad',
     'Herramientas nativas que trabajan en el dispositivo: J PDF (redacción segura sin servidores) y jplus2. Para bufetes, contadores, clínicas y aseguradoras de todo el mundo.': 'Native tools that work on the device: J PDF (secure redaction with no servers) and jplus2. For law firms, accountants, clinics and insurers around the world.',
     'Bufetes': 'Law firms',
