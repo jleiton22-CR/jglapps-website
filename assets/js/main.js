@@ -205,10 +205,10 @@
 })();
 
 
-/* Dock de macOS: el ícono bajo el ratón crece hasta 1.5x, los vecinos un poco menos y la fila se abre para no solaparse */
+/* Dock de macOS: el ícono bajo el ratón (o el dedo al deslizar) crece hasta 1.5x, los vecinos un poco menos y la fila se abre para no solaparse */
 (function () {
   var dock = document.querySelector('.dock');
-  if (!dock || !window.matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+  if (!dock) return;
   if (window.matchMedia('(prefers-reduced-motion:reduce)').matches) return;
   var items = Array.prototype.slice.call(dock.querySelectorAll('li'));
   var MAX = 1.5, SIGMA = 0.85; // MAX = escala del ícono bajo el ratón; SIGMA = alcance en "íconos" vecinos
@@ -217,13 +217,13 @@
     items.forEach(function (li) { li.style.transform = ''; li.firstElementChild.querySelector('img').style.transform = ''; });
   }
   dock.addEventListener('pointermove', function (e) {
-    if (e.pointerType !== 'mouse') return;
+    var max = e.pointerType === 'touch' ? 1.3 : MAX; // en el celular un poco menos, para que quepa en la pantalla
     var rects = items.map(function (li) { return li.getBoundingClientRect(); });
     var img = items[0].querySelector('img').getBoundingClientRect().width;
     var step = rects.length > 1 ? rects[1].left - rects[0].left : rects[0].width;
     var scales = rects.map(function (r) {
       var d = (e.clientX - (r.left + r.width / 2)) / step;
-      return 1 + (MAX - 1) * Math.exp(-(d * d) / (2 * SIGMA * SIGMA * 0.5));
+      return 1 + (max - 1) * Math.exp(-(d * d) / (2 * SIGMA * SIGMA * 0.5));
     });
     var extra = scales.map(function (s) { return (s - 1) * img; });
     var total = extra.reduce(function (a, b) { return a + b; }, 0), acc = 0;
@@ -236,4 +236,11 @@
     });
   });
   dock.addEventListener('pointerleave', reset);
+  dock.addEventListener('pointercancel', reset);
+  dock.addEventListener('pointerup', function (e) { if (e.pointerType === 'touch') setTimeout(reset, 180); });
+  // Al deslizar el dedo no se abre ninguna app: solo un toque quieto sigue el enlace
+  var startX = null, moved = false;
+  dock.addEventListener('pointerdown', function (e) { startX = e.clientX; moved = false; });
+  dock.addEventListener('pointermove', function (e) { if (startX !== null && Math.abs(e.clientX - startX) > 10) moved = true; });
+  dock.addEventListener('click', function (e) { if (moved) { e.preventDefault(); moved = false; } }, true);
 })();
