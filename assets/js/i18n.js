@@ -127,6 +127,7 @@
     'Pagas una vez': 'Pay once',
     'macOS 14 o posterior · en revisión de Apple': 'macOS 14 or later · in review at Apple',
     'iOS 17 o posterior · compra universal': 'iOS 17 or later · universal purchase',
+    'macOS 14 o posterior · compra universal': 'macOS 14 or later · universal purchase',
     'Una compra única para Mac, iPhone y iPad, sin suscripción: US$4.99 de lanzamiento hasta el 12 de diciembre de 2026, luego US$9.99. Leer PDFs es siempre gratis.': 'A one-time purchase for Mac, iPhone and iPad, with no subscription: US$4.99 launch price until December 12, 2026, then US$9.99. Reading PDFs is always free.',
     'Todo en un solo lugar': 'Everything in one place',
     'Redacción segura, OCR, firma, formularios y más, sin saltar de una web a otra.': 'Secure redaction, OCR, signing, forms and more, without hopping from one website to another.',
