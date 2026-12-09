@@ -4,7 +4,7 @@
   const EN = {
     // Cabecera y portada
     'JGL Apps — Ideas grandes. Soluciones que caben en tu día.': 'JGL Apps — Big ideas. Solutions that fit your day.',
-    'El portal de las aplicaciones de JGL Apps: jplus2, J Clipboard, J Garage, J PDF y G&J Chess para Mac, iPhone y iPad.': 'The home of JGL Apps: jplus2, J Clipboard, J Garage, J PDF and G&J Chess for Mac, iPhone and iPad.',
+    'El portal de las aplicaciones de JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes y G&J Chess para Mac, iPhone y iPad.': 'The home of JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes and G&J Chess for Mac, iPhone and iPad.',
     'Saltar al contenido': 'Skip to content',
     'Principal': 'Main',
     'Idioma': 'Language',
@@ -23,7 +23,7 @@
     // Quiénes somos
     'Quiénes somos': 'About us',
     'Apps nativas y prácticas para tu trabajo y tu día a día.': 'Practical, native apps for your work and everyday life.',
-    'En JGL Apps creamos herramientas de productividad, utilidades y juegos para Mac, iPhone y iPad. Cada una se centra en algo concreto: escribir código, tener a mano lo que copias, cuidar tus vehículos, trabajar con tus PDFs o jugar una partida de ajedrez.': 'At JGL Apps we make productivity tools, utilities and games for Mac, iPhone and iPad. Each one focuses on something specific: writing code, keeping what you copy within reach, looking after your vehicles, working with your PDFs or playing a game of chess.',
+    'En JGL Apps creamos herramientas de productividad, utilidades y juegos para Mac, iPhone y iPad. Cada una se centra en algo concreto: escribir código, tener a mano lo que copias, cuidar tus vehículos, trabajar con tus PDFs, tomar notas de tus reuniones o jugar una partida de ajedrez.': 'At JGL Apps we make productivity tools, utilities and games for Mac, iPhone and iPad. Each one focuses on something specific: writing code, keeping what you copy within reach, looking after your vehicles, working with your PDFs, taking notes in your meetings or playing a game of chess.',
     'Para crear': 'To create',
     'Un editor de código para programar en el Mac o revisar tu trabajo desde el teléfono.': 'A code editor to program on your Mac or review your work from your phone.',
     'Para organizar': 'To organize',
@@ -132,6 +132,32 @@
     'Se descarga gratis, con 10 días de prueba con todas las herramientas. Después hay una compra única, sin suscripción: $4.99 de lanzamiento hasta el 12 de diciembre de 2026 y $9.99 a partir de entonces. Leer PDFs es siempre gratis. El App Store muestra el precio final en tu moneda.': 'It is a free download with a 10-day trial of every tool. After that there is a one-time purchase, no subscription: $4.99 launch price until December 12, 2026 and $9.99 afterwards. Reading PDFs is always free. The App Store shows the final price in your currency.',
     'Sitio de J PDF': 'J PDF website',
 
+    // J Live Notes
+    'Tus reuniones convertidas en notas, con un solo pago.': 'Your meetings turned into notes, for one payment.',
+    'Graba una reunión, una clase o una entrevista y obtén la transcripción, un resumen, las decisiones, las tareas y un mapa mental.': 'Record a meeting, class or interview and get the transcript, a summary, decisions, action items and a mind map.',
+    'iPhone y iPad con iOS 18 o posterior · Mac con macOS 26 o posterior · 14 días de prueba, luego un solo pago de $29.99 (precio de lanzamiento) · Sin cuentas, anuncios ni rastreo.': 'iPhone and iPad with iOS 18 or later · Mac with macOS 26 or later · 14-day trial, then one payment of $29.99 (launch price) · No accounts, ads or tracking.',
+    'Resumen': 'Summary',
+    'Decisiones y tareas, con responsable y fecha cuando se dijeron.': 'Decisions and tasks, with owner and date when they were said.',
+    'Transcripción': 'Transcript',
+    'Con tus marcadores y el audio para volver a escuchar.': 'With your pins and the audio to listen again.',
+    'Tus notas': 'Your notes',
+    'Carpetas, búsqueda y preguntas sobre todo lo guardado.': 'Folders, search and questions across everything saved.',
+    'Resumen y tareas de una reunión en J Live Notes.': 'Meeting summary and tasks in J Live Notes.',
+    'Transcripción con marcadores en J Live Notes.': 'Transcript with pins in J Live Notes.',
+    'La biblioteca de notas de J Live Notes.': 'The J Live Notes library.',
+    'Privacidad primero': 'Privacy first',
+    'Tus notas se guardan en tu dispositivo. La sincronización, los motores de IA externos y la voz en servidores de Apple son opcionales.': 'Your notes stay on your device. Sync, outside AI engines and speech on Apple servers are optional.',
+    'Sin suscripción, sin límite de minutos y sin crear una cuenta.': 'No subscription, no minute limit and no account.',
+    'En tus equipos': 'On your devices',
+    'iPhone, iPad, Mac y Apple Watch, con 9 idiomas.': 'iPhone, iPad, Mac and Apple Watch, in 9 languages.',
+    'Notas de reuniones': 'Meeting notes',
+    'notas reuniones grabar transcripción resumen tareas mapa mental voz dictado clases entrevistas': 'notes meetings record transcription summary tasks mind map voice dictation classes interviews',
+    'iOS 18 o posterior': 'iOS 18 or later',
+    'macOS 26 o posterior': 'macOS 26 or later',
+    '¿Cuánto cuesta J Live Notes?': 'How much is J Live Notes?',
+    'Todavía no está a la venta. El precio de lanzamiento será un solo pago de $29.99, con 14 días de prueba gratis y sin cobro automático.': 'It is not on sale yet. The launch price will be one payment of $29.99, with a 14-day free trial and no automatic charge.',
+    'Sitio de J Live Notes': 'J Live Notes website',
+
     // G&J Chess
     'Ajedrez y damas en 3D, para jugar entre dos.': 'Chess and checkers in 3D, for two.',
     'Un juego nativo para Mac, iPhone e iPad: dos jugadores en la misma pantalla, o contra la computadora.': 'A native game for Mac, iPhone and iPad: two players on the same screen, or against the computer.',
@@ -209,7 +235,7 @@
     'Se descarga gratis. Pro es una compra opcional dentro de la app, y el App Store muestra su precio en tu moneda.': 'It is a free download. Pro is an optional purchase inside the app, and the App Store shows its price in your currency.',
     '¿Cuánto cuesta J Garage?': 'How much is J Garage?',
     'Se descarga gratis e incluye 14 días de prueba con todas las funciones. Después hay una compra única, sin suscripción: $2.99 por un vehículo o $5.99 por vehículos ilimitados, en dólares de EE. UU. El App Store muestra el precio final en tu moneda.': 'It is free to download and includes a 14-day trial with every feature. After that there is a one-time purchase, no subscription: $2.99 for one vehicle or $5.99 for unlimited vehicles, in US dollars. The App Store shows the final price in your currency.',
-    'jplus2 para iPad y J PDF para Mac están en revisión de Apple. G&J Chess está marcada como «Próximamente» y todavía no tiene fecha publicada aquí.': 'jplus2 for iPad and J PDF for Mac are in review at Apple. G&J Chess is marked “Coming soon” and has no date published here yet.',
+    'jplus2 para iPad y J PDF para Mac están en revisión de Apple. J Live Notes y G&J Chess están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí.': 'jplus2 for iPad and J PDF for Mac are in review at Apple. J Live Notes and G&J Chess are marked “Coming soon” and have no date published here yet.',
     'Ya disponible en iPhone y iPad': 'Now available on iPhone and iPad',
     'Ver en el App Store': 'View on the App Store',
     'Ver J PDF en el App Store': 'View J PDF on the App Store',
@@ -272,7 +298,8 @@
     'https://jclipboard.jglapps.com/es/': 'https://jclipboard.jglapps.com/',
     'https://jgarage.jglapps.com/': 'https://jgarage.jglapps.com/en/',
     'https://gjchess.jglapps.com/es/': 'https://gjchess.jglapps.com/',
-    'https://jpdf.jglapps.com/es/': 'https://jpdf.jglapps.com/'
+    'https://jpdf.jglapps.com/es/': 'https://jpdf.jglapps.com/',
+    'https://jlivenotes.jglapps.com/es/': 'https://jlivenotes.jglapps.com/'
   };
   const ATTRS = ['alt', 'aria-label', 'placeholder', 'data-caption', 'data-alt', 'data-keys', 'content', 'href', 'src'];
   const KEY = 'jgl-lang';

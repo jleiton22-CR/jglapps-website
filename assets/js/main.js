@@ -93,12 +93,14 @@
     if (elapsed >= DURATION) select(current + 1);
   }, 100);
 
-  /* Demostración de J Clipboard */
-  const steps = $$('.steps button'), screens = $$('.device img');
-  steps.forEach((b, i) => b.addEventListener('click', () => {
-    steps.forEach(x => x.setAttribute('aria-pressed', x === b));
-    screens.forEach((img, n) => { img.classList.toggle('on', n === i); img.toggleAttribute('aria-hidden', n !== i); });
-  }));
+  /* Demostraciones con capturas: cada una maneja solo sus botones y sus imágenes */
+  $$('.demo').forEach(demo => {
+    const steps = $$('.steps button', demo), screens = $$('.device img', demo);
+    steps.forEach((b, i) => b.addEventListener('click', () => {
+      steps.forEach(x => x.setAttribute('aria-pressed', x === b));
+      screens.forEach((img, n) => { img.classList.toggle('on', n === i); img.toggleAttribute('aria-hidden', n !== i); });
+    }));
+  });
 
   /* Buscador y filtros */
   const finder = $('.finder'), input = $('input[type=search]', finder), onlyNow = $('#only-now'),
