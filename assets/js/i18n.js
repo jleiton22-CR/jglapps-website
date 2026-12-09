@@ -112,7 +112,7 @@
     // J PDF
     'Todas las herramientas PDF. Nada se sube.': 'Every PDF tool. Nothing uploaded.',
     'Lee, anota, une, divide, firma, redacta y comprime PDFs en tu Mac, iPhone y iPad, todo en tu dispositivo y sin suscripción.': 'Read, mark up, merge, split, sign, redact and compress PDFs on your Mac, iPhone and iPad, all on your device and with no subscription.',
-    'iPhone y iPad con iOS 17 o posterior · Mac (macOS 14 o posterior) en revisión de Apple · 10 días de prueba, luego compra única · Sin cuentas, anuncios ni rastreo.': 'iPhone and iPad with iOS 17 or later · Mac (macOS 14 or later) in review at Apple · 10-day trial, then a one-time purchase · No accounts, ads or tracking.',
+    'iPhone y iPad con iOS 17 o posterior · Mac con macOS 14 o posterior · 10 días de prueba, luego compra única · Sin cuentas, anuncios ni rastreo.': 'iPhone and iPad with iOS 17 or later · Mac with macOS 14 or later · 10-day trial, then a one-time purchase · No accounts, ads or tracking.',
     'Visor': 'Viewer',
     'Miniaturas, búsqueda y modos claro, sepia y noche.': 'Thumbnails, search, and light, sepia and night modes.',
     'Herramientas': 'Tools',
@@ -230,7 +230,7 @@
     // Preguntas frecuentes
     'Preguntas frecuentes.': 'Frequently asked questions.',
     '¿Qué apps puedo descargar hoy?': 'Which apps can I download today?',
-    'jplus2 para Mac y iPhone, J Clipboard para iPhone, iPad y Mac, J Garage para iPhone y J PDF para iPhone y iPad en el App Store, y jplus2 Lite para Mac desde': 'jplus2 for Mac and iPhone, J Clipboard for iPhone, iPad and Mac, J Garage for iPhone and J PDF for iPhone and iPad on the App Store, and jplus2 Lite for Mac from',
+    'jplus2 para Mac y iPhone, J Clipboard para iPhone, iPad y Mac, J Garage para iPhone y J PDF para Mac, iPhone y iPad en el App Store, y jplus2 Lite para Mac desde': 'jplus2 for Mac and iPhone, J Clipboard for iPhone, iPad and Mac, J Garage for iPhone and J PDF for Mac, iPhone and iPad on the App Store, and jplus2 Lite for Mac from',
     '¿Hay alguna app gratis?': 'Is any app free?',
     'Sí. jplus2 Lite para Mac es gratis, y J Clipboard se descarga gratis para iPhone, iPad y Mac, con Pro opcional.': 'Yes. jplus2 Lite for Mac is free, and J Clipboard is a free download for iPhone, iPad and Mac, with optional Pro.',
     '¿Cuánto cuesta jplus2?': 'How much is jplus2?',
@@ -240,8 +240,8 @@
     'Se descarga gratis. Pro es una compra opcional dentro de la app.': 'It is a free download. Pro is an optional purchase inside the app.',
     '¿Cuánto cuesta J Garage?': 'How much is J Garage?',
     'Se descarga gratis e incluye 14 días de prueba con todas las funciones. Después hay una compra única, sin suscripción: US$2.99 por un vehículo o US$5.99 por vehículos ilimitados, en dólares de EE. UU.': 'It is free to download and includes a 14-day trial with every feature. After that there is a one-time purchase, no subscription: US$2.99 for one vehicle or US$5.99 for unlimited vehicles, in US dollars.',
-    'jplus2 para iPad y J PDF para Mac están en revisión de Apple. J Live Notes y G&J Chess están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí.': 'jplus2 for iPad and J PDF for Mac are in review at Apple. J Live Notes and G&J Chess are marked “Coming soon” and have no date published here yet.',
-    'Ya disponible en iPhone y iPad': 'Now available on iPhone and iPad',
+    'jplus2 para iPad está en revisión de Apple. J Live Notes y G&J Chess están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí.': 'jplus2 for iPad is in review at Apple. J Live Notes and G&J Chess are marked “Coming soon” and have no date published here yet.',
+    'Ya disponible en Mac, iPhone y iPad': 'Now available on Mac, iPhone and iPad',
     'Ver en el App Store': 'View on the App Store',
     'Ver J PDF en el App Store': 'View J PDF on the App Store',
     'J PDF para iPhone y iPad': 'J PDF for iPhone and iPad',
