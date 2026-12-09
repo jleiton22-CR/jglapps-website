@@ -205,13 +205,13 @@
 })();
 
 
-/* Dock de macOS: el ícono bajo el ratón crece hasta 2x, los vecinos un poco menos y la fila se abre para no solaparse */
+/* Dock de macOS: el ícono bajo el ratón crece hasta 1.5x, los vecinos un poco menos y la fila se abre para no solaparse */
 (function () {
   var dock = document.querySelector('.dock');
   if (!dock || !window.matchMedia('(hover:hover) and (pointer:fine)').matches) return;
   if (window.matchMedia('(prefers-reduced-motion:reduce)').matches) return;
   var items = Array.prototype.slice.call(dock.querySelectorAll('li'));
-  var MAX = 2, SIGMA = 0.85; // MAX = escala del ícono bajo el ratón; SIGMA = alcance en "íconos" vecinos
+  var MAX = 1.5, SIGMA = 0.85; // MAX = escala del ícono bajo el ratón; SIGMA = alcance en "íconos" vecinos
   function reset() {
     dock.classList.remove('mag');
     items.forEach(function (li) { li.style.transform = ''; li.firstElementChild.querySelector('img').style.transform = ''; });
