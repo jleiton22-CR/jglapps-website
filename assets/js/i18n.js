@@ -135,7 +135,7 @@
     // J Live Notes
     'Tus reuniones convertidas en notas, con un solo pago.': 'Your meetings turned into notes, for one payment.',
     'Graba una reunión, una clase o una entrevista y obtén la transcripción, un resumen, las decisiones, las tareas y un mapa mental.': 'Record a meeting, class or interview and get the transcript, a summary, decisions, action items and a mind map.',
-    'iPhone y iPad con iOS 18 o posterior · Totalmente compatible con iPhone Duo · Mac con macOS 26 o posterior · 14 días de prueba, luego un solo pago de $29.99 (precio de lanzamiento) · Sin cuentas, anuncios ni rastreo.': 'iPhone and iPad with iOS 18 or later · Fully compatible with iPhone Duo · Mac with macOS 26 or later · 14-day trial, then one payment of $29.99 (launch price) · No accounts, ads or tracking.',
+    'iPhone y iPad con iOS 18 o posterior · Adaptada a iPhone Duo · Mac con macOS 26 o posterior · 14 días de prueba, luego un solo pago de $29.99 (precio de lanzamiento) · Sin cuentas, anuncios ni rastreo.': 'iPhone and iPad with iOS 18 or later · Adapted for iPhone Duo · Mac with macOS 26 or later · 14-day trial, then one payment of $29.99 (launch price) · No accounts, ads or tracking.',
     'Resumen': 'Summary',
     'Decisiones y tareas, con responsable y fecha cuando se dijeron.': 'Decisions and tasks, with owner and date when they were said.',
     'Transcripción': 'Transcript',
@@ -149,7 +149,7 @@
     'Tus notas se guardan en tu dispositivo. La sincronización, los motores de IA externos y la voz en servidores de Apple son opcionales.': 'Your notes stay on your device. Sync, outside AI engines and speech on Apple servers are optional.',
     'Sin suscripción, sin límite de minutos y sin crear una cuenta.': 'No subscription, no minute limit and no account.',
     'En tus equipos': 'On your devices',
-    'iPhone, iPad, Mac y Apple Watch, con 9 idiomas. Totalmente compatible con iPhone Duo.': 'iPhone, iPad, Mac and Apple Watch, in 9 languages. Fully compatible with iPhone Duo.',
+    'iPhone, iPad, Mac y Apple Watch, con 9 idiomas. Adaptada a iPhone Duo.': 'iPhone, iPad, Mac and Apple Watch, in 9 languages. Adapted for iPhone Duo.',
     'Notas de reuniones': 'Meeting notes',
     'notas reuniones grabar transcripción resumen tareas mapa mental voz dictado clases entrevistas': 'notes meetings record transcription summary tasks mind map voice dictation classes interviews',
     'iOS 18 o posterior': 'iOS 18 or later',
