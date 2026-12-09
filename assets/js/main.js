@@ -175,7 +175,7 @@
 
   /* Contador de lenguajes */
   const giant = $('.giant');
-  if (!calm.matches && 'IntersectionObserver' in window) {
+  if (giant && !calm.matches && 'IntersectionObserver' in window) {
     const node = giant.firstChild;
     const once = new IntersectionObserver(([x]) => {
       if (!x.isIntersecting) return;
