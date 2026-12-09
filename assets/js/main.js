@@ -65,7 +65,7 @@
     panel.setAttribute('aria-labelledby', tab.id);
     caption.textContent = tab.dataset.caption;
     const next = new Image();
-    next.src = `assets/img/g-${tab.dataset.img}-${isDark() ? 'dark' : 'light'}.jpg`;
+    next.src = `assets/img/g-${tab.dataset.img}-${isDark() ? 'dark' : 'light'}.webp`;
     if (animate) shot.classList.add('swap');
     const swap = () => { if (mine !== ticket) return; shot.src = next.src; shot.alt = tab.dataset.alt; shot.classList.remove('swap'); };
     Promise.all([next.decode().catch(() => {}), new Promise(r => setTimeout(r, animate ? 220 : 0))]).then(swap);
