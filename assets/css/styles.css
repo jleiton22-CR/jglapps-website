@@ -100,7 +100,7 @@ h2{font-size:clamp(38px,6vw,56px);line-height:1.08;letter-spacing:-.02em;font-we
 /* G&J Chess */
 .stage{max-width:980px;margin:40px auto 0}
 .window.chess img{aspect-ratio:1600/989}
-#chess .points,#pdf .points,#livenotes .points{margin-top:44px;padding-bottom:44px}
+#chess .points,#pdf .points,#livenotes .points,#cleaner .points{margin-top:44px;padding-bottom:44px}
 
 /* Acerca del fundador */
 .founder{max-width:1020px;margin:auto;padding:0 20px 96px}
@@ -271,15 +271,21 @@ footer{background:var(--soft);border-top:1px solid var(--line);font-size:12px;co
   .js .nav ul{display:none}
   .js .nav ul.open{display:flex}
 }
-/* Seis accesos en el dock */
+/* Siete accesos en el dock */
+@media (max-width:1300px) and (min-width:1101px){
+  .dock{gap:12px;padding-left:20px;padding-right:20px}
+  .dock a{width:130px}
+  .dock img{width:108px}
+}
 @media (max-width:1100px) and (min-width:521px){
   .dock{gap:6px;padding-left:14px;padding-right:14px}
   .dock a{width:104px;font-size:13px;text-align:center}
   .dock img{width:88px}
 }
-@media (max-width:700px) and (min-width:521px){
-  .dock a{width:80px}
-  .dock img{width:64px}
+@media (max-width:820px) and (min-width:521px){
+  .dock{gap:2px;padding-left:8px;padding-right:8px}
+  .dock a{width:66px;font-size:11px}
+  .dock img{width:54px}
 }
 @media (max-width:900px){
   .grid,.points,.kinds,.kinds.two{grid-template-columns:1fr}
@@ -310,8 +316,8 @@ footer{background:var(--soft);border-top:1px solid var(--line);font-size:12px;co
   .dock{gap:0;padding:18px 4px 12px;margin-top:36px;display:flex;justify-content:space-around;border-radius:32px}
   .dock a{width:auto;gap:8px;font-size:12px;text-align:center}
   .dock li{flex:1;min-width:0;align-self:flex-start}
-  .dock a span{display:block;line-height:1.25;font-size:11px;letter-spacing:-.01em}
-  .dock img{width:clamp(54px,18vw,76px)}
+  .dock a span{display:block;line-height:1.25;font-size:10px;letter-spacing:-.02em}
+  .dock img{width:clamp(38px,11.4vw,62px)}
 }
 @media (prefers-reduced-motion:reduce){
   .dock li,.dock img{transition:none}

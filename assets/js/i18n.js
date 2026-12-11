@@ -4,7 +4,7 @@
   const EN = {
     // Cabecera y portada
     'JGL Apps — Ideas grandes. Soluciones que caben en tu día.': 'JGL Apps — Big ideas. Solutions that fit your day.',
-    'El portal de las aplicaciones de JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes y G&J Chess para Mac, iPhone y iPad.': 'The home of JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes and G&J Chess for Mac, iPhone and iPad.',
+    'El portal de las aplicaciones de JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes, G&J Chess y J Cleaner para Mac, iPhone y iPad.': 'The home of JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes, G&J Chess and J Cleaner for Mac, iPhone and iPad.',
     'Saltar al contenido': 'Skip to content',
     'Principal': 'Main',
     'Idioma': 'Language',
@@ -28,7 +28,7 @@
     // Quiénes somos
     'Quiénes somos': 'About us',
     'Apps nativas y prácticas para tu trabajo y tu día a día.': 'Practical, native apps for your work and everyday life.',
-    'En JGL Apps creamos herramientas de productividad, utilidades y juegos para Mac, iPhone y iPad. Cada una se centra en algo concreto: escribir código, tener a mano lo que copias, cuidar tus vehículos, trabajar con tus PDFs, tomar notas de tus reuniones o jugar una partida de ajedrez.': 'At JGL Apps we make productivity tools, utilities and games for Mac, iPhone and iPad. Each one focuses on something specific: writing code, keeping what you copy within reach, looking after your vehicles, working with your PDFs, taking notes in your meetings or playing a game of chess.',
+    'En JGL Apps creamos herramientas de productividad, utilidades y juegos para Mac, iPhone y iPad. Cada una se centra en algo concreto: escribir código, tener a mano lo que copias, cuidar tus vehículos, trabajar con tus PDFs, tomar notas de tus reuniones, jugar una partida de ajedrez o liberar espacio en tus equipos.': 'At JGL Apps we make productivity tools, utilities and games for Mac, iPhone and iPad. Each one focuses on something specific: writing code, keeping what you copy within reach, looking after your vehicles, working with your PDFs, taking notes in your meetings, playing a game of chess or freeing up space on your devices.',
     'Para crear': 'To create',
     'Un editor de código para programar en el Mac o revisar tu trabajo desde el teléfono.': 'A code editor to program on your Mac or review your work from your phone.',
     'Para organizar': 'To organize',
@@ -231,9 +231,10 @@
     // Preguntas frecuentes
     'Preguntas frecuentes.': 'Frequently asked questions.',
     '¿Qué apps puedo descargar hoy?': 'Which apps can I download today?',
-    'jplus2 para Mac y iPhone, J Clipboard para iPhone, iPad y Mac, J Garage para iPhone y J PDF para Mac, iPhone y iPad en el App Store, y jplus2 Lite para Mac desde': 'jplus2 for Mac and iPhone, J Clipboard for iPhone, iPad and Mac, J Garage for iPhone and J PDF for Mac, iPhone and iPad on the App Store, and jplus2 Lite for Mac from',
+    'jplus2 para Mac y iPhone, J Clipboard para iPhone, iPad y Mac, J Garage para iPhone y J PDF para Mac, iPhone y iPad en el App Store, J Cleaner para Mac desde': 'jplus2 for Mac and iPhone, J Clipboard for iPhone, iPad and Mac, J Garage for iPhone and J PDF for Mac, iPhone and iPad on the App Store, J Cleaner for Mac from',
+    'y jplus2 Lite para Mac desde': 'and jplus2 Lite for Mac from',
     '¿Hay alguna app gratis?': 'Is any app free?',
-    'Sí. jplus2 Lite para Mac es gratis, y J Clipboard se descarga gratis para iPhone, iPad y Mac, con Pro opcional.': 'Yes. jplus2 Lite for Mac is free, and J Clipboard is a free download for iPhone, iPad and Mac, with optional Pro.',
+    'Sí. jplus2 Lite para Mac y J Cleaner para Mac son gratis, y J Clipboard se descarga gratis para iPhone, iPad y Mac, con Pro opcional.': 'Yes. jplus2 Lite for Mac and J Cleaner for Mac are free, and J Clipboard is a free download for iPhone, iPad and Mac, with optional Pro.',
     '¿Cuánto cuesta jplus2?': 'How much is jplus2?',
     'La versión completa para Mac cuesta US$19.99 y la de iPhone US$9.99, en dólares de EE. UU.': 'The full Mac version is US$19.99 and the iPhone version is US$9.99, in US dollars.',
     '¿Cuándo salen las demás?': 'When are the others coming?',
@@ -241,7 +242,7 @@
     'Se descarga gratis. Pro es una compra opcional dentro de la app.': 'It is a free download. Pro is an optional purchase inside the app.',
     '¿Cuánto cuesta J Garage?': 'How much is J Garage?',
     'Se descarga gratis e incluye 14 días de prueba con todas las funciones. Después hay una compra única, sin suscripción: US$2.99 por un vehículo o US$5.99 por vehículos ilimitados, en dólares de EE. UU.': 'It is free to download and includes a 14-day trial with every feature. After that there is a one-time purchase, no subscription: US$2.99 for one vehicle or US$5.99 for unlimited vehicles, in US dollars.',
-    'jplus2 para iPad está en revisión de Apple. J Live Notes y G&J Chess están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí.': 'jplus2 for iPad is in review at Apple. J Live Notes and G&J Chess are marked “Coming soon” and have no date published here yet.',
+    'jplus2 para iPad está en revisión de Apple. J Live Notes, G&J Chess y J Cleaner para iPhone y iPad están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí.': 'jplus2 for iPad is in review at Apple. J Live Notes, G&J Chess and J Cleaner for iPhone and iPad are marked “Coming soon” and have no date published here yet.',
     'Ya disponible en Mac, iPhone y iPad': 'Now available on Mac, iPhone and iPad',
     'Ver en el App Store': 'View on the App Store',
     'Ver J PDF en el App Store': 'View J PDF on the App Store',
@@ -297,6 +298,31 @@
     'Hablemos': 'Let\'s talk',
     'Volver a JGL Apps': 'Back to JGL Apps',
     '© 2026 Jason Leiton · JGL Apps. Apple, Mac, iPhone, iPad y App Store son marcas de Apple Inc. JGL Apps no está afiliada a Apple Inc.': '© 2026 Jason Leiton · JGL Apps. Apple, Mac, iPhone, iPad and App Store are trademarks of Apple Inc. JGL Apps is not affiliated with Apple Inc.',
+    'Ya disponible en Mac': 'Available now on Mac',
+    'Más espacio, todo en orden.': 'More space, everything in order.',
+    'En Mac limpia, ordena y vigila tu equipo. En iPhone y iPad, una app distinta se encarga de tus fotos, contactos y archivos.': 'On Mac it cleans, organizes and monitors your computer. On iPhone and iPad, a different app takes care of your photos, contacts and files.',
+    'Descargar para Mac': 'Download for Mac',
+    'Mac: gratis, con macOS 14 o posterior y Apple silicon · iPhone y iPad con iOS 17 o posterior: próximamente.': 'Mac: free, with macOS 14 or later and Apple silicon · iPhone and iPad with iOS 17 or later: coming soon.',
+    'Inicio': 'Home',
+    'El espacio libre de tu iPhone, de un vistazo.': 'Your iPhone’s free space at a glance.',
+    'Fotos': 'Photos',
+    'Encuentra repetidas, parecidas y borrosas, y revísalas antes de borrar.': 'Find duplicate, similar and blurry shots, and review them before deleting.',
+    'Organizar': 'Organize',
+    'Contactos, calendario y archivos en orden.': 'Contacts, calendar and files in order.',
+    'La pantalla de inicio de J Cleaner en iPhone.': 'The J Cleaner home screen on iPhone.',
+    'Análisis y limpieza de fotos en J Cleaner.': 'Photo analysis and cleanup in J Cleaner.',
+    'Contactos, calendario y archivos en J Cleaner.': 'Contacts, calendar and files in J Cleaner.',
+    'Tú decides qué se borra': 'You decide what gets deleted',
+    'En Mac, antes de borrar ves rutas y tamaños, y los archivos van a la Papelera.': 'On Mac you see paths and sizes before deleting, and files go to the Trash.',
+    'Gratis en Mac': 'Free on Mac',
+    'Sin cuenta y sin anuncios. Se descarga desde su sitio, firmada y notarizada por Apple.': 'No account and no ads. Download it from its website, signed and notarized by Apple.',
+    'Mucho más que limpiar': 'Much more than cleaning',
+    'En Mac incluye desinstalador, mapa del disco, duplicados y monitor del equipo y de la red.': 'The Mac app includes an uninstaller, a disk map, duplicate finder, and system and network monitors.',
+    'limpiar limpieza limpiador basura espacio disco fotos duplicados desinstalar contactos monitor red': 'clean cleaner cleanup junk space storage disk photos duplicates uninstall contacts monitor network',
+    'Limpieza y orden': 'Cleanup and organizing',
+    'Obtener J Cleaner para Mac': 'Get J Cleaner for Mac',
+    '¿Cuánto cuesta J Cleaner?': 'How much is J Cleaner?',
+    'La versión para Mac es gratis y acepta donaciones. El precio de la de iPhone y iPad todavía no se ha anunciado.': 'The Mac version is free and accepts donations. The price of the iPhone and iPad version has not been announced yet.',
   };
 
   // Sitios que tienen una dirección distinta en inglés
@@ -306,7 +332,9 @@
     'https://jgarage.jglapps.com/': 'https://jgarage.jglapps.com/en/',
     'https://gjchess.jglapps.com/es/': 'https://gjchess.jglapps.com/',
     'https://jpdf.jglapps.com/es/': 'https://jpdf.jglapps.com/',
-    'https://jlivenotes.jglapps.com/es/': 'https://jlivenotes.jglapps.com/'
+    'https://jlivenotes.jglapps.com/es/': 'https://jlivenotes.jglapps.com/',
+    'https://jcleaner.jglapps.com/es/': 'https://jcleaner.jglapps.com/',
+    'https://jcleaner.jglapps.com/es/#download': 'https://jcleaner.jglapps.com/#download'
   };
   const ATTRS = ['alt', 'aria-label', 'placeholder', 'data-caption', 'data-alt', 'data-keys', 'content', 'href', 'src'];
   const KEY = 'jgl-lang';
