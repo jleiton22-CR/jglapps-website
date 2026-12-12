@@ -328,7 +328,7 @@
     'Fotos repetidas con la mejor marcada y el botón para borrar el resto.': 'Duplicate photos with the best one marked and the button to delete the rest.',
     'Herramientas: estado del iPhone, red y privacidad.': 'Tools: iPhone status, network and privacy.',
     'Así se ve en Mac': 'What it looks like on Mac',
-    'Capturas reales de la versión 0.7, en inglés.': 'Real screenshots of version 0.7.',
+    'Capturas reales de la versión 0.7.': 'Real screenshots of version 0.7.',
     'Resumen del equipo': 'Mac overview',
     'Monitor de red con máquina del tiempo': 'Network monitor with time machine',
     'Revisión de tu conexión': 'Connection check',
