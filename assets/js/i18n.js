@@ -231,7 +231,7 @@
     // Preguntas frecuentes
     'Preguntas frecuentes.': 'Frequently asked questions.',
     '¿Qué apps puedo descargar hoy?': 'Which apps can I download today?',
-    'jplus2 para Mac y iPhone, J Clipboard para iPhone, iPad y Mac, J Garage para iPhone y J PDF para Mac, iPhone y iPad en el App Store, J Cleaner para Mac desde': 'jplus2 for Mac and iPhone, J Clipboard for iPhone, iPad and Mac, J Garage for iPhone and J PDF for Mac, iPhone and iPad on the App Store, J Cleaner for Mac from',
+    'jplus2 para Mac y iPhone, J Clipboard para iPhone, iPad y Mac, J Garage para iPhone, J PDF para Mac, iPhone y iPad y J Cleaner para iPhone y iPad en el App Store, J Cleaner para Mac desde': 'jplus2 for Mac and iPhone, J Clipboard for iPhone, iPad and Mac, J Garage for iPhone, J PDF for Mac, iPhone and iPad and J Cleaner for iPhone and iPad on the App Store, J Cleaner for Mac from',
     'y jplus2 Lite para Mac desde': 'and jplus2 Lite for Mac from',
     '¿Hay alguna app gratis?': 'Is any app free?',
     'Sí. jplus2 Lite para Mac y J Cleaner para Mac son gratis, y J Clipboard se descarga gratis para iPhone, iPad y Mac, con Pro opcional.': 'Yes. jplus2 Lite for Mac and J Cleaner for Mac are free, and J Clipboard is a free download for iPhone, iPad and Mac, with optional Pro.',
@@ -242,7 +242,7 @@
     'Se descarga gratis. Pro es una compra opcional dentro de la app.': 'It is a free download. Pro is an optional purchase inside the app.',
     '¿Cuánto cuesta J Garage?': 'How much is J Garage?',
     'Se descarga gratis e incluye 14 días de prueba con todas las funciones. Después hay una compra única, sin suscripción: US$2.99 por un vehículo o US$5.99 por vehículos ilimitados, en dólares de EE. UU.': 'It is free to download and includes a 14-day trial with every feature. After that there is a one-time purchase, no subscription: US$2.99 for one vehicle or US$5.99 for unlimited vehicles, in US dollars.',
-    'jplus2 para iPad está en revisión de Apple. J Live Notes, G&J Chess y J Cleaner para iPhone y iPad están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí.': 'jplus2 for iPad is in review at Apple. J Live Notes, G&J Chess and J Cleaner for iPhone and iPad are marked “Coming soon” and have no date published here yet.',
+    'jplus2 para iPad está en revisión de Apple. J Live Notes y G&J Chess están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí.': 'jplus2 for iPad is in review at Apple. J Live Notes and G&J Chess are marked “Coming soon” and have no date published here yet.',
     'Ya disponible en Mac, iPhone y iPad': 'Now available on Mac, iPhone and iPad',
     'Ver en el App Store': 'View on the App Store',
     'Ver J PDF en el App Store': 'View J PDF on the App Store',
@@ -302,7 +302,9 @@
     'Más espacio, todo en orden.': 'More space, everything in order.',
     'En Mac limpia, ordena y vigila tu equipo. En iPhone y iPad, una app distinta se encarga de tus fotos, contactos y archivos.': 'On Mac it cleans, organizes and monitors your computer. On iPhone and iPad, a different app takes care of your photos, contacts and files.',
     'Descargar para Mac': 'Download for Mac',
-    'Mac: gratis, con macOS 14 o posterior y Apple silicon · iPhone y iPad con iOS 17 o posterior: próximamente.': 'Mac: free, with macOS 14 or later and Apple silicon · iPhone and iPad with iOS 17 or later: coming soon.',
+    'Mac: gratis, con macOS 14 o posterior y Apple silicon · iPhone y iPad con iOS 17 o posterior: descarga gratis, el primer mes gratis y luego US$2.99 al mes.': 'Mac: free, with macOS 14 or later and Apple silicon · iPhone and iPad with iOS 17 or later: free download, first month free, then US$2.99 a month.',
+    'Un mes gratis · luego US$2.99/mes': 'One month free · then US$2.99/month',
+    'Ver J Cleaner en el App Store': 'View J Cleaner on the App Store',
     'Inicio': 'Home',
     'El espacio libre de tu iPhone, de un vistazo.': 'Your iPhone’s free space at a glance.',
     'Fotos': 'Photos',
@@ -339,7 +341,7 @@
     'Limpieza y orden': 'Cleanup and organizing',
     'Obtener J Cleaner para Mac': 'Get J Cleaner for Mac',
     '¿Cuánto cuesta J Cleaner?': 'How much is J Cleaner?',
-    'La versión para Mac es gratis y acepta donaciones. El precio de la de iPhone y iPad todavía no se ha anunciado.': 'The Mac version is free and accepts donations. The price of the iPhone and iPad version has not been announced yet.',
+    'La versión para Mac es gratis y acepta donaciones. La de iPhone y iPad se descarga gratis e incluye el primer mes gratis; después es una suscripción de US$2.99 al mes, en dólares de EE. UU.': 'The Mac version is free and accepts donations. The iPhone and iPad version is a free download with the first month free; after that it is a US$2.99 monthly subscription, in US dollars.',
   };
 
   // Sitios que tienen una dirección distinta en inglés
