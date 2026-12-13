@@ -128,14 +128,14 @@
     'macOS 14 o posterior · en revisión de Apple': 'macOS 14 or later · in review at Apple',
     'iOS 17 o posterior · compra universal': 'iOS 17 or later · universal purchase',
     'macOS 14 o posterior · compra universal': 'macOS 14 or later · universal purchase',
-    'Una compra única para Mac, iPhone y iPad, sin suscripción: US$4.99 de lanzamiento hasta el 12 de diciembre de 2026, luego US$9.99. Leer PDFs es siempre gratis.': 'A one-time purchase for Mac, iPhone and iPad, with no subscription: US$4.99 launch price until December 12, 2026, then US$9.99. Reading PDFs is always free.',
+    'Una compra única de US$9.99 para Mac, iPhone y iPad, sin suscripción. Leer PDFs es siempre gratis.': 'A one-time purchase of US$9.99 for Mac, iPhone and iPad, with no subscription. Reading PDFs is always free.',
     'Todo en un solo lugar': 'Everything in one place',
     'Redacción segura, OCR, firma, formularios y más, sin saltar de una web a otra.': 'Secure redaction, OCR, signing, forms and more, without hopping from one website to another.',
     'Herramientas PDF privadas': 'Private PDF tools',
     'pdf documentos unir dividir firmar redactar ocr comprimir anotar formularios escanear': 'pdf documents merge split sign redact ocr compress annotate forms scan',
     'macOS 14 o posterior': 'macOS 14 or later',
     '¿Cuánto cuesta J PDF?': 'How much is J PDF?',
-    'Se descarga gratis, con 10 días de prueba con todas las herramientas. Después hay una compra única, sin suscripción: US$4.99 de lanzamiento hasta el 12 de diciembre de 2026 y US$9.99 a partir de entonces. Leer PDFs es siempre gratis.': 'It is a free download with a 10-day trial of every tool. After that there is a one-time purchase, no subscription: US$4.99 launch price until December 12, 2026 and US$9.99 afterwards. Reading PDFs is always free.',
+    'Se descarga gratis, con 10 días de prueba con todas las herramientas. Después hay una compra única de US$9.99, sin suscripción. Leer PDFs es siempre gratis.': 'It is a free download with a 10-day trial of every tool. After that there is a one-time purchase of US$9.99, with no subscription. Reading PDFs is always free.',
     'Sitio de J PDF': 'J PDF website',
 
     // J Live Notes
