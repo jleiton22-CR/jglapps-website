@@ -16,6 +16,7 @@
     'Apps de Apple': 'Apple Apps',
     'Ver todas las apps ›': 'See all apps ›',
     'Otros servicios': 'Other Services',
+    'Servicios para negocios': 'Business services',
     'Gestión de trámites (CMS)': 'Case Management (CMS)',
     'Tú lo sueñas, nosotros lo hacemos': 'You dream it, we make it',
     'Soporte': 'Support',
