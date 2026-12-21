@@ -117,7 +117,7 @@
       // Dentro de cada app se muestran solo las versiones que cumplen los filtros
       let matches = 0;
       $$('.versions li', li).forEach(v => {
-        v.hidden = !((device === 'all' || v.dataset.os.split(' ').includes(device)) && (!onlyNow.checked || v.dataset.now === '1'));
+        v.hidden = !((device === 'all' || v.dataset.os.split(' ').some(os => device === 'apple' ? os !== 'windows' : os === device)) && (!onlyNow.checked || v.dataset.now === '1'));
         if (!v.hidden) matches++;
       });
       const ok = matches > 0 && words.every(w => haystack.get(li).includes(w));

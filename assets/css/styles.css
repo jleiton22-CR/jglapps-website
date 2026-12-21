@@ -191,6 +191,7 @@ h2{font-size:clamp(38px,6vw,56px);line-height:1.08;letter-spacing:-.02em;font-we
 .filters{display:inline-flex;gap:4px;background:var(--soft);border-radius:980px;padding:4px}
 .filters button{font-size:14px;border:0;background:none;border-radius:980px;padding:8px 18px;transition:background .2s,color .2s}
 .filters button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media (max-width:520px){.filters{flex-wrap:wrap;justify-content:center;border-radius:22px}.filters button{padding:8px 14px}}
 .switch{display:flex;align-items:center;gap:9px;font-size:14px;cursor:pointer}
 .switch input{position:absolute;opacity:0}
 .switch span{width:42px;height:26px;border-radius:26px;background:rgba(128,128,128,.35);position:relative;transition:background .25s}
