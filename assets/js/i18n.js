@@ -110,7 +110,7 @@
 
     // J PDF
     'Todas las herramientas PDF. Nada se sube.': 'Every PDF tool. Nothing uploaded.',
-    'Lee, anota, une, divide, firma, redacta y comprime PDFs en tu Mac, iPhone y iPad, todo en tu dispositivo y sin suscripción.': 'Read, mark up, merge, split, sign, redact and compress PDFs on your Mac, iPhone and iPad, all on your device and with no subscription.',
+    'Lee, anota, une, divide, firma, redacta y comprime PDFs en tu Mac, iPhone y iPad, todo en tu dispositivo y sin suscripción. Pronto también en Windows.': 'Read, mark up, merge, split, sign, redact and compress PDFs on your Mac, iPhone and iPad, all on your device and with no subscription. Coming soon to Windows.',
     'iPhone y iPad con iOS 17 o posterior · Mac con macOS 14 o posterior · 10 días de prueba, luego compra única · Sin cuentas, anuncios ni rastreo.': 'iPhone and iPad with iOS 17 or later · Mac with macOS 14 or later · 10-day trial, then a one-time purchase · No accounts, ads or tracking.',
     'Visor': 'Viewer',
     'Miniaturas, búsqueda y modos claro, sepia y noche.': 'Thumbnails, search, and light, sepia and night modes.',
