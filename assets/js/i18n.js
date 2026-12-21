@@ -22,7 +22,7 @@
     'Ícono de JGL Apps': 'JGL Apps icon',
     'Ideas grandes.': 'Big ideas.',
     'Soluciones que caben en tu día.': 'Solutions that fit your day.',
-    'JGL Apps crea apps nativas para Mac, iPhone y iPad, y sitios y sistemas de gestión para negocios.': 'JGL Apps builds native apps for Mac, iPhone and iPad, plus websites and management systems for businesses.',
+    'JGL Apps crea apps nativas para Mac, iPhone y iPad, y sitios y sistemas de gestión para negocios. Pronto en Windows.': 'JGL Apps builds native apps for Mac, iPhone and iPad, plus websites and management systems for businesses. Coming soon to Windows.',
     'Accesos rápidos': 'Quick links',
 
     // Quiénes somos
