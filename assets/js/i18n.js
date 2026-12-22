@@ -23,7 +23,7 @@
     'Ícono de JGL Apps': 'JGL Apps icon',
     'Ideas grandes.': 'Big ideas.',
     'Soluciones que caben en tu día.': 'Solutions that fit your day.',
-    'JGL Apps crea apps nativas para Mac, iPhone y iPad, y sitios y sistemas de gestión para negocios. Pronto en Windows.': 'JGL Apps builds native apps for Mac, iPhone and iPad, plus websites and management systems for businesses. Coming soon to Windows.',
+    'JGL Apps crea apps nativas para Mac, iPhone y iPad, y sitios y sistemas de gestión para negocios. J PDF ya está en Windows.': 'JGL Apps builds native apps for Mac, iPhone and iPad, plus websites and management systems for businesses. J PDF is now on Windows.',
     'Accesos rápidos': 'Quick links',
 
     // Quiénes somos
@@ -111,8 +111,8 @@
 
     // J PDF
     'Todas las herramientas PDF. Nada se sube.': 'Every PDF tool. Nothing uploaded.',
-    'Lee, anota, une, divide, firma, redacta y comprime PDFs en tu Mac, iPhone y iPad, todo en tu dispositivo y sin suscripción. Pronto también en Windows.': 'Read, mark up, merge, split, sign, redact and compress PDFs on your Mac, iPhone and iPad, all on your device and with no subscription. Coming soon to Windows.',
-    'iPhone y iPad con iOS 17 o posterior · Mac con macOS 14 o posterior · 10 días de prueba, luego compra única · Sin cuentas, anuncios ni rastreo.': 'iPhone and iPad with iOS 17 or later · Mac with macOS 14 or later · 10-day trial, then a one-time purchase · No accounts, ads or tracking.',
+    'Lee, anota, une, divide, firma, redacta y comprime PDFs en tu Mac, iPhone, iPad y PC con Windows, todo en tu dispositivo y sin suscripción.': 'Read, mark up, merge, split, sign, redact and compress PDFs on your Mac, iPhone, iPad and Windows PC, all on your device and with no subscription.',
+    'iPhone y iPad con iOS 17 o posterior · Mac con macOS 14 o posterior · Windows 10 y 11 · 10 días de prueba, luego compra única · Sin cuentas, anuncios ni rastreo.': 'iPhone and iPad with iOS 17 or later · Mac with macOS 14 or later · Windows 10 and 11 · 10-day trial, then a one-time purchase · No accounts, ads or tracking.',
     'Visor': 'Viewer',
     'Miniaturas, búsqueda y modos claro, sepia y noche.': 'Thumbnails, search, and light, sepia and night modes.',
     'Herramientas': 'Tools',
@@ -233,7 +233,8 @@
     // Preguntas frecuentes
     'Preguntas frecuentes.': 'Frequently asked questions.',
     '¿Qué apps puedo descargar hoy?': 'Which apps can I download today?',
-    'jplus2 para Mac, iPhone y iPad, J Clipboard para iPhone, iPad y Mac, J Garage para iPhone, J PDF para Mac, iPhone y iPad y J Cleaner para iPhone y iPad en el App Store, J Cleaner para Mac desde': 'jplus2 for Mac, iPhone and iPad, J Clipboard for iPhone, iPad and Mac, J Garage for iPhone, J PDF for Mac, iPhone and iPad and J Cleaner for iPhone and iPad on the App Store, J Cleaner for Mac from',
+    'jplus2 para Mac, iPhone y iPad, J Clipboard para iPhone, iPad y Mac, J Garage para iPhone, J PDF para Mac, iPhone y iPad y J Cleaner para iPhone y iPad en el App Store, J PDF para Windows en': 'jplus2 for Mac, iPhone and iPad, J Clipboard for iPhone, iPad and Mac, J Garage for iPhone, J PDF for Mac, iPhone and iPad and J Cleaner for iPhone and iPad on the App Store, J PDF for Windows on',
+    ', J Cleaner para Mac desde': ', J Cleaner for Mac from',
     'y jplus2 Lite para Mac desde': 'and jplus2 Lite for Mac from',
     '¿Hay alguna app gratis?': 'Is any app free?',
     'Sí. jplus2 Lite para Mac y J Cleaner para Mac son gratis, y J Clipboard se descarga gratis para iPhone, iPad y Mac, con Pro opcional.': 'Yes. jplus2 Lite for Mac and J Cleaner for Mac are free, and J Clipboard is a free download for iPhone, iPad and Mac, with optional Pro.',
@@ -244,9 +245,12 @@
     'Se descarga gratis. Pro es una compra opcional dentro de la app.': 'It is a free download. Pro is an optional purchase inside the app.',
     '¿Cuánto cuesta J Garage?': 'How much is J Garage?',
     'Se descarga gratis e incluye 14 días de prueba con todas las funciones. Después hay una compra única, sin suscripción: US$2.99 por un vehículo o US$5.99 por vehículos ilimitados, en dólares de EE. UU.': 'It is free to download and includes a 14-day trial with every feature. After that there is a one-time purchase, no subscription: US$2.99 for one vehicle or US$5.99 for unlimited vehicles, in US dollars.',
-    'jplus2 para iPad ya está en el App Store (aparece como «jplus2 Code Editor»). J Live Notes, G&J Chess y las versiones para Windows de jplus2 y J PDF están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí.': 'jplus2 for iPad is on the App Store (listed as “jplus2 Code Editor”). J Live Notes, G&J Chess and the Windows versions of jplus2 and J PDF are marked “Coming soon” and have no date published here yet.',
-    'Ya disponible en Mac, iPhone y iPad': 'Now available on Mac, iPhone and iPad',
+    'jplus2 para iPad ya está en el App Store (aparece como «jplus2 Code Editor»). J Live Notes, G&J Chess y la versión para Windows de jplus2 están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí.': 'jplus2 for iPad is on the App Store (listed as “jplus2 Code Editor”). J Live Notes, G&J Chess and the Windows version of jplus2 are marked “Coming soon” and have no date published here yet.',
+    'Ya disponible en Mac, iPhone, iPad y Windows': 'Now available on Mac, iPhone, iPad and Windows',
     'Ver en el App Store': 'View on the App Store',
+    'Ver en Microsoft Store': 'View on Microsoft Store',
+    'Ver J PDF en Microsoft Store': 'View J PDF on Microsoft Store',
+    'Windows 10 y 11 · Microsoft Store': 'Windows 10 and 11 · Microsoft Store',
     'Ver J PDF en el App Store': 'View J PDF on the App Store',
     'J PDF para iPhone y iPad': 'J PDF for iPhone and iPad',
     '¿Está disponible en la Unión Europea?': 'Is it available in the European Union?',
