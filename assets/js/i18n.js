@@ -247,6 +247,7 @@
     'Se descarga gratis e incluye 14 días de prueba con todas las funciones. Después hay una compra única, sin suscripción: US$2.99 por un vehículo o US$5.99 por vehículos ilimitados, en dólares de EE. UU.': 'It is free to download and includes a 14-day trial with every feature. After that there is a one-time purchase, no subscription: US$2.99 for one vehicle or US$5.99 for unlimited vehicles, in US dollars.',
     'jplus2 para iPad ya está en el App Store (aparece como «jplus2 Code Editor»). J Live Notes, G&J Chess y la versión para Windows de jplus2 están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí.': 'jplus2 for iPad is on the App Store (listed as “jplus2 Code Editor”). J Live Notes, G&J Chess and the Windows version of jplus2 are marked “Coming soon” and have no date published here yet.',
     'Ya disponible en Mac, iPhone, iPad y Windows': 'Now available on Mac, iPhone, iPad and Windows',
+    'Ya disponible en Mac, iPhone y iPad': 'Now available on Mac, iPhone and iPad',
     'Ver en el App Store': 'View on the App Store',
     'Ver en Microsoft Store': 'View on Microsoft Store',
     'Ver J PDF en Microsoft Store': 'View J PDF on Microsoft Store',
