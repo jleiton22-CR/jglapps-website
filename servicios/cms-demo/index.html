@@ -382,6 +382,19 @@
     .band .sub{color:rgba(255,255,255,.82)!important;opacity:1}
     .band .kick{background:none!important;border:0!important;color:#ff9f0a!important}
     .band .dkc h3{color:#f5f5f7}.band .dkc p{color:rgba(255,255,255,.7)}
+    /* Contraste AA y teléfono angosto */
+    .gal>*{min-width:0}
+    p.kick span{color:#b64900}
+    .shotc .tag,.shotc .tag span,.btng,a[href^="tel:"]:not(.btn),a[href^="mailto:"]:not(.btn){color:#0066cc}
+    .stg li b{color:var(--ink)}
+    @media (prefers-color-scheme:dark){:root:not([data-theme=light]) p.kick span{color:#ff9f45} :root:not([data-theme=light]) :is(.shotc .tag,.shotc .tag span,.btng,a[href^="tel:"]:not(.btn),a[href^="mailto:"]:not(.btn)){color:#2997ff}}
+    :root[data-theme=dark] p.kick span{color:#ff9f45}
+    :root[data-theme=dark] :is(.shotc .tag,.shotc .tag span,.btng,a[href^="tel:"]:not(.btn),a[href^="mailto:"]:not(.btn)){color:#2997ff}
+    .band p.kick span{color:#ff9f45!important}
+    .dcard a,.logo b{color:#2997ff!important}
+    @media (max-width:420px){.gal{grid-template-columns:minmax(0,1fr)!important}}
+    @media (prefers-color-scheme:dark){.btn:not(.ghost):not(.white):not(.ghostw){background:#0071e3!important;border-color:#0071e3!important}}
+    button.btng{color:#2997ff!important}
 </style>
 </head>
 <body>

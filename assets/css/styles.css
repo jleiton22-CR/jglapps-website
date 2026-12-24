@@ -317,7 +317,7 @@ footer{background:var(--soft);border-top:1px solid var(--line);font-size:12px;co
   .dock{gap:0;padding:18px 4px 12px;margin-top:36px;display:flex;justify-content:space-around;border-radius:32px}
   .dock a{width:auto;gap:8px;font-size:12px;text-align:center}
   .dock li{flex:1;min-width:0;align-self:flex-start}
-  .dock a span{display:block;line-height:1.25;font-size:10px;letter-spacing:-.02em}
+  .dock a span{display:block;line-height:1.25;font-size:11px;letter-spacing:-.02em}
   .dock img{width:clamp(38px,11.4vw,62px)}
 }
 @media (prefers-reduced-motion:reduce){
