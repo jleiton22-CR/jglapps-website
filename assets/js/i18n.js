@@ -368,6 +368,7 @@
   };
   const ATTRS = ['alt', 'aria-label', 'placeholder', 'data-caption', 'data-alt', 'data-keys', 'content', 'href', 'src'];
   const KEY = 'jgl-lang';
+  const APP_SITES = /^https:\/\/(jplus2\.com|(jclipboard|jgarage|jpdf|jlivenotes|gjchess|jcleaner)\.jglapps\.com)\//;
   const has = key => Object.prototype.hasOwnProperty.call(EN, key);
   const clean = text => text.replace(/\s+/g, ' ').trim();
 
@@ -409,6 +410,13 @@
       node.data = english ? original.replace(original.trim(), () => EN[key]) : original;
     });
     attrs.forEach(([el, name, original, translated]) => el.setAttribute(name, english ? translated : original));
+    // El idioma elegido viaja a las páginas de las apps, que lo guardan al abrirse
+    document.querySelectorAll('a[href]').forEach(el => {
+      if (!APP_SITES.test(el.getAttribute('href'))) return;
+      const url = new URL(el.href);
+      url.searchParams.set('lang', lang);
+      el.setAttribute('href', url.href);
+    });
     listeners.forEach(fn => fn(lang));
     document.documentElement.classList.remove('i18n-wait');
   }
