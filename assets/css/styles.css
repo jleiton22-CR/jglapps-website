@@ -105,7 +105,7 @@ h2{font-size:clamp(38px,6vw,56px);line-height:1.08;letter-spacing:-.02em;font-we
 /* Acerca del fundador */
 .founder{max-width:1020px;margin:auto;padding:0 20px 96px}
 .founder-card{display:flex;align-items:center;gap:40px;background:var(--soft);border-radius:28px;padding:40px}
-.avatar{flex:none;width:136px;height:136px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:46px;font-weight:700;letter-spacing:.02em;background:linear-gradient(135deg,#0a1740,#2557d6 55%,#8a46ee);box-shadow:0 14px 34px rgba(46,60,170,.3)}
+.avatar{flex:none;width:168px;height:168px;border-radius:50%;object-fit:cover;background:#0a0a0c;box-shadow:0 14px 34px rgba(46,60,170,.3)}
 .who{text-align:left}
 .who h2{font-size:clamp(32px,4.6vw,46px)}
 .role{margin-top:6px;font-weight:600;color:var(--link)}
