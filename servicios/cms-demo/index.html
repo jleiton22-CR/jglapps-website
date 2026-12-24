@@ -615,7 +615,7 @@
   <div class="cta-big">
     <h2><span class="es">Hablemos.</span><span class="en">Let’s talk.</span></h2>
     <p class="sub"><span class="es">Cuéntanos qué trámites manejas y cuántos clientes atiendes al mes. Te respondemos con una propuesta.</span><span class="en">Tell us which cases you handle and how many clients you serve each month. We will reply with a proposal.</span></p>
-    <div class="ctas"><a class="btn white" id="mailto" href="mailto:leiton@live.com"><span class="es">Escríbenos</span><span class="en">Email us</span></a><a class="btn ghostw" href="#s-demo"><span class="es">Volver a la demo</span><span class="en">Back to the demo</span></a></div>
+    <div class="ctas"><a class="btn white" id="mailto" href="mailto:jglapps.cr@outlook.com"><span class="es">Escríbenos</span><span class="en">Email us</span></a><a class="btn ghostw" href="#s-demo"><span class="es">Volver a la demo</span><span class="en">Back to the demo</span></a></div>
   </div>
 </div></section>
 </main>
@@ -775,7 +775,7 @@ function vSitio(){
   +'<section class="sec" id="a-proceso"><h2>'+L('Así funciona','How it works')+'</h2><ol class="stp"><li><h3>'+L('Completa el formulario','Fill in the form')+'</h3><p class="mut">'+L('Unos 15 minutos. Responde con calma y datos exactos.','About 15 minutes. Take your time and use exact details.')+'</p></li><li><h3>'+L('Envía tus documentos','Send your documents')+'</h3><p class="mut">'+L('Pasaporte, foto y visa anterior, por WhatsApp o desde tu portal.','Passport, photo and previous visa, by message or from your portal.')+'</p></li><li><h3>'+L('Preparamos tu solicitud','We prepare your application')+'</h3><p class="mut">'+L('En unos días hábiles recibes tu documentación y tu cita.','Within a few business days you receive your paperwork and appointment.')+'</p></li><li><h3>'+L('Te preparamos','We prepare you')+'</h3><p class="mut">'+L('Qué llevar, qué decir y cómo presentarte.','What to bring, what to say and how to present yourself.')+'</p></li></ol></section>'
   +'<section class="sec" id="a-servicios"><h2>'+L('Servicios','Services')+'</h2>'+SERVICES.map(function(s){return '<details class="svc"><summary>'+esc(G(s.n))+'</summary><h3 style="margin-top:12px">'+L('Qué es','What it is')+'</h3><p>'+esc(G(s.d))+'</p><h3>'+L('Requisitos','Requirements')+'</h3><ul>'+s.r.map(function(r){return '<li>✓ '+esc(G(r))+'</li>';}).join('')+'</ul><button class="btnp sm" data-act="wa">'+L('Consultar por WhatsApp','Ask on WhatsApp')+'</button></details>';}).join('')+'</section>'
   +'<section class="sec" id="a-videos"><h2>'+L('Mira. Aprende cómo.','Watch. Learn how.')+'</h2><div class="vids"><div class="vid">'+L('Video de ejemplo<br>Qué llevar a la entrevista','Sample video<br>What to bring to the interview')+'</div><div class="vid">'+L('Video de ejemplo<br>Cómo llenar el formulario','Sample video<br>How to fill in the form')+'</div><div class="vid">'+L('Video de ejemplo<br>Preguntas frecuentes','Sample video<br>Frequently asked questions')+'</div><div class="vid">'+L('Video de ejemplo<br>Casos de éxito','Sample video<br>Success stories')+'</div></div></section>'
-  +'<section class="sec" id="a-contacto"><h2>'+L('Contacto','Contact')+'</h2><div class="dcard"><p>WhatsApp: <a href="https://wa.me/50687042015" target="_blank" rel="noopener noreferrer">+506 8704 2015</a><br>'+L('Correo','Email')+': <a href="mailto:leiton@live.com">leiton@live.com</a></p>'
+  +'<section class="sec" id="a-contacto"><h2>'+L('Contacto','Contact')+'</h2><div class="dcard"><p>WhatsApp: <a href="https://wa.me/50687042015" target="_blank" rel="noopener noreferrer">+506 8704 2015</a><br>'+L('Correo','Email')+': <a href="mailto:jglapps.cr@outlook.com">jglapps.cr@outlook.com</a></p>'
   +'<form id="cf" autocomplete="off"><label class="f" for="cfn">'+L('Nombre','Name')+'</label><input class="in" id="cfn" required maxlength="80"><label class="f" for="cfe">'+L('Tu correo','Your email')+'</label><input class="in" id="cfe" type="email" required maxlength="120"><label class="f" for="cfm">'+L('Mensaje','Message')+'</label><textarea class="in" id="cfm" required maxlength="1500"></textarea>'
   +'<p class="mut" style="font-size:13px;margin:10px 0 0">'+L('Al enviar se abre tu programa de correo con el mensaje listo; tú lo envías desde ahí.','On send, your email app opens with the message ready; you send it from there.')+'</p><p style="margin:12px 0 0"><button class="btnp" type="submit">'+L('Enviar correo','Send email')+'</button></p></form></div></section>';
 }
@@ -971,7 +971,7 @@ document.addEventListener('change',function(e){var t=e.target;if(t.dataset&&t.da
 document.addEventListener('submit',function(e){
   if(e.target.id==='cf'){e.preventDefault();var n=$('#cfn').value.trim(),em=$('#cfe').value.trim(),m=$('#cfm').value.trim();
     var body=m+'\n\n— '+n+' ('+em+')';
-    location.href='mailto:leiton@live.com?subject='+encodeURIComponent('Contact from the JGL Apps CMS demo')+'&body='+encodeURIComponent(body);
+    location.href='mailto:jglapps.cr@outlook.com?subject='+encodeURIComponent('Contact from the JGL Apps CMS demo')+'&body='+encodeURIComponent(body);
     toast(L('Se abrió tu programa de correo.','Your email app should open.'));return;}
   if(e.target.id==='trf'){e.preventDefault();var id=norm($('#trid').value).replace(/[^a-z0-9]/g,''),ph=digits($('#trph').value);
     var c=S.cases.find(function(x){return norm(x.id).replace(/[^a-z0-9]/g,'')===id&&digits(x.phone).slice(-4)===ph&&ph.length===4;});
@@ -1007,7 +1007,7 @@ function setLang(l,keep){
   var ot=document.querySelector('meta[property="og:title"]');if(ot)ot.setAttribute('content',META[l].t);
   var od=document.querySelector('meta[property="og:description"]');if(od)od.setAttribute('content',META[l].d);
   $$('.lg [data-lang]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.lang===l));});
-  var m=$('#mailto');if(m)m.setAttribute('href','mailto:leiton@live.com?subject='+encodeURIComponent(SUBJ[l]));
+  var m=$('#mailto');if(m)m.setAttribute('href','mailto:jglapps.cr@outlook.com?subject='+encodeURIComponent(SUBJ[l]));
   $$('#cta1,#cta2').forEach(function(a){a.setAttribute('href','#s-contact');});
   renderDeck();render();
 }
