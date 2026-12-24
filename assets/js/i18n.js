@@ -311,7 +311,7 @@
     'Más espacio, todo en orden.': 'More space, everything in order.',
     'En Mac limpia, ordena y vigila tu equipo. En iPhone y iPad, una app distinta se encarga de tus fotos, contactos y archivos.': 'On Mac it cleans, organizes and monitors your computer. On iPhone and iPad, a different app takes care of your photos, contacts and files.',
     'Descargar para Mac': 'Download for Mac',
-    'Mac: gratis, con macOS 14 o posterior y Apple silicon · iPhone y iPad con iOS 17 o posterior: descarga gratis, el primer mes gratis y luego US$2.99 al mes.': 'Mac: free, with macOS 14 or later and Apple silicon · iPhone and iPad with iOS 17 or later: free download, first month free, then US$2.99 a month.',
+    'Mac: gratis, con macOS 14 o posterior, Apple silicon e Intel · iPhone y iPad con iOS 17 o posterior: descarga gratis, el primer mes gratis y luego US$2.99 al mes.': 'Mac: free, with macOS 14 or later, Apple silicon and Intel · iPhone and iPad with iOS 17 or later: free download, first month free, then US$2.99 a month.',
     'Un mes gratis · luego US$2.99/mes': 'One month free · then US$2.99/month',
     'Ver J Cleaner en el App Store': 'View J Cleaner on the App Store',
     'Inicio': 'Home',
