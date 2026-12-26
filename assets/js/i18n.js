@@ -7,7 +7,7 @@
     'Política de reembolso': 'Refund Policy',
     // Cabecera y portada
     'JGL Apps — Ideas grandes. Soluciones que caben en tu día.': 'JGL Apps — Big ideas. Solutions that fit your day.',
-    'El portal de las aplicaciones de JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes, G&J Chess, J Cleaner y J Voices para Mac, iPhone y iPad.': 'The home of JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes, G&J Chess, J Cleaner and J Voices for Mac, iPhone and iPad.',
+    'El portal de las aplicaciones de JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes, J Notes, G&J Chess, J Cleaner y J Voices para Mac, iPhone y iPad.': 'The home of JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes, J Notes, G&J Chess, J Cleaner and J Voices for Mac, iPhone and iPad.',
     'Saltar al contenido': 'Skip to content',
     'Principal': 'Main',
     'Idioma': 'Language',
@@ -32,7 +32,7 @@
     // Quiénes somos
     'Quiénes somos': 'About us',
     'Apps nativas y prácticas para tu trabajo y tu día a día.': 'Practical, native apps for your work and everyday life.',
-    'En JGL Apps creamos herramientas de productividad, utilidades y juegos para Mac, iPhone y iPad. Cada una se centra en algo concreto: escribir código, tener a mano lo que copias, cuidar tus vehículos, trabajar con tus PDFs, tomar notas de tus reuniones, jugar una partida de ajedrez, liberar espacio en tus equipos o poner tu voz en tus videos.': 'At JGL Apps we make productivity tools, utilities and games for Mac, iPhone and iPad. Each one focuses on something specific: writing code, keeping what you copy within reach, looking after your vehicles, working with your PDFs, taking notes in your meetings, playing a game of chess, freeing up space on your devices or putting your voice in your videos.',
+    'En JGL Apps creamos herramientas de productividad, utilidades y juegos para Mac, iPhone y iPad. Cada una se centra en algo concreto: escribir código, tener a mano lo que copias, cuidar tus vehículos, trabajar con tus PDFs, tomar notas de tus reuniones, escribir y dibujar en tus libretas, jugar una partida de ajedrez, liberar espacio en tus equipos o poner tu voz en tus videos.': 'At JGL Apps we make productivity tools, utilities and games for Mac, iPhone and iPad. Each one focuses on something specific: writing code, keeping what you copy within reach, looking after your vehicles, working with your PDFs, taking notes in your meetings, writing and drawing in your notebooks, playing a game of chess, freeing up space on your devices or putting your voice in your videos.',
     'Para crear': 'To create',
     'Un editor de código para programar en el Mac o revisar tu trabajo desde el teléfono.': 'A code editor to program on your Mac or review your work from your phone.',
     'Para organizar': 'To organize',
@@ -187,6 +187,27 @@
     'Todavía no está a la venta. El precio de lanzamiento será un solo pago de US$29.99, con 14 días de prueba gratis y sin cobro automático.': 'It is not on sale yet. The launch price will be one payment of US$29.99, with a 14-day free trial and no automatic charge.',
     'Sitio de J Live Notes': 'J Live Notes website',
 
+    // J Notes
+    'Texto y escritura a mano en la misma libreta.': 'Text and handwriting in the same notebook.',
+    'Escribe con teclado o lápiz, anota PDF, organiza en libretas y busca en todas tus notas.': 'Type or use a pencil, mark up PDFs, organize in notebooks and search all your notes.',
+    'iPhone y iPad con iOS 18.1 o posterior · Mac y Apple Watch · Gratis, con J Notes Pro por US$14.99 en un solo pago · Sin cuentas, anuncios ni rastreo.': 'iPhone and iPad with iOS 18.1 or later · Mac and Apple Watch · Free, with J Notes Pro for a one-time US$14.99 · No accounts, ads or tracking.',
+    'Biblioteca': 'Library',
+    'Libretas, favoritos, pizarras y lo más reciente.': 'Notebooks, favorites, whiteboards and recent work.',
+    'Página': 'Page',
+    'Texto con formato y lista de tareas en el mismo sitio.': 'Formatted text and a checklist in one place.',
+    'La biblioteca de J Notes.': 'The J Notes library.',
+    'Una página de J Notes con texto y tareas.': 'A J Notes page with text and a checklist.',
+    'En tu dispositivo': 'On your device',
+    'Tus notas se guardan en tu dispositivo. La sincronización con tu iCloud es opcional.': 'Your notes stay on your device. Sync through your iCloud is optional.',
+    'Sin suscripción': 'No subscription',
+    'Lo que ya escribiste nunca se bloquea.': 'What you’ve written is never locked.',
+    'iPhone, iPad, Mac y Apple Watch, en 9 idiomas.': 'iPhone, iPad, Mac and Apple Watch, in 9 languages.',
+    'libreta cuaderno apuntes escribir mano dibujar lápiz apple pencil pizarra pdf': 'notebook notes handwriting write draw pencil apple pencil whiteboard pdf',
+    'Libretas y escritura a mano': 'Notebooks and handwriting',
+    'iOS 18.1 o posterior': 'iOS 18.1 or later',
+    '¿Cuánto cuesta J Notes?': 'How much is J Notes?',
+    'Todavía no está a la venta. Será gratis, con J Notes Pro como compra única de US$14.99, sin suscripción.': 'It is not on sale yet. It will be free, with J Notes Pro as a one-time purchase of US$14.99, with no subscription.',
+
     // G&J Chess
     'Ajedrez y damas en 3D, para jugar entre dos.': 'Chess and checkers in 3D, for two.',
     'Un juego nativo para Mac, iPhone e iPad: dos jugadores en la misma pantalla, o contra la computadora.': 'A native game for Mac, iPhone and iPad: two players on the same screen, or against the computer.',
@@ -267,7 +288,7 @@
     'Se descarga gratis. Pro es una compra opcional dentro de la app.': 'It is a free download. Pro is an optional purchase inside the app.',
     '¿Cuánto cuesta J Garage?': 'How much is J Garage?',
     'Se descarga gratis e incluye 14 días de prueba con todas las funciones. Después hay una compra única, sin suscripción: US$2.99 por un vehículo o US$5.99 por vehículos ilimitados, en dólares de EE. UU.': 'It is free to download and includes a 14-day trial with every feature. After that there is a one-time purchase, no subscription: US$2.99 for one vehicle or US$5.99 for unlimited vehicles, in US dollars.',
-    'jplus2 para iPad ya está en el App Store (aparece como «jplus2 Code Editor»). J Live Notes y G&J Chess están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí. J Voices para Mac llega en las próximas semanas.': 'jplus2 for iPad is on the App Store (listed as “jplus2 Code Editor”). J Live Notes and G&J Chess are marked “Coming soon” and have no date published here yet. J Voices for Mac is coming in the next few weeks.',
+    'jplus2 para iPad ya está en el App Store (aparece como «jplus2 Code Editor»). J Live Notes, J Notes y G&J Chess están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí. J Voices para Mac llega en las próximas semanas.': 'jplus2 for iPad is on the App Store (listed as “jplus2 Code Editor”). J Live Notes, J Notes and G&J Chess are marked “Coming soon” and have no date published here yet. J Voices for Mac is coming in the next few weeks.',
     'Ya disponible en Mac, iPhone, iPad y Windows': 'Now available on Mac, iPhone, iPad and Windows',
     'Ya disponible en Mac, iPhone y iPad': 'Now available on Mac, iPhone and iPad',
     'Ver en el App Store': 'View on the App Store',
@@ -393,12 +414,13 @@
     'https://jpdf.jglapps.com/es/': 'https://jpdf.jglapps.com/',
     'https://jlivenotes.jglapps.com/es/': 'https://jlivenotes.jglapps.com/',
     'https://jvoice.jglapps.com/es/': 'https://jvoice.jglapps.com/',
+    'https://jnotes.jglapps.com/es/': 'https://jnotes.jglapps.com/',
     'https://jcleaner.jglapps.com/es/': 'https://jcleaner.jglapps.com/',
     'https://jcleaner.jglapps.com/es/#download': 'https://jcleaner.jglapps.com/#download'
   };
   const ATTRS = ['alt', 'aria-label', 'placeholder', 'data-caption', 'data-alt', 'data-keys', 'content', 'href', 'src'];
   const KEY = 'jgl-lang';
-  const APP_SITES = /^https:\/\/(jplus2\.com|(jclipboard|jgarage|jpdf|jlivenotes|gjchess|jcleaner|jvoice)\.jglapps\.com)\//;
+  const APP_SITES = /^https:\/\/(jplus2\.com|(jclipboard|jgarage|jpdf|jlivenotes|jnotes|gjchess|jcleaner|jvoice)\.jglapps\.com)\//;
   const has = key => Object.prototype.hasOwnProperty.call(EN, key);
   const clean = text => text.replace(/\s+/g, ' ').trim();
 
