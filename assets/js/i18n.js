@@ -143,7 +143,7 @@
     // J Voices
     'Tu voz en tus videos, sin salir de tu Mac.': 'Your voice in your videos, without leaving your Mac.',
     'Graba una muestra corta y genera narraciones, audios, subtítulos y doblajes con tu propia voz.': 'Record a short sample and create narration, audio, subtitles and dubs in your own voice.',
-    'Mac con Apple Silicon y macOS 14 o posterior · 10 idiomas · Tu voz no se sube a ningún lado · Disponible en las próximas semanas.': 'Mac with Apple silicon and macOS 14 or later · 10 languages · Your voice is never uploaded · Available in the coming weeks.',
+    'Mac con Apple Silicon y macOS 14 o posterior · 10 idiomas · Tu voz no se sube a ningún lado · 5 días de prueba gratis, luego un solo pago de US$29.99 · Disponible en las próximas semanas.': 'Mac with Apple silicon and macOS 14 or later · 10 languages · Your voice is never uploaded · 5-day free trial, then a one-time payment of US$29.99 · Available in the coming weeks.',
     'J Voices en Mac: subir un video, escribir las frases y elegir quién habla.': 'J Voices on Mac: upload a video, write the lines and pick who speaks.',
     'Sube tu video, escribe lo que se dice y elige quién habla.': 'Upload your video, write what’s said and pick who speaks.',
     'Todo en tu Mac': 'All on your Mac',
@@ -156,7 +156,7 @@
     'Tu voz en tus videos': 'Your voice in your videos',
     'macOS 14 o posterior · Apple Silicon': 'macOS 14 or later · Apple silicon',
     '¿Cuánto cuesta J Voices?': 'How much is J Voices?',
-    'Todavía no está a la venta. El precio se anunciará con el lanzamiento, en las próximas semanas.': 'It is not on sale yet. The price will be announced at launch, in the coming weeks.',
+    'Todavía no está a la venta. Tendrá 5 días de prueba gratis y luego un solo pago de US$29.99, sin suscripción.': 'It is not on sale yet. It will have a 5-day free trial, then a one-time payment of US$29.99, with no subscription.',
 
     // J Live Notes
     'Tus reuniones convertidas en notas, con un solo pago.': 'Your meetings turned into notes, for one payment.',
