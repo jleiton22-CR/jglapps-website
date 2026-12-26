@@ -2,6 +2,9 @@
    La clave es el texto en español tal como aparece. Si cambias un texto, cambia también su clave. */
 (() => {
   const EN = {
+    'Términos del servicio': 'Terms of Service',
+    'Política de privacidad': 'Privacy Policy',
+    'Política de reembolso': 'Refund Policy',
     // Cabecera y portada
     'JGL Apps — Ideas grandes. Soluciones que caben en tu día.': 'JGL Apps — Big ideas. Solutions that fit your day.',
     'El portal de las aplicaciones de JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes, G&J Chess, J Cleaner y J Voices para Mac, iPhone y iPad.': 'The home of JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes, G&J Chess, J Cleaner and J Voices for Mac, iPhone and iPad.',
@@ -376,6 +379,12 @@
 
   // Sitios que tienen una dirección distinta en inglés
   const LINKS = {
+    'es/terms/': 'terms/',
+    'es/privacy/': 'privacy/',
+    'es/refunds/': 'refunds/',
+    '../es/terms/': '../terms/',
+    '../es/privacy/': '../privacy/',
+    '../es/refunds/': '../refunds/',
     'https://jplus2.com/es/': 'https://jplus2.com/',
     'https://jclipboard.jglapps.com/es/': 'https://jclipboard.jglapps.com/',
     'https://jgarage.jglapps.com/': 'https://jgarage.jglapps.com/en/',
