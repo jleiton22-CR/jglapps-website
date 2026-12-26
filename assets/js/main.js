@@ -217,6 +217,7 @@
     items.forEach(function (li) { li.style.transform = ''; li.firstElementChild.querySelector('img').style.transform = ''; });
   }
   dock.addEventListener('pointermove', function (e) {
+    if (items[items.length - 1].offsetTop !== items[0].offsetTop) return; // en dos filas (teléfono) no se amplía
     var max = e.pointerType === 'touch' ? 1.3 : MAX; // en el celular un poco menos, para que quepa en la pantalla
     var rects = items.map(function (li) { return li.getBoundingClientRect(); });
     var img = items[0].querySelector('img').getBoundingClientRect().width;
