@@ -311,7 +311,7 @@
     'Sitio de J Clipboard': 'J Clipboard website',
     'Sitio de J Garage': 'J Garage website',
     'Sitio de G&J Chess': 'G&J Chess website',
-    'Precios en dólares de EE. UU. El App Store muestra el precio final en tu moneda. Estados y precios comprobados el 21 de diciembre de 2026; pueden variar según el país. Las apps marcadas como «Próximamente» todavía no se pueden descargar.': 'Prices in US dollars. The App Store shows the final price in your currency. Statuses and prices checked on December 21, 2026; they may vary by country. Apps marked “Coming soon” can’t be downloaded yet.',
+    'Precios en dólares de EE. UU. El App Store muestra el precio final en tu moneda. Los precios pueden variar según el país. Las apps marcadas como «Próximamente» todavía no se pueden descargar.': 'Prices in US dollars. The App Store shows the final price in your currency. Prices may vary by country. Apps marked “Coming soon” can’t be downloaded yet.',
     'Escríbenos y te respondemos. Cada app tiene su sitio en el catálogo.': 'Write to us and we will reply. Each app has its own site in the catalog.',
     'Disponibles': 'Available',
     'jplus2 para Mac': 'jplus2 for Mac',
