@@ -212,9 +212,11 @@
     'Todavía no está a la venta. Será gratis, con J Notes Pro como compra única de US$14.99, sin suscripción.': 'It is not on sale yet. It will be free, with J Notes Pro as a one-time purchase of US$14.99, with no subscription.',
 
     // G&J Chess
+    'Ver G&J Chess en el App Store': 'View G&J Chess on the App Store',
+    'Ya disponible en iPhone y iPad': 'Now available on iPhone and iPad',
     'Ajedrez y damas en 3D, para jugar entre dos.': 'Chess and checkers in 3D, for two.',
     'Un juego nativo para Mac, iPhone e iPad: dos jugadores en la misma pantalla, o contra la computadora.': 'A native game for Mac, iPhone and iPad: two players on the same screen, or against the computer.',
-    'Mac con macOS 15 o posterior · iPhone y iPad con iOS 17 o posterior · Sin cuentas, anuncios ni rastreo.': 'Mac with macOS 15 or later · iPhone and iPad with iOS 17 or later · No accounts, ads or tracking.',
+    'iPhone y iPad con iOS 17 o posterior: descarga gratis con una partida al día; partidas ilimitadas US$2.99 y Aprender ajedrez US$5.99, en un solo pago. Mac con macOS 15 o posterior: próximamente.': 'iPhone and iPad with iOS 17 or later: free to download with one game a day; unlimited games US$2.99 and Learn chess US$5.99, one-time payments. Mac with macOS 15 or later: coming soon.',
     'El tablero 3D con las reglas completas del ajedrez, la lista de jugadas y el reloj.': 'The 3D board with the full rules of chess, the move list and the clock.',
     'G&J Chess en Mac: tablero de ajedrez en 3D con la lista de jugadas.': 'G&J Chess on Mac: a 3D chess board with the move list.',
     'Nativo': 'Native',
@@ -279,7 +281,7 @@
     // Preguntas frecuentes
     'Preguntas frecuentes.': 'Frequently asked questions.',
     '¿Qué apps puedo descargar hoy?': 'Which apps can I download today?',
-    'jplus2 para Mac, iPhone y iPad, J Clipboard para iPhone, iPad y Mac, J Garage para iPhone, J PDF para Mac, iPhone y iPad y J Cleaner para iPhone y iPad en el App Store, jplus2 y J PDF para Windows en Microsoft Store (': 'jplus2 for Mac, iPhone and iPad, J Clipboard for iPhone, iPad and Mac, J Garage for iPhone, J PDF for Mac, iPhone and iPad and J Cleaner for iPhone and iPad on the App Store, jplus2 and J PDF for Windows on Microsoft Store (',
+    'jplus2 para Mac, iPhone y iPad, J Clipboard para iPhone, iPad y Mac, J Garage para iPhone, J PDF para Mac, iPhone y iPad y J Cleaner y G&J Chess para iPhone y iPad en el App Store, jplus2 y J PDF para Windows en Microsoft Store (': 'jplus2 for Mac, iPhone and iPad, J Clipboard for iPhone, iPad and Mac, J Garage for iPhone, J PDF for Mac, iPhone and iPad and J Cleaner and G&J Chess for iPhone and iPad on the App Store, jplus2 and J PDF for Windows on Microsoft Store (',
     '), J Cleaner para Mac desde': '), J Cleaner for Mac from',
     'y jplus2 Lite para Mac desde': 'and jplus2 Lite for Mac from',
     '¿Hay alguna app gratis?': 'Is any app free?',
@@ -291,7 +293,7 @@
     'Se descarga gratis. Pro es una compra opcional dentro de la app.': 'It is a free download. Pro is an optional purchase inside the app.',
     '¿Cuánto cuesta J Garage?': 'How much is J Garage?',
     'Se descarga gratis e incluye 14 días de prueba con todas las funciones. Después hay una compra única, sin suscripción: US$2.99 por un vehículo o US$5.99 por vehículos ilimitados, en dólares de EE. UU.': 'It is free to download and includes a 14-day trial with every feature. After that there is a one-time purchase, no subscription: US$2.99 for one vehicle or US$5.99 for unlimited vehicles, in US dollars.',
-    'jplus2 para iPad ya está en el App Store (aparece como «jplus2 Code Editor»). J Live Notes, J Notes y G&J Chess están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí. J Voices para Mac llega en las próximas semanas.': 'jplus2 for iPad is on the App Store (listed as “jplus2 Code Editor”). J Live Notes, J Notes and G&J Chess are marked “Coming soon” and have no date published here yet. J Voices for Mac is coming in the next few weeks.',
+    'jplus2 para iPad ya está en el App Store (aparece como «jplus2 Code Editor»). J Live Notes, J Notes y G&J Chess para Mac están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí. J Voices para Mac llega en las próximas semanas.': 'jplus2 for iPad is on the App Store (listed as “jplus2 Code Editor”). J Live Notes, J Notes and G&J Chess for Mac are marked “Coming soon” and have no date published here yet. J Voices for Mac is coming in the next few weeks.',
     'Ya disponible en Mac, iPhone, iPad y Windows': 'Now available on Mac, iPhone, iPad and Windows',
     'Ya disponible en Mac, iPhone y iPad': 'Now available on Mac, iPhone and iPad',
     'Ver en el App Store': 'View on the App Store',
@@ -301,7 +303,7 @@
     'Ver J PDF en el App Store': 'View J PDF on the App Store',
     'J PDF para iPhone y iPad': 'J PDF for iPhone and iPad',
     '¿Está disponible en la Unión Europea?': 'Is it available in the European Union?',
-    'Sí. jplus2, J Clipboard, J Garage, J PDF y J Cleaner para iPhone y iPad están en el App Store de la Unión Europea.': 'Yes. jplus2, J Clipboard, J Garage, J PDF and J Cleaner for iPhone and iPad are on the App Store in the European Union.',
+    'Sí. jplus2, J Clipboard, J Garage, J PDF, G&J Chess y J Cleaner para iPhone y iPad están en el App Store de la Unión Europea.': 'Yes. jplus2, J Clipboard, J Garage, J PDF, G&J Chess and J Cleaner for iPhone and iPad are on the App Store in the European Union.',
 
     // Soporte y pie
     '¿Necesitas ayuda?': 'Need help?',
