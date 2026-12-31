@@ -7,7 +7,7 @@
     'Política de reembolso': 'Refund Policy',
     // Cabecera y portada
     'JGL Apps — Ideas grandes. Soluciones que caben en tu día.': 'JGL Apps — Big ideas. Solutions that fit your day.',
-    'El portal de las aplicaciones de JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes, J Notes, G&J Chess, J Cleaner y J Voices para Mac, iPhone y iPad.': 'The home of JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes, J Notes, G&J Chess, J Cleaner and J Voices for Mac, iPhone and iPad.',
+    'El portal de las aplicaciones de JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes, J Notes, G&J Chess, J Cleaner, J Voices y J Paint para Mac, iPhone y iPad.': 'The home of JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes, J Notes, G&J Chess, J Cleaner, J Voices and J Paint for Mac, iPhone and iPad.',
     'Saltar al contenido': 'Skip to content',
     'Principal': 'Main',
     'Idioma': 'Language',
@@ -32,7 +32,7 @@
     // Quiénes somos
     'Quiénes somos': 'About us',
     'Apps nativas y prácticas para tu trabajo y tu día a día.': 'Practical, native apps for your work and everyday life.',
-    'En JGL Apps creamos herramientas de productividad, utilidades y juegos para Mac, iPhone y iPad. Cada una se centra en algo concreto: escribir código, tener a mano lo que copias, cuidar tus vehículos, trabajar con tus PDFs, tomar notas de tus reuniones, escribir y dibujar en tus libretas, jugar una partida de ajedrez, liberar espacio en tus equipos o poner tu voz en tus videos.': 'At JGL Apps we make productivity tools, utilities and games for Mac, iPhone and iPad. Each one focuses on something specific: writing code, keeping what you copy within reach, looking after your vehicles, working with your PDFs, taking notes in your meetings, writing and drawing in your notebooks, playing a game of chess, freeing up space on your devices or putting your voice in your videos.',
+    'En JGL Apps creamos herramientas de productividad, utilidades y juegos para Mac, iPhone y iPad. Cada una se centra en algo concreto: escribir código, tener a mano lo que copias, cuidar tus vehículos, trabajar con tus PDFs, tomar notas de tus reuniones, escribir y dibujar en tus libretas, jugar una partida de ajedrez, liberar espacio en tus equipos, poner tu voz en tus videos o dibujar y retocar imágenes.': 'At JGL Apps we make productivity tools, utilities and games for Mac, iPhone and iPad. Each one focuses on something specific: writing code, keeping what you copy within reach, looking after your vehicles, working with your PDFs, taking notes in your meetings, writing and drawing in your notebooks, playing a game of chess, freeing up space on your devices, putting your voice in your videos or drawing and retouching pictures.',
     'Para crear': 'To create',
     'Un editor de código para programar en el Mac o revisar tu trabajo desde el teléfono.': 'A code editor to program on your Mac or review your work from your phone.',
     'Para organizar': 'To organize',
@@ -160,6 +160,23 @@
     'macOS 14 o posterior · Apple Silicon': 'macOS 14 or later · Apple silicon',
     '¿Cuánto cuesta J Voices?': 'How much is J Voices?',
     'Todavía no está a la venta. Tendrá 5 días de prueba gratis y luego un solo pago de US$29.99, sin suscripción.': 'It is not on sale yet. It will have a 5-day free trial, then a one-time payment of US$29.99, with no subscription.',
+
+    // J Paint
+    'El programa de dibujo de siempre, con mucho más adentro.': 'The paint app you know, with a lot more inside.',
+    'Dibuja con las herramientas clásicas y suma capas, ajustes de foto, filtros y retoque.': 'Draw with the classic tools, then add layers, photo adjustments, filters and retouching.',
+    'Mac con macOS 12 o posterior · 10 días de prueba gratis, luego un solo pago de US$1.99 · La IA es opcional y usa tu propia clave · Sin cuentas, anuncios ni rastreo.': 'Mac with macOS 12 or later · 10-day free trial, then one payment of US$1.99 · AI is optional and uses your own key · No accounts, ads or tracking.',
+    'J Paint en Mac: un paisaje en el lienzo con las herramientas y los colores.': 'J Paint on Mac: a landscape on the canvas with the tools and colors.',
+    'El lienzo, las herramientas y los colores a la vista.': 'The canvas, the tools and the colors in view.',
+    'En tu Mac': 'On your Mac',
+    'Tus imágenes se quedan en tu equipo. Solo salen cuando eliges una función en línea.': 'Your pictures stay on your computer. They leave only when you choose an online feature.',
+    'Sin suscripción y sin crear una cuenta.': 'No subscription and no account.',
+    'Capas y retoque': 'Layers and retouching',
+    'Modos de fusión, niveles, curvas, filtros y tampón de clonar.': 'Blend modes, levels, curves, filters and clone stamp.',
+    'Dibujo y retoque': 'Drawing and retouching',
+    'dibujar pintar imagen foto retoque capas filtros editor lienzo': 'draw paint image photo retouch layers filters editor canvas',
+    'macOS 12 o posterior': 'macOS 12 or later',
+    '¿Cuánto cuesta J Paint?': 'How much is J Paint?',
+    'Todavía no está a la venta. Tendrá 10 días de prueba gratis y luego un solo pago de US$1.99, sin suscripción.': 'It is not on sale yet. It will have a 10-day free trial, then a one-time payment of US$1.99, with no subscription.',
 
     // J Live Notes
     'Tus reuniones convertidas en notas, con un solo pago.': 'Your meetings turned into notes, for one payment.',
@@ -293,7 +310,7 @@
     'Se descarga gratis. Pro es una compra opcional dentro de la app.': 'It is a free download. Pro is an optional purchase inside the app.',
     '¿Cuánto cuesta J Garage?': 'How much is J Garage?',
     'Se descarga gratis e incluye 14 días de prueba con todas las funciones. Después hay una compra única, sin suscripción: US$2.99 por un vehículo o US$5.99 por vehículos ilimitados, en dólares de EE. UU.': 'It is free to download and includes a 14-day trial with every feature. After that there is a one-time purchase, no subscription: US$2.99 for one vehicle or US$5.99 for unlimited vehicles, in US dollars.',
-    'jplus2 para iPad ya está en el App Store (aparece como «jplus2 Code Editor»). J Live Notes, J Notes y G&J Chess para Mac están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí. J Voices para Mac llega en las próximas semanas.': 'jplus2 for iPad is on the App Store (listed as “jplus2 Code Editor”). J Live Notes, J Notes and G&J Chess for Mac are marked “Coming soon” and have no date published here yet. J Voices for Mac is coming in the next few weeks.',
+    'jplus2 para iPad ya está en el App Store (aparece como «jplus2 Code Editor»). J Live Notes, J Notes y G&J Chess para Mac están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí. J Voices para Mac llega en las próximas semanas. J Paint para Mac también está marcada como «Próximamente».': 'jplus2 for iPad is on the App Store (listed as “jplus2 Code Editor”). J Live Notes, J Notes and G&J Chess for Mac are marked “Coming soon” and have no date published here yet. J Voices for Mac is coming in the next few weeks. J Paint for Mac is also marked “Coming soon”.',
     'Ya disponible en Mac, iPhone, iPad y Windows': 'Now available on Mac, iPhone, iPad and Windows',
     'Ya disponible en Mac, iPhone y iPad': 'Now available on Mac, iPhone and iPad',
     'Ver en el App Store': 'View on the App Store',
@@ -419,13 +436,14 @@
     'https://jpdf.jglapps.com/es/': 'https://jpdf.jglapps.com/',
     'https://jlivenotes.jglapps.com/es/': 'https://jlivenotes.jglapps.com/',
     'https://jvoice.jglapps.com/es/': 'https://jvoice.jglapps.com/',
+    'https://jpaint.jglapps.com/es/': 'https://jpaint.jglapps.com/',
     'https://jnotes.jglapps.com/es/': 'https://jnotes.jglapps.com/',
     'https://jcleaner.jglapps.com/es/': 'https://jcleaner.jglapps.com/',
     'https://jcleaner.jglapps.com/es/#download': 'https://jcleaner.jglapps.com/#download'
   };
   const ATTRS = ['alt', 'aria-label', 'placeholder', 'data-caption', 'data-alt', 'data-keys', 'content', 'href', 'src'];
   const KEY = 'jgl-lang';
-  const APP_SITES = /^https:\/\/(jplus2\.com|(jclipboard|jgarage|jpdf|jlivenotes|jnotes|gjchess|jcleaner|jvoice)\.jglapps\.com)\//;
+  const APP_SITES = /^https:\/\/(jplus2\.com|(jclipboard|jgarage|jpdf|jlivenotes|jnotes|gjchess|jcleaner|jvoice|jpaint)\.jglapps\.com)\//;
   const has = key => Object.prototype.hasOwnProperty.call(EN, key);
   const clean = text => text.replace(/\s+/g, ' ').trim();
 

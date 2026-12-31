@@ -101,7 +101,8 @@ h2{font-size:clamp(38px,6vw,56px);line-height:1.08;letter-spacing:-.02em;font-we
 .stage{max-width:980px;margin:40px auto 0}
 .window.chess img{aspect-ratio:1600/989}
 .window.voices img{aspect-ratio:1280/820}
-#chess .points,#pdf .points,#livenotes .points,#cleaner .points{margin-top:44px;padding-bottom:44px}
+.window.paint img{aspect-ratio:1280/810}
+#chess .points,#pdf .points,#livenotes .points,#cleaner .points,#paint .points{margin-top:44px;padding-bottom:44px}
 
 /* Acerca del fundador */
 .founder{max-width:1020px;margin:auto;padding:0 20px 96px}
@@ -273,19 +274,24 @@ footer{background:var(--soft);border-top:1px solid var(--line);font-size:12px;co
   .js .nav ul{display:none}
   .js .nav ul.open{display:flex}
 }
-/* Ocho accesos en el dock */
-@media (max-width:1480px) and (min-width:1221px){
+/* Diez accesos en el dock */
+@media (min-width:1481px){
   .dock{gap:12px;padding-left:20px;padding-right:20px}
-  .dock a{width:130px}
-  .dock img{width:108px}
+  .dock a{width:124px}
+  .dock img{width:104px}
+}
+@media (max-width:1480px) and (min-width:1221px){
+  .dock{gap:8px;padding-left:20px;padding-right:20px}
+  .dock a{width:108px}
+  .dock img{width:92px}
 }
 @media (max-width:1220px) and (min-width:521px){
-  .dock{gap:6px;padding-left:14px;padding-right:14px}
-  .dock a{width:104px;font-size:13px;text-align:center}
-  .dock img{width:88px}
+  .dock{gap:4px;padding-left:14px;padding-right:14px}
+  .dock a{width:88px;font-size:13px;text-align:center}
+  .dock img{width:74px}
 }
 @media (max-width:960px) and (min-width:521px){
-  .dock{gap:2px;padding-left:8px;padding-right:8px}
+  .dock{gap:2px;padding-left:8px;padding-right:8px;flex-wrap:wrap;justify-content:center}
   .dock a{width:66px;font-size:11px}
   .dock img{width:54px}
 }
