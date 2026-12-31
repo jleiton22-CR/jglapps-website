@@ -7,7 +7,7 @@
     'Política de reembolso': 'Refund Policy',
     // Cabecera y portada
     'JGL Apps — Ideas grandes. Soluciones que caben en tu día.': 'JGL Apps — Big ideas. Solutions that fit your day.',
-    'El portal de las aplicaciones de JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes, J Notes, G&J Chess, J Cleaner, J Voices y J Paint para Mac, iPhone y iPad.': 'The home of JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes, J Notes, G&J Chess, J Cleaner, J Voices and J Paint for Mac, iPhone and iPad.',
+    'El portal de las aplicaciones de JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes, J Notes, G&J Chess, J Cleaner, J Voices, J Paint y J Files para Mac, iPhone y iPad.': 'The home of JGL Apps: jplus2, J Clipboard, J Garage, J PDF, J Live Notes, J Notes, G&J Chess, J Cleaner, J Voices, J Paint and J Files for Mac, iPhone and iPad.',
     'Saltar al contenido': 'Skip to content',
     'Principal': 'Main',
     'Idioma': 'Language',
@@ -32,7 +32,7 @@
     // Quiénes somos
     'Quiénes somos': 'About us',
     'Apps nativas y prácticas para tu trabajo y tu día a día.': 'Practical, native apps for your work and everyday life.',
-    'En JGL Apps creamos herramientas de productividad, utilidades y juegos para Mac, iPhone y iPad. Cada una se centra en algo concreto: escribir código, tener a mano lo que copias, cuidar tus vehículos, trabajar con tus PDFs, tomar notas de tus reuniones, escribir y dibujar en tus libretas, jugar una partida de ajedrez, liberar espacio en tus equipos, poner tu voz en tus videos o dibujar y retocar imágenes.': 'At JGL Apps we make productivity tools, utilities and games for Mac, iPhone and iPad. Each one focuses on something specific: writing code, keeping what you copy within reach, looking after your vehicles, working with your PDFs, taking notes in your meetings, writing and drawing in your notebooks, playing a game of chess, freeing up space on your devices, putting your voice in your videos or drawing and retouching pictures.',
+    'En JGL Apps creamos herramientas de productividad, utilidades y juegos para Mac, iPhone y iPad. Cada una se centra en algo concreto: escribir código, tener a mano lo que copias, cuidar tus vehículos, trabajar con tus PDFs, tomar notas de tus reuniones, escribir y dibujar en tus libretas, jugar una partida de ajedrez, liberar espacio en tus equipos, poner tu voz en tus videos, dibujar y retocar imágenes o tener tus archivos en un solo lugar.': 'At JGL Apps we make productivity tools, utilities and games for Mac, iPhone and iPad. Each one focuses on something specific: writing code, keeping what you copy within reach, looking after your vehicles, working with your PDFs, taking notes in your meetings, writing and drawing in your notebooks, playing a game of chess, freeing up space on your devices, putting your voice in your videos, drawing and retouching pictures or keeping your files in one place.',
     'Para crear': 'To create',
     'Un editor de código para programar en el Mac o revisar tu trabajo desde el teléfono.': 'A code editor to program on your Mac or review your work from your phone.',
     'Para organizar': 'To organize',
@@ -178,6 +178,28 @@
     '¿Cuánto cuesta J Paint?': 'How much is J Paint?',
     'Todavía no está a la venta. Tendrá 10 días de prueba gratis y luego un solo pago de US$1.99, sin suscripción.': 'It is not on sale yet. It will have a 10-day free trial, then a one-time payment of US$1.99, with no subscription.',
 
+    // J Files
+    'Todos tus archivos, en un solo lugar.': 'All your files, in one place.',
+    'Junta lo que tienes en el equipo, iCloud Drive, Google Drive, OneDrive y Dropbox para verlo, ordenarlo y protegerlo.': 'Bring together what is on your device, iCloud Drive, Google Drive, OneDrive and Dropbox to see it, sort it and protect it.',
+    'iPhone y iPad con iOS 26 o posterior · La IA con Claude es opcional y usa tu propia clave · Sin anuncios ni suscripción.': 'iPhone and iPad with iOS 26 or later · AI with Claude is optional and uses your own key · No ads, no subscription.',
+    'El equipo y tus nubes, lado a lado.': 'Your device and your clouds, side by side.',
+    'Carpetas': 'Folders',
+    'Iconos o lista, búsqueda y filtros por tipo.': 'Icons or list, search and filters by type.',
+    'Comprimidos': 'Archives',
+    'Mira lo que trae un ZIP, RAR o 7z antes de extraerlo.': 'See what a ZIP, RAR or 7z holds before extracting it.',
+    'El inicio de J Files con las ubicaciones y las nubes.': 'The J Files home screen with locations and clouds.',
+    'Una carpeta en J Files con documentos, imágenes y un comprimido.': 'A folder in J Files with documents, images and an archive.',
+    'El contenido de un archivo comprimido en J Files.': 'The contents of an archive in J Files.',
+    'Sin servidores propios ni analítica. La app habla directamente con las nubes que conectas.': 'No servers of our own and no analytics. The app talks directly to the clouds you connect.',
+    'Sin anuncios y sin crear una cuenta de JGL Apps.': 'No ads and no JGL Apps account.',
+    'Todo incluido': 'All included',
+    'Escáner, comprimidos, editor de texto y carpeta privada en la misma app.': 'Scanner, archives, text editor and private folder in one app.',
+    'Administrador de archivos': 'File manager',
+    'archivos carpetas explorador nube zip rar escáner documentos fotos música': 'files folders explorer cloud zip rar scanner documents photos music',
+    'iOS 26 o posterior': 'iOS 26 or later',
+    '¿Cuánto cuesta J Files?': 'How much is J Files?',
+    'Todavía no está a la venta y el precio no se ha publicado. No tendrá anuncios ni suscripción.': 'It is not on sale yet and the price has not been published. It will have no ads and no subscription.',
+
     // J Live Notes
     'Tus reuniones convertidas en notas, con un solo pago.': 'Your meetings turned into notes, for one payment.',
     'Graba una reunión, una clase o una entrevista y obtén la transcripción, un resumen, las decisiones, las tareas y un mapa mental.': 'Record a meeting, class or interview and get the transcript, a summary, decisions, action items and a mind map.',
@@ -310,7 +332,7 @@
     'Se descarga gratis. Pro es una compra opcional dentro de la app.': 'It is a free download. Pro is an optional purchase inside the app.',
     '¿Cuánto cuesta J Garage?': 'How much is J Garage?',
     'Se descarga gratis e incluye 14 días de prueba con todas las funciones. Después hay una compra única, sin suscripción: US$2.99 por un vehículo o US$5.99 por vehículos ilimitados, en dólares de EE. UU.': 'It is free to download and includes a 14-day trial with every feature. After that there is a one-time purchase, no subscription: US$2.99 for one vehicle or US$5.99 for unlimited vehicles, in US dollars.',
-    'jplus2 para iPad ya está en el App Store (aparece como «jplus2 Code Editor»). J Live Notes, J Notes y G&J Chess para Mac están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí. J Voices para Mac llega en las próximas semanas. J Paint para Mac también está marcada como «Próximamente».': 'jplus2 for iPad is on the App Store (listed as “jplus2 Code Editor”). J Live Notes, J Notes and G&J Chess for Mac are marked “Coming soon” and have no date published here yet. J Voices for Mac is coming in the next few weeks. J Paint for Mac is also marked “Coming soon”.',
+    'jplus2 para iPad ya está en el App Store (aparece como «jplus2 Code Editor»). J Live Notes, J Notes y G&J Chess para Mac están marcadas como «Próximamente» y todavía no tienen fecha publicada aquí. J Voices para Mac llega en las próximas semanas. J Paint para Mac y J Files para iPhone y iPad también están marcadas como «Próximamente».': 'jplus2 for iPad is on the App Store (listed as “jplus2 Code Editor”). J Live Notes, J Notes and G&J Chess for Mac are marked “Coming soon” and have no date published here yet. J Voices for Mac is coming in the next few weeks. J Paint for Mac and J Files for iPhone and iPad are also marked “Coming soon”.',
     'Ya disponible en Mac, iPhone, iPad y Windows': 'Now available on Mac, iPhone, iPad and Windows',
     'Ya disponible en Mac, iPhone y iPad': 'Now available on Mac, iPhone and iPad',
     'Ver en el App Store': 'View on the App Store',
@@ -437,13 +459,14 @@
     'https://jlivenotes.jglapps.com/es/': 'https://jlivenotes.jglapps.com/',
     'https://jvoice.jglapps.com/es/': 'https://jvoice.jglapps.com/',
     'https://jpaint.jglapps.com/es/': 'https://jpaint.jglapps.com/',
+    'https://jfiles.jglapps.com/es/': 'https://jfiles.jglapps.com/',
     'https://jnotes.jglapps.com/es/': 'https://jnotes.jglapps.com/',
     'https://jcleaner.jglapps.com/es/': 'https://jcleaner.jglapps.com/',
     'https://jcleaner.jglapps.com/es/#download': 'https://jcleaner.jglapps.com/#download'
   };
   const ATTRS = ['alt', 'aria-label', 'placeholder', 'data-caption', 'data-alt', 'data-keys', 'content', 'href', 'src'];
   const KEY = 'jgl-lang';
-  const APP_SITES = /^https:\/\/(jplus2\.com|(jclipboard|jgarage|jpdf|jlivenotes|jnotes|gjchess|jcleaner|jvoice|jpaint)\.jglapps\.com)\//;
+  const APP_SITES = /^https:\/\/(jplus2\.com|(jclipboard|jgarage|jpdf|jlivenotes|jnotes|gjchess|jcleaner|jvoice|jpaint|jfiles)\.jglapps\.com)\//;
   const has = key => Object.prototype.hasOwnProperty.call(EN, key);
   const clean = text => text.replace(/\s+/g, ' ').trim();
 
